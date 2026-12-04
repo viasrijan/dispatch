@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:53:07.884Z",
+ "generated_at": "2026-12-04T17:45:21.700Z",
  "matches": [
   {
    "league": "Premier League",
@@ -119,19 +119,6 @@
    "date": "2026-12-04T19:45Z"
   },
   {
-   "league": "Bundesliga",
-   "home": "Bayern Munich",
-   "away": "SC Paderborn 07",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
-   "clock": "",
-   "time": "Fri, December 4th at 2:30 PM EST",
-   "date": "2026-12-04T19:30Z"
-  },
-  {
    "league": "Ligue 1",
    "home": "Toulouse",
    "away": "Paris Saint-Germain",
@@ -143,6 +130,19 @@
    "clock": "",
    "time": "Fri, December 4th at 2:45 PM EST",
    "date": "2026-12-04T19:45Z"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Bayern Munich",
+   "away": "SC Paderborn 07",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Fri, December 4th at 2:30 PM EST",
+   "date": "2026-12-04T19:30Z"
   }
  ]
 }
