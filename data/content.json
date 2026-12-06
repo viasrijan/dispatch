@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T23:53:07.514Z",
- "updated_utc": "2026-12-05T23:53Z",
- "cycle": 29941913,
+ "generated_at": "2026-12-06T06:13:30.370Z",
+ "updated_utc": "2026-12-06T06:13Z",
+ "cycle": 29942293,
  "sources_used": [
   {
    "id": "bbc",
@@ -16,8 +16,111 @@
    "name": "The Independent"
   }
  ],
- "hero_id": "bbc-calvert-lewin-double-sees-leeds-overcome-ipswich",
+ "hero_id": "bbc-did-protest-delay-help-man-utd-play-angry-agains",
  "articles": [
+  {
+   "id": "bbc-barrow-through-fa-cup-third-round-after-dramatic",
+   "slug": "barrow-through-to-fa-cup-third-round-after-dramatic-penalty--matic",
+   "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+   "dek": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals…",
+   "description": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-06T00:41:29.000Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
+   "body": [
+    "Our briefing: Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals…",
+    "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "John Shorten — CC BY 4.0"
+  },
+  {
+   "id": "bbc-did-protest-delay-help-man-utd-play-angry-agains",
+   "slug": "did-protest-delay-help-man-utd-play-angry-against-coventry-gains",
+   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
+   "dek": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United…",
+   "description": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
+   "category": "Tactics & Analysis",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-05T23:55:17.000Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
+   "body": [
+    "Our briefing: Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United…",
+    "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/960px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
+  },
+  {
+   "id": "bbc-how-villa-s-young-subs-turned-palace-game-around",
+   "slug": "how-villa-s-young-subs-turned-palace-game-around-round",
+   "title": "How Villa's young subs turned Palace game around",
+   "dek": "Match of the Day's Jermain Defoe and Joe Hart discuss the contrasting emotions for Crystal Palace and Aston Villa after their thrilling 3-3 draw at Villa Park",
+   "description": "Match of the Day's Jermain Defoe and Joe Hart discuss the contrasting emotions for Crystal Palace and Aston Villa after their thrilling 3-3 draw at Villa Park",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-05T23:55:12.000Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
+   "body": [
+    "Our briefing: Match of the Day's Jermain Defoe and Joe Hart discuss the contrasting emotions for Crystal Palace and Aston Villa after their thrilling 3-3 draw at Villa Park",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Duke_goalkeeper_v_maryland_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": null
+  },
+  {
+   "id": "bbc-main-man-calvert-lewin-finding-his-sweet-spot",
+   "slug": "main-man-calvert-lewin-finding-his-sweet-spot--spot",
+   "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
+   "dek": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
+   "description": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-05T23:54:53.000Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
+   "body": [
+    "Our briefing: Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
+    "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duke_soccer_match_1963.jpg/960px-Duke_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "bbc-lowest-quality-title-race-years-man-city-co-stum",
+   "slug": "the-lowest-quality-title-race-in-years-man-city-and-co-stumb--stum",
+   "title": "The lowest-quality title race in years? Man City and Co stumble again",
+   "dek": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+   "description": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-05T23:50:16.000Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
+   "body": [
+    "Our briefing: Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Manchester_City_dressing_room_2022.jpg/960px-Manchester_City_dressing_room_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Christian David — CC BY-SA 4.0"
+  },
   {
    "id": "bbc-no-other-team-has-our-spirit-andrews-man-city-dr",
    "slug": "no-other-team-has-our-spirit-andrews-on-man-city-draw-ty-dr",
@@ -29,7 +132,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T23:21:46.000Z",
-   "fetched_at": "2026-12-05T23:52:54.987Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
    "body": [
     "Our briefing: Brentford manager Keith Andrews believes his side showed a \"never say die\" attitude after a late equaliser earned them a point at home against Manchester City.",
     "Brentford manager Keith Andrews believes his side showed a \"never say die\" attitude after a late equaliser earned them a point at home against Manchester City.",
@@ -50,7 +153,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-05T23:10:57.000Z",
-   "fetched_at": "2026-12-05T23:52:55.201Z",
+   "fetched_at": "2026-12-06T06:13:17.328Z",
    "body": [
     "Our briefing: Inter rally from 4-1 down to draw 4-4 against Frosinone Bayer Leverkusen win 3-1 against Mönchengladbach Inter were on the brink ⁠of a humbling defeat at promoted…",
     "Inter rally from 4-1 down to draw 4-4 against Frosinone Bayer Leverkusen win 3-1 against Mönchengladbach Inter were on the brink ⁠of a humbling defeat at promoted Frosinone until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, with the ⁠substitute Pio Esposito netting a double after the hosts held a three-goal ⁠lead at half-time. Farès Ghedjemis gave Frosinone an ​early advantage before ‌Marcus Thuram ‌levelled. Frosinone pulled clear with goals from Anthony Oyono, Tomas Bobcek and Alessio Zerbin before the break.",
@@ -72,15 +175,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T23:04:03.000Z",
-   "fetched_at": "2026-12-05T23:52:54.987Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
    "body": [
     "Our briefing: Leyton Orient fight back from two goals down in normal time to book their place in the FA Cup third round with a thrilling penalty shootout win over Port Vale.",
     "Leyton Orient fight back from two goals down in normal time to book their place in the FA Cup third round with a thrilling penalty shootout win over Port Vale.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "John Shorten — CC BY 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
   },
   {
    "id": "bbc-chaos-confusion-game-that-nearly-didn-t-happen",
@@ -93,15 +196,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T22:58:35.000Z",
-   "fetched_at": "2026-12-05T23:52:54.985Z",
+   "fetched_at": "2026-12-06T06:13:17.217Z",
    "body": [
     "Our briefing: Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be…",
     "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
    "id": "bbc-forest-brighton-both-miss-chances-goalless-draw",
@@ -114,7 +217,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T22:46:33.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
     "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
@@ -135,7 +238,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T22:46:16.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
     "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
@@ -156,7 +259,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T22:45:46.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
     "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
@@ -177,15 +280,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T22:45:26.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
     "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Duke_goalkeeper_v_maryland_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Petrovskiy_football_stadium_in_SPB.jpg/960px-Petrovskiy_football_stadium_in_SPB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Florstein (Telegram:WikiPhoto.Space) — CC BY-SA 4.0"
   },
   {
    "id": "bbc-chelsea-impress-victory-over-10-man-liverpool",
@@ -198,7 +301,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T22:45:10.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
     "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
@@ -219,15 +322,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T22:39:11.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
     "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Manchester_City_dressing_room_2022.jpg/960px-Manchester_City_dressing_room_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Christian David — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg/960px-Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Chris Morgan — CC BY-SA 2.0"
   },
   {
    "id": "bbc-man-utd-claim-first-win-under-pochettino-against",
@@ -240,14 +343,14 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T22:31:04.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan…",
     "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/960px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Manchester_United_Old_Trafford_%28cropped%29.jpg/960px-Manchester_United_Old_Trafford_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
   },
   {
@@ -261,7 +364,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-05T22:28:32.000Z",
-   "fetched_at": "2026-12-05T23:52:55.202Z",
+   "fetched_at": "2026-12-06T06:13:17.328Z",
    "body": [
     "Our briefing: Shores breaks 1-1 deadlock in the 73rd minute Ashley Sanchez adds third in 3-1 win over Mexico US finish with 10 after Claire Hutton injury Evelyn Shores scored the…",
     "Shores breaks 1-1 deadlock in the 73rd minute Ashley Sanchez adds third in 3-1 win over Mexico US finish with 10 after Claire Hutton injury Evelyn Shores scored the go-ahead goal in the 73rd minute as the United States beat Mexico 3-1 to finish third at the Concacaf W Championship on Saturday. Rose Lavelle and Ashley Sanchez also scored for the US, who have won the tournament nine times. The Americans fell into the third-place match after a surprise 1-0 defeat by Jamaica in the semi-finals.",
@@ -269,8 +372,8 @@
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by The Guardian."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duke_soccer_match_1963.jpg/960px-Duke_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Kiran891 — CC BY-SA 4.0"
   },
   {
    "id": "independent-marc-guehi-calamity-costs-man-city-vital-points-",
@@ -283,33 +386,33 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-05T22:25:51.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
+   "fetched_at": "2026-12-06T06:13:17.524Z",
    "body": [
     "Our briefing: Brentford 1-1 Man City: Igor Thiago took full advantage of the Guehi error to cancel out Erling Haaland’s penalty",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg/960px-Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Chris Morgan — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/960px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank kumar — CC BY-SA 4.0"
   },
   {
    "id": "guardian-igor-thiago-strikes-earn-late-point-brentford-fr",
    "slug": "igor-thiago-strikes-to-earn-late-point-for-brentford-and-fru-rd-fr",
    "title": "Igor Thiago strikes to earn late point for Brentford and frustrate Manchester City",
-   "dek": "At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, will mourn a victory that escaped them. If it even…",
-   "description": "At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, will mourn a victory that escaped them. If it even matters that City failed to close the gap on Arsenal, Brentford snatched a late point for the second game in succession, when Igor Thiago capitalised on the untrusting relationship between Gianluigi Donnarumma and his defenders. Dango Ouattara might even have snatched a win with a late chance as City’s fragile confidence sagged again. City’s players must fight on with rumours abounding the next shoe is soon to drop on their legal issues. Beating Leeds in midweek had ended a run of just a single victory in eight matches but familiar foibles denied Enzo Maresca’s team. Facing Brentford asks for concentration levels City could not maintain. If those within City push the message of business as usual, performances until last week’s draw at Arsenal had done the opposite; here was a regression to the mean. Erling Haaland, who had scored his team’s first-half penalty, betrayed City’s collective disappointment. Continue reading...",
+   "dek": "At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, suffered their own problems with lateness. If it even…",
+   "description": "At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, suffered their own problems with lateness. If it even matters that they failed to close the gap on Arsenal, Brentford snatched a dying moments equaliser for a second game in succession. Igor Thiago capitalised on the shaky relationship between Gianluigi Donnarumma and his defenders as City’s fragile confidence sagged once more. Uncertain times, rumours abounding the next shoe is soon to drop on City’s legal issues. Beating Leeds in midweek had ended a run of a single victory in eight matches but familiar foibles again denied Enzo Maresca’s team. “It’s a shame because we were in control of the game,” said City’s head coach. Facing Brentford asks for concentration levels City could not maintain. “It was probably the only way to concede a goal, us having an unlucky moment.” Continue reading...",
    "category": "Match Reports",
    "league": "Premier League",
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-05T22:23:55.000Z",
-   "fetched_at": "2026-12-05T23:52:55.201Z",
+   "fetched_at": "2026-12-06T06:13:17.327Z",
    "body": [
-    "Our briefing: At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, will mourn a victory that escaped them. If it even…",
-    "At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, will mourn a victory that escaped them. If it even matters that City failed to close the gap on Arsenal, Brentford snatched a late point for the second game in succession, when Igor Thiago capitalised on the untrusting relationship between Gianluigi Donnarumma and his defenders.",
-    "Dango Ouattara might even have snatched a win with a late chance as City’s fragile confidence sagged again. City’s players must fight on with rumours abounding the next shoe is soon to drop on their legal issues. Beating Leeds in midweek had ended a run of just a single victory in eight matches but familiar foibles denied Enzo Maresca’s team.",
-    "Facing Brentford asks for concentration levels City could not maintain. If those within City push the message of business as usual, performances until last week’s draw at Arsenal had done the opposite; here was a regression to the mean. Erling Haaland, who had scored his team’s first-half penalty, betrayed City’s collective disappointment.",
-    "Continue reading...",
+    "Our briefing: At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, suffered their own problems with lateness. If it even…",
+    "At least one of the Manchester clubs kicked off on time. Though City, staring down a different abyss from United, suffered their own problems with lateness. If it even matters that they failed to close the gap on Arsenal, Brentford snatched a dying moments equaliser for a second game in succession.",
+    "Igor Thiago capitalised on the shaky relationship between Gianluigi Donnarumma and his defenders as City’s fragile confidence sagged once more. Uncertain times, rumours abounding the next shoe is soon to drop on City’s legal issues. Beating Leeds in midweek had ended a run of a single victory in eight matches but familiar foibles again denied Enzo Maresca’s team.",
+    "“It’s a shame because we were in control of the game,” said City’s head coach. Facing Brentford asks for concentration levels City could not maintain. “It was probably the only way to concede a goal, us having an unlucky moment.",
+    "” Continue reading...",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by The Guardian."
    ],
@@ -348,15 +451,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T21:58:18.000Z",
-   "fetched_at": "2026-12-05T23:52:54.985Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
     "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
     "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/960px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Waiting_for_Manchester_City_football_club_open-top_bus%2C_Oxford_Road%2C_Manchester_02.jpg/960px-Waiting_for_Manchester_City_football_club_open-top_bus%2C_Oxford_Road%2C_Manchester_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
   },
   {
    "id": "bbc-foden-might-leave-man-city-sunday-s-gossip",
@@ -369,15 +472,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T21:55:54.000Z",
-   "fetched_at": "2026-12-05T23:52:54.987Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
    "body": [
     "Our briefing: Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham,…",
     "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Waiting_for_Manchester_City_football_club_open-top_bus%2C_Oxford_Road%2C_Manchester_02.jpg/960px-Waiting_for_Manchester_City_football_club_open-top_bus%2C_Oxford_Road%2C_Manchester_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Arsenal_vs_Manchester_City_-_2012.jpg/960px-Arsenal_vs_Manchester_City_-_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "wonker — CC BY 2.0"
   },
   {
    "id": "bbc-chesterfield-ease-past-cheltenham-progress-fa-cu",
@@ -390,15 +493,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T21:29:11.000Z",
-   "fetched_at": "2026-12-05T23:52:54.987Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
    "body": [
     "Our briefing: Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
     "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
   },
   {
    "id": "bbc-13-goals-stunning-comeback-late-drama-loco-game-",
@@ -411,35 +514,35 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T21:06:23.000Z",
-   "fetched_at": "2026-12-05T23:52:54.987Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
    "body": [
     "Our briefing: The Highland League delivers a thriller for the ages as Inverurie Locos hit back from 5-1 down to win a 13-goal thriller with Forres Mechanics.",
     "The Highland League delivers a thriller for the ages as Inverurie Locos hit back from 5-1 down to win a 13-goal thriller with Forres Mechanics.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg/960px-Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Kiran891 — CC BY-SA 4.0"
   },
   {
    "id": "bbc-england-wrap-up-world-cup-qualification",
    "slug": "england-wrap-up-world-cup-qualification-ation",
    "title": "England wrap up World Cup qualification",
-   "dek": "Katie Smith, Rachel Finnis-Brown and Vicki Sparks react to England 3-0 Ukraine.",
-   "description": "Katie Smith, Rachel Finnis-Brown and Vicki Sparks react to England 3-0 Ukraine.",
+   "dek": "Katie Smith, Rachel Brown-Finnis & Vicki Sparks react as England qualify for World Cup.",
+   "description": "Katie Smith, Rachel Brown-Finnis & Vicki Sparks react as England qualify for World Cup.",
    "category": "News",
    "league": "International",
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T20:54:00.000Z",
-   "fetched_at": "2026-12-05T23:52:54.988Z",
+   "fetched_at": "2026-12-06T06:13:17.220Z",
    "body": [
-    "Our briefing: Katie Smith, Rachel Finnis-Brown and Vicki Sparks react to England 3-0 Ukraine.",
-    "Katie Smith, Rachel Finnis-Brown and Vicki Sparks react to England 3-0 Ukraine.",
+    "Our briefing: Katie Smith, Rachel Brown-Finnis & Vicki Sparks react as England qualify for World Cup.",
+    "Katie Smith, Rachel Brown-Finnis & Vicki Sparks react as England qualify for World Cup.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
@@ -453,15 +556,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T20:51:25.000Z",
-   "fetched_at": "2026-12-05T23:52:54.987Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
    "body": [
     "Our briefing: Republic of Ireland captain Katie McCabe says \"it was amazing\" to lead the side out in front of a record crowd as they beat Poland to seal 2027 World Cup qualification.",
     "Republic of Ireland captain Katie McCabe says \"it was amazing\" to lead the side out in front of a record crowd as they beat Poland to seal 2027 World Cup qualification.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg/960px-Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
   },
   {
    "id": "bbc-why-latest-scotland-heartache-feels-different-nu",
@@ -474,15 +577,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T20:45:30.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
     "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
     "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kashima_Soccer_Stadium_6.jpg/960px-Kashima_Soccer_Stadium_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
   },
   {
    "id": "bbc-people-wrote-me-off-critics-fuel-calvert-lewin-s",
@@ -495,7 +598,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T20:32:02.000Z",
-   "fetched_at": "2026-12-05T23:52:54.987Z",
+   "fetched_at": "2026-12-06T06:13:17.218Z",
    "body": [
     "Our briefing: When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
     "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
@@ -516,14 +619,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-05T20:22:24.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
+   "fetched_at": "2026-12-06T06:13:17.524Z",
    "body": [
     "Our briefing: Manchester United’s players were blocked in their training ground as their match with Coventry was nearly called off",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Manchester_United_Old_Trafford_%28cropped%29.jpg/960px-Manchester_United_Old_Trafford_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/25_July_2010_Kansas_City_Wizards_vs_Manchester_United_friendly.jpg/960px-25_July_2010_Kansas_City_Wizards_vs_Manchester_United_friendly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Conman33 — CC BY-SA 4.0"
   },
   {
    "id": "bbc-rotherham-s-first-half-blitz-secures-win-over-br",
@@ -557,7 +660,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-05T20:15:51.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
+   "fetched_at": "2026-12-06T06:13:17.524Z",
    "body": [
     "Our briefing: Nottingham Forest 0-0 Brighton: The Seagulls have hit a rocky patch after threatening to be shock title contenders",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
@@ -577,7 +680,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-05T20:10:12.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
+   "fetched_at": "2026-12-06T06:13:17.219Z",
    "body": [
     "Our briefing: Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
     "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
@@ -598,7 +701,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-05T20:06:18.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
+   "fetched_at": "2026-12-06T06:13:17.524Z",
    "body": [
     "Our briefing: Pochettino has called for the Premier League to investigate why kick-off was not pushed back further",
     "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
@@ -618,7 +721,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-05T20:04:48.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
+   "fetched_at": "2026-12-06T06:13:17.524Z",
    "body": [
     "Our briefing: England 3-0 Ukraine ( 7-0 on aggregate): The Republic of Ireland also qualified, but Scotland fell short and Wales were blown away by Norway",
     "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
@@ -638,7 +741,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-05T20:00:34.000Z",
-   "fetched_at": "2026-12-05T23:52:55.201Z",
+   "fetched_at": "2026-12-06T06:13:17.328Z",
    "body": [
     "Our briefing: Bulwark protecting club owners from blame now extends beyond the woebegone figure in the dugout “I’ll tell you the easiest fackin’ job of the fackin’ lot,” a respected…",
     "Bulwark protecting club owners from blame now extends beyond the woebegone figure in the dugout “I’ll tell you the easiest fackin’ job of the fackin’ lot,” a respected former player said to me a couple of weeks ago. He had done a lot of jobs: he’d been a scout, a coach, a manager, a director of football and a co-commentator. In many ways an old-school football man, although rather more progressive and sensitive than the term might usually imply.",
@@ -661,7 +764,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-05T19:56:12.000Z",
-   "fetched_at": "2026-12-05T23:52:55.201Z",
+   "fetched_at": "2026-12-06T06:13:17.327Z",
    "body": [
     "Our briefing: Protest failed to achieve ultimate goal of scuppering Coventry game but did send a powerful message to the club’s owners It may have appeared from the outside that the…",
     "Protest failed to achieve ultimate goal of scuppering Coventry game but did send a powerful message to the club’s owners It may have appeared from the outside that the 150 or so Manchester United supporters packed into the narrow lane outside the club’s Carrington training ground did not get their wish. United’s game against Coventry belatedly went ahead after a delay of 95 minutes, with police eventually clearing a route for the team bus to travel to Old Trafford. The stated aim of the blockade was to get the game postponed.",
@@ -669,8 +772,8 @@
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Guardian."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/25_July_2010_Kansas_City_Wizards_vs_Manchester_United_friendly.jpg/960px-25_July_2010_Kansas_City_Wizards_vs_Manchester_United_friendly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Conman33 — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg/960px-Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ardfern — CC BY-SA 4.0"
   },
   {
    "id": "guardian-brighton-s-dip-goes-de-cuyper-fails-break-nottin",
@@ -683,7 +786,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-05T19:51:50.000Z",
-   "fetched_at": "2026-12-05T23:52:55.201Z",
+   "fetched_at": "2026-12-06T06:13:17.328Z",
    "body": [
     "Our briefing: Brighton’s Premier League dip continued with a stalemate at Nottingham Forest. After an electric – and freescoring – start to the season, the points and goals have dried…",
     "Brighton’s Premier League dip continued with a stalemate at Nottingham Forest. After an electric – and freescoring – start to the season, the points and goals have dried up for Fabian Hürzeler’s side. The City Ground draw was their fourth match without a goal and any optimistic hopes of a title challenge took another hit.",
@@ -705,7 +808,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-05T19:51:30.000Z",
-   "fetched_at": "2026-12-05T23:52:55.201Z",
+   "fetched_at": "2026-12-06T06:13:17.328Z",
    "body": [
     "Our briefing: Hearts put five past St Mirren to maintain challenge Dundee United and Dundee win at the death Celtic stormed back to the top of the Premiership with a 5-1 thrashing of…",
     "Hearts put five past St Mirren to maintain challenge Dundee United and Dundee win at the death Celtic stormed back to the top of the Premiership with a 5-1 thrashing of St Johnstone at Celtic Park. Celtic struggled to break down a dogged defence until the 53rd minute when Matty Foulds scored an own goal and Camilo Durán netted a penalty Foulds conceded five minutes later. Enes Alic reduced the deficit in the 67th minute with a terrific strike, but the Celtic centre-back Liam Scales headed in from a corner in the 74th minute and substitute James Forrest converted from the spot to make it his 18th consecutive season of scoring for Celtic to go level with Jimmy McMenemy.",
@@ -727,7 +830,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-05T19:44:36.000Z",
-   "fetched_at": "2026-12-05T23:52:55.201Z",
+   "fetched_at": "2026-12-06T06:13:17.327Z",
    "body": [
     "Our briefing: Playoff final second leg: England 3-0 Ukraine (7-0 on agg) Russo, Mead and Stanway score as Bronze gets 150th cap Tick the checkbox. England have qualified for the 2027’s…",
     "Playoff final second leg: England 3-0 Ukraine (7-0 on agg) Russo, Mead and Stanway score as Bronze gets 150th cap Tick the checkbox. England have qualified for the 2027’s Women’s World Cup and will head to Brazil to join in with next summer’s hotly anticipated football party after a routine 3-0 win over Ukraine completed a 7-0 aggregate victory. It was a good job qualification was on the line, though, because otherwise the first 75 minutes of Saturday’s relatively processional outing at Wembley would have been largely forgettable.",
@@ -749,116 +852,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-05T19:44:16.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
+   "fetched_at": "2026-12-06T06:13:17.525Z",
    "body": [
     "Our briefing: Manchester United 3-1 Coventry: Mauricio Pochettino picked Bryan Mbeumo and Matheus Cunha and sparked an attacking, entertaining display that ended their 97-day wait for…",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-pochettino-credits-players-after-tough-day",
-   "slug": "pochettino-credits-players-after-tough-day-h-day",
-   "title": "Pochettino credits players after 'tough' day",
-   "dek": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the…",
-   "description": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-05T19:40:41.000Z",
-   "fetched_at": "2026-12-05T23:52:54.986Z",
-   "body": [
-    "Our briefing: Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the…",
-    "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "independent-man-united-latest-arrest-made-after-fans-block-t",
-   "slug": "man-united-latest-arrest-made-after-fans-block-team-bus-and--ock-t",
-   "title": "Man United latest: Arrest made after fans block team bus and cause delay to game",
-   "dek": "Manchester United 3-1 Coventry: Mauricio Pochettino earns first victory to snap 11-game winless run after fast start follows fan protest and 95-minute delay to kick-off",
-   "description": "Manchester United 3-1 Coventry: Mauricio Pochettino earns first victory to snap 11-game winless run after fast start follows fan protest and 95-minute delay to kick-off",
-   "category": "Match Reports",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-05T19:39:23.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
-   "body": [
-    "Our briefing: Manchester United 3-1 Coventry: Mauricio Pochettino earns first victory to snap 11-game winless run after fast start follows fan protest and 95-minute delay to kick-off",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "independent-how-protesting-man-united-fans-locked-players-in",
-   "slug": "how-protesting-man-united-fans-locked-players-inside-trainin-rs-in",
-   "title": "How protesting Man United fans locked players inside training ground for three hours",
-   "dek": "Mauricio Pochettino turned peacemaker in a remarkable exchange with a supporter at Carrington as their game against Coventry was delayed by 95 minutes",
-   "description": "Mauricio Pochettino turned peacemaker in a remarkable exchange with a supporter at Carrington as their game against Coventry was delayed by 95 minutes",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-05T19:37:57.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
-   "body": [
-    "Our briefing: Mauricio Pochettino turned peacemaker in a remarkable exchange with a supporter at Carrington as their game against Coventry was delayed by 95 minutes",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "independent-man-united-s-fan-revolution-result-everything-wr",
-   "slug": "man-united-s-fan-revolution-is-the-result-of-everything-wron-ng-wr",
-   "title": "Man United’s fan revolution is the result of everything wrong with football",
-   "dek": "The fan protest outside Carrington was far from an isolated incident, writes Miguel Delaney , and it should be a wake-up call to the rest of English football",
-   "description": "The fan protest outside Carrington was far from an isolated incident, writes Miguel Delaney , and it should be a wake-up call to the rest of English football",
-   "category": "News",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-05T19:34:06.000Z",
-   "fetched_at": "2026-12-05T23:52:55.357Z",
-   "body": [
-    "Our briefing: The fan protest outside Carrington was far from an isolated incident, writes Miguel Delaney , and it should be a wake-up call to the rest of English football",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-wiegman-building-england-2-0-world-cup-beckons",
-   "slug": "wiegman-building-england-2-0-as-world-cup-beckons-ckons",
-   "title": "Wiegman building England 2.0 as World Cup beckons",
-   "dek": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-   "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-   "category": "Tactics & Analysis",
-   "league": "International",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-05T19:31:15.000Z",
-   "fetched_at": "2026-12-05T23:52:54.985Z",
-   "body": [
-    "Our briefing: England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-    "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
   }
  ]
 }
