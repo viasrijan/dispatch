@@ -1,6 +1,58 @@
 {
- "generated_at": "2026-12-06T22:39:49.523Z",
+ "generated_at": "2026-12-07T04:03:05.923Z",
  "matches": [
+  {
+   "league": "Serie A",
+   "home": "Genoa",
+   "away": "Torino",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+   "homeScore": 2,
+   "awayScore": 2,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-06T11:30Z"
+  },
+  {
+   "league": "Serie A",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "homeScore": 2,
+   "awayScore": 2,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-06T14:00Z"
+  },
+  {
+   "league": "Serie A",
+   "home": "Juventus",
+   "away": "Udinese",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "homeScore": 4,
+   "awayScore": 0,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-06T17:00Z"
+  },
+  {
+   "league": "Serie A",
+   "home": "AC Milan",
+   "away": "Parma",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+   "homeScore": 1,
+   "awayScore": 0,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-06T19:45Z"
+  },
   {
    "league": "Premier League",
    "home": "Everton",
@@ -65,58 +117,6 @@
    "clock": "",
    "time": "FT",
    "date": "2026-12-06T16:30Z"
-  },
-  {
-   "league": "Serie A",
-   "home": "Genoa",
-   "away": "Torino",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-   "homeScore": 2,
-   "awayScore": 2,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T11:30Z"
-  },
-  {
-   "league": "Serie A",
-   "home": "Lazio",
-   "away": "Atalanta",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-   "homeScore": 2,
-   "awayScore": 2,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T14:00Z"
-  },
-  {
-   "league": "Serie A",
-   "home": "Juventus",
-   "away": "Udinese",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-   "homeScore": 4,
-   "awayScore": 0,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T17:00Z"
-  },
-  {
-   "league": "Serie A",
-   "home": "AC Milan",
-   "away": "Parma",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-   "homeScore": 1,
-   "awayScore": 0,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T19:45Z"
   },
   {
    "league": "La Liga",
