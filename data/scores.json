@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:59:07.913Z",
+ "generated_at": "2026-12-08T04:55:53.480Z",
  "matches": [
   {
    "league": "Premier League",
@@ -41,16 +41,55 @@
    "date": "2026-12-06T16:30Z"
   },
   {
+   "league": "La Liga",
+   "home": "Sevilla",
+   "away": "Málaga",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+   "homeScore": 6,
+   "awayScore": 1,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-07T20:00Z"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Schalke 04",
+   "away": "Borussia Dortmund",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "homeScore": 0,
+   "awayScore": 1,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-06T14:30Z"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "SV Elversberg",
+   "away": "VfB Stuttgart",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+   "homeScore": 5,
+   "awayScore": 2,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-06T16:30Z"
+  },
+  {
    "league": "Serie A",
    "home": "Venezia",
    "away": "Sassuolo",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
+   "homeScore": 2,
+   "awayScore": 1,
+   "status": "final",
    "clock": "",
-   "time": "Mon, December 7th at 12:30 PM EST",
+   "time": "FT",
    "date": "2026-12-07T17:30Z"
   },
   {
@@ -59,11 +98,11 @@
    "away": "Cagliari",
    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
+   "homeScore": 3,
+   "awayScore": 1,
+   "status": "final",
    "clock": "",
-   "time": "Mon, December 7th at 2:45 PM EST",
+   "time": "FT",
    "date": "2026-12-07T19:45Z"
   },
   {
@@ -104,45 +143,6 @@
    "clock": "",
    "time": "FT",
    "date": "2026-12-06T19:45Z"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Schalke 04",
-   "away": "Borussia Dortmund",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-   "homeScore": 0,
-   "awayScore": 1,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T14:30Z"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "SV Elversberg",
-   "away": "VfB Stuttgart",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-   "homeScore": 5,
-   "awayScore": 2,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T16:30Z"
-  },
-  {
-   "league": "La Liga",
-   "home": "Sevilla",
-   "away": "Málaga",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
-   "clock": "",
-   "time": "Mon, December 7th at 3:00 PM EST",
-   "date": "2026-12-07T20:00Z"
   }
  ]
 }
