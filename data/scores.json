@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:55:53.480Z",
+ "generated_at": "2026-12-08T16:19:54.365Z",
  "matches": [
   {
    "league": "Premier League",
@@ -41,108 +41,56 @@
    "date": "2026-12-06T16:30Z"
   },
   {
-   "league": "La Liga",
-   "home": "Sevilla",
-   "away": "Málaga",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-   "homeScore": 6,
-   "awayScore": 1,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-07T20:00Z"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Schalke 04",
-   "away": "Borussia Dortmund",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "league": "Ligue 1",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
    "homeScore": 0,
-   "awayScore": 1,
-   "status": "final",
+   "awayScore": 0,
+   "status": "pre",
    "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T14:30Z"
+   "time": "Fri, December 11th at 2:45 PM EST",
+   "date": "2026-12-11T19:45Z"
   },
   {
    "league": "Bundesliga",
-   "home": "SV Elversberg",
-   "away": "VfB Stuttgart",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-   "homeScore": 5,
-   "awayScore": 2,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T16:30Z"
-  },
-  {
-   "league": "Serie A",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-   "homeScore": 2,
-   "awayScore": 1,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-07T17:30Z"
-  },
-  {
-   "league": "Serie A",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-   "homeScore": 3,
-   "awayScore": 1,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-07T19:45Z"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Troyes",
-   "away": "Lyon",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-   "homeScore": 1,
-   "awayScore": 2,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T14:00Z"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Stade Rennais",
-   "away": "Brest",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-   "homeScore": 4,
-   "awayScore": 3,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T16:15Z"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Marseille",
-   "away": "Nice",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-   "homeScore": 1,
+   "home": "Hamburg SV",
+   "away": "Schalke 04",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+   "homeScore": 0,
    "awayScore": 0,
-   "status": "final",
+   "status": "pre",
    "clock": "",
-   "time": "FT",
-   "date": "2026-12-06T19:45Z"
+   "time": "Fri, December 11th at 2:30 PM EST",
+   "date": "2026-12-11T19:30Z"
+  },
+  {
+   "league": "La Liga",
+   "home": "Rayo Vallecano",
+   "away": "Athletic Club",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Wed, December 9th at 2:00 PM EST",
+   "date": "2026-12-09T19:00Z"
+  },
+  {
+   "league": "Serie A",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Fri, December 11th at 2:45 PM EST",
+   "date": "2026-12-11T19:45Z"
   }
  ]
 }
