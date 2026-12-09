@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T16:19:54.363Z",
- "updated_utc": "2026-12-08T16:19Z",
- "cycle": 29945779,
+ "generated_at": "2026-12-09T02:00:28.309Z",
+ "updated_utc": "2026-12-09T02:00Z",
+ "cycle": 29946360,
  "sources_used": [
   {
    "id": "bbc",
@@ -16,28 +16,544 @@
    "name": "The Independent"
   }
  ],
- "hero_id": "bbc-swindon-appoint-woodman-new-manager",
+ "hero_id": "bbc-loss-barca-shows-how-man-city-have-fallen-behind",
  "articles": [
   {
-   "id": "bbc-manchester-city-say-their-defence-irrefutable-th",
-   "slug": "manchester-city-say-their-defence-is-irrefutable-this-is-the-le-th",
-   "title": "Manchester City say their defence is irrefutable - this is their argument",
-   "dek": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial…",
-   "description": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
-   "category": "News",
+   "id": "bbc-loss-barca-shows-how-man-city-have-fallen-behind",
+   "slug": "loss-to-barca-shows-how-man-city-have-fallen-behind-and-they-ehind",
+   "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+   "dek": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their…",
+   "description": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+   "category": "Match Reports",
    "league": "Premier League",
    "source": "bbc",
    "sourceName": "BBC Sport",
-   "published": "2026-12-08T16:11:05.000Z",
-   "fetched_at": "2026-12-08T16:19:42.957Z",
+   "published": "2026-12-09T00:07:34.000Z",
+   "fetched_at": "2026-12-09T02:00:12.145Z",
    "body": [
-    "Our briefing: BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial…",
-    "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+    "Our briefing: Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their…",
+    "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Final_Manchester_City_Match_at_Maine_Road_-_geograph.org.uk_-_3820257.jpg/960px-Final_Manchester_City_Match_at_Maine_Road_-_geograph.org.uk_-_3820257.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Richard Cooke — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-football-daily",
+   "slug": "daily-daily",
+   "title": "Daily",
+   "dek": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+   "description": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-08T23:56:00.000Z",
+   "fetched_at": "2026-12-09T02:00:12.145Z",
+   "body": [
+    "Our briefing: Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+    "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "John Shorten — CC BY 4.0"
+  },
+  {
+   "id": "bbc-no-protests-but-no-win-man-utd-continue-baby-ste",
+   "slug": "no-protests-but-no-win-man-utd-continue-with-baby-steps-y-ste",
+   "title": "No protests, but no win - Man Utd continue with baby steps",
+   "dek": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+   "description": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-08T23:51:39.000Z",
+   "fetched_at": "2026-12-09T02:00:12.144Z",
+   "body": [
+    "Our briefing: Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Manchester_United_v_Manchester_City%2C_6_November_2021_%2815%29.jpg/960px-Manchester_United_v_Manchester_City%2C_6_November_2021_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ardfern — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-unlikely-hero-that-emerged-second-best-man-utd-a",
+   "slug": "the-unlikely-hero-that-emerged-as-second-best-man-utd-avoide-utd-a",
+   "title": "The unlikely hero that emerged as second-best Man Utd avoided defeat again",
+   "dek": "Manchester United 1-1 RB Leipzig: The visitors had Mauricio Pochettino’s side under the cosh for most of the contest but took the lead through a wonderful goal by Mason…",
+   "description": "Manchester United 1-1 RB Leipzig: The visitors had Mauricio Pochettino’s side under the cosh for most of the contest but took the lead through a wonderful goal by Mason Mount",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T23:08:16.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Manchester United 1-1 RB Leipzig: The visitors had Mauricio Pochettino’s side under the cosh for most of the contest but took the lead through a wonderful goal by Mason…",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/25_July_2010_Kansas_City_Wizards_vs_Manchester_United_friendly.jpg/960px-25_July_2010_Kansas_City_Wizards_vs_Manchester_United_friendly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Conman33 — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-champions-league-bayern-munich-stunned-eight-goa",
+   "slug": "champions-league-bayern-munich-stunned-in-eight-goal-slavia--t-goa",
+   "title": "Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller",
+   "dek": "Czech side win first game in competition for 19 years AEK Athens and Galatasaray players clash in 3-3 draw Bayern Munich ’s hopes of booking a top-eight place in the…",
+   "description": "Czech side win first game in competition for 19 years AEK Athens and Galatasaray players clash in 3-3 draw Bayern Munich ’s hopes of booking a top-eight place in the Champions League are all but over after the injury-hit Bundesliga champions crashed to a 5-3 home defeat to Slavia Prague – a result Vincent Kompany described as “a blow to the head”. Bayern, missing stars including Harry Kane, Jamal Musiala and Serge Gnabry, grabbed a fifth-minute lead through Hiroki Ito before a spectacular collapse saw them trail 3-1 at the break. Continue reading...",
+   "category": "Match Reports",
+   "league": "Champions League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-08T23:04:22.000Z",
+   "fetched_at": "2026-12-09T02:00:12.179Z",
+   "body": [
+    "Our briefing: Czech side win first game in competition for 19 years AEK Athens and Galatasaray players clash in 3-3 draw Bayern Munich ’s hopes of booking a top-eight place in the…",
+    "Czech side win first game in competition for 19 years AEK Athens and Galatasaray players clash in 3-3 draw Bayern Munich ’s hopes of booking a top-eight place in the Champions League are all but over after the injury-hit Bundesliga champions crashed to a 5-3 home defeat to Slavia Prague – a result Vincent Kompany described as “a blow to the head”. Bayern, missing stars including Harry Kane, Jamal Musiala and Serge Gnabry, grabbed a fifth-minute lead through Hiroki Ito before a spectacular collapse saw them trail 3-1 at the break. Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_European_Cup_soccer_match_Bayern_M%C3%BCnich_vs_RSC_Anderlecht_in_Brussels_on_March_19%2C_1986.tif/lossy-page1-960px-The_European_Cup_soccer_match_Bayern_M%C3%BCnich_vs_RSC_Anderlecht_in_Brussels_on_March_19%2C_1986.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Mauritz Antin — CC BY 4.0"
+  },
+  {
+   "id": "independent-mauricio-pochettino-says-man-utd-players-drove-o",
+   "slug": "mauricio-pochettino-says-man-utd-players-drove-old-trafford--ove-o",
+   "title": "Mauricio Pochettino says Man Utd players drove Old Trafford separately under security advice",
+   "dek": "The Argentine said that security experts told them to travel to their home ground in cars and they arrived significantly earlier to prevent a repeat of Saturday’s…",
+   "description": "The Argentine said that security experts told them to travel to their home ground in cars and they arrived significantly earlier to prevent a repeat of Saturday’s disruption",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T22:58:30.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: The Argentine said that security experts told them to travel to their home ground in cars and they arrived significantly earlier to prevent a repeat of Saturday’s…",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/960px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
+  },
+  {
+   "id": "bbc-greedy-wrexham-take-nothing-granted-amid-upturn",
+   "slug": "greedy-wrexham-take-nothing-for-granted-amid-upturn-pturn",
+   "title": "Greedy Wrexham take nothing for granted amid upturn",
+   "dek": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
+   "description": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-08T22:48:02.000Z",
+   "fetched_at": "2026-12-09T02:00:12.145Z",
+   "body": [
+    "Our briefing: \"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
+    "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+  },
+  {
+   "id": "independent-man-united-vs-rb-leipzig-live-pochettino-denied-",
+   "slug": "man-united-vs-rb-leipzig-live-pochettino-denied-back-to-back-nied-",
+   "title": "Man United vs RB Leipzig LIVE: Pochettino denied back-to-back wins after Heaven misses late sitter",
+   "dek": "Manchester United 1-1 RB Leipzig: The hosts were under the cosh for most of the game but could have won it at the death",
+   "description": "Manchester United 1-1 RB Leipzig: The hosts were under the cosh for most of the game but could have won it at the death",
+   "category": "Match Reports",
+   "league": "Bundesliga",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T22:47:08.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Manchester United 1-1 RB Leipzig: The hosts were under the cosh for most of the game but could have won it at the death",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2029_by_Stepro.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2029_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-bayern-munich-slip-shock-slavia-prague-defeat-wi",
+   "slug": "bayern-munich-slip-to-shock-slavia-prague-defeat-without-har-at-wi",
+   "title": "Bayern Munich slip to shock Slavia Prague defeat without Harry Kane in eight-goal thriller",
+   "dek": "Bayern Munich now look set to miss out on automatic qualification for the knockout stages",
+   "description": "Bayern Munich now look set to miss out on automatic qualification for the knockout stages",
+   "category": "Match Reports",
+   "league": "Bundesliga",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T22:40:29.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Bayern Munich now look set to miss out on automatic qualification for the knockout stages",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chelsea_0_Bayern_Munich_3.jpg/960px-Chelsea_0_Bayern_Munich_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "@cfcunofficial (Chelsea Debs) London from London, UK — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-raphinha-seals-barcelona-win-over-manchester-cit",
+   "slug": "raphinha-seals-barcelona-win-over-manchester-city-in-enterta-r-cit",
+   "title": "Raphinha seals Barcelona win over Manchester City in entertaining Champions League tussle",
+   "dek": "Barcelona 2-1 Manchester City: Raphinha sealed all three points in a thrilling conclusion to City’s first game since the release of the full 958-page report into their…",
+   "description": "Barcelona 2-1 Manchester City: Raphinha sealed all three points in a thrilling conclusion to City’s first game since the release of the full 958-page report into their financial wrongdoing",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T22:29:47.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Barcelona 2-1 Manchester City: Raphinha sealed all three points in a thrilling conclusion to City’s first game since the release of the full 958-page report into their…",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg/960px-LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Paolo Costa Baldi — CC BY-SA 3.0"
+  },
+  {
+   "id": "independent-aston-villa-suffer-late-heartbreak-psg-snatch-ch",
+   "slug": "aston-villa-suffer-late-heartbreak-as-psg-snatch-champions-l-ch-ch",
+   "title": "Aston Villa suffer late heartbreak as PSG snatch Champions League draw",
+   "dek": "Aston Villa 1-1 PSG: Unai Emery’s side failed to hold on for all three points against the defending champions",
+   "description": "Aston Villa 1-1 PSG: Unai Emery’s side failed to hold on for all three points against the defending champions",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T22:15:05.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Aston Villa 1-1 PSG: Unai Emery’s side failed to hold on for all three points against the defending champions",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Aston_Villa_v_Hibs_-_April_1887.jpg/960px-Aston_Villa_v_Hibs_-_April_1887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-ayden-heaven-rues-late-miss-but-united-show-rene",
+   "slug": "ayden-heaven-rues-late-miss-but-united-show-renewed-spirit-i--rene",
+   "title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+   "dek": "Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost. A draw at home to RB…",
+   "description": "Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost. A draw at home to RB Leipzig may not suggest a rebirth, but the hard-fought nature of it will please the fans, who want a team that deserves their support. Mason Mount and Ridle Baku exchanged goals in an even and entertaining game. United had to ­battle through for long ­periods where they were overawed by ­Leipzig, but showed they are once again willing to put in the fight for the cause, although they have to improve defensively. Continue reading...",
+   "category": "Match Reports",
+   "league": "Bundesliga",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-08T22:11:21.000Z",
+   "fetched_at": "2026-12-09T02:00:12.179Z",
+   "body": [
+    "Our briefing: Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost. A draw at home to RB…",
+    "Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost. A draw at home to RB Leipzig may not suggest a rebirth, but the hard-fought nature of it will please the fans, who want a team that deserves their support. Mason Mount and Ridle Baku exchanged goals in an even and entertaining game.",
+    "United had to ­battle through for long ­periods where they were overawed by ­Leipzig, but showed they are once again willing to put in the fight for the cause, although they have to improve defensively. Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2030_by_Stepro.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2030_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-raphinha-sinks-manchester-city-after-haaland-mak",
+   "slug": "raphinha-sinks-manchester-city-after-haaland-makes-impressio-d-mak",
+   "title": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+   "dek": "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did…",
+   "description": "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did what he does everywhere, scoring his 63rd Champions League goal in 63 games, it was not enough for Manchester City to beat Barcelona for the first time. The Norwegian’s header gave them hope with 18 minutes left, ­confirmation of a second-half revival, but five minutes later Raphinha took it away again. It was his 26th goal this season and December has only just begun. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-08T22:05:59.000Z",
+   "fetched_at": "2026-12-09T02:00:12.179Z",
+   "body": [
+    "Our briefing: The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did…",
+    "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did what he does everywhere, scoring his 63rd Champions League goal in 63 games, it was not enough for Manchester City to beat Barcelona for the first time. The Norwegian’s header gave them hope with 18 minutes left, ­confirmation of a second-half revival, but five minutes later Raphinha took it away again.",
+    "It was his 26th goal this season and December has only just begun. Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Camp_Nou_during_2014_La_Liga_match_FC_Barcelona%282%29_-_Athletic_Bilbao%280%29_08.jpg/960px-Camp_Nou_during_2014_La_Liga_match_FC_Barcelona%282%29_-_Athletic_Bilbao%280%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank Kumar — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-willan-pacho-rescues-european-champions-psg-forc",
+   "slug": "willan-pacho-rescues-european-champions-psg-to-force-aston-v--forc",
+   "title": "Willan Pacho rescues European champions PSG to force Aston Villa draw",
+   "dek": "In the claret-and-blue corner, Prince William was on his feet applauding in the directors’ box when Leon ­Goretzka was withdrawn to a near-universal standing ovation on…",
+   "description": "In the claret-and-blue corner, Prince William was on his feet applauding in the directors’ box when Leon ­Goretzka was withdrawn to a near-universal standing ovation on 79 minutes. At that point, the much-­decorated former Bayern Munich midfielder looked likely to be the match-winner on another supercharged night under the lights and the ­reigning champions hunting a three-peat destined for disappointment. In the end, though, it was the hosts left kicking themselves, ­Willian Pacho heading in Vitinha’s ­devilish cross from a training-ground free-kick routine with two minutes remaining to preserve Paris Saint-Germain’s unbeaten run. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-08T22:02:13.000Z",
+   "fetched_at": "2026-12-09T02:00:12.179Z",
+   "body": [
+    "Our briefing: In the claret-and-blue corner, Prince William was on his feet applauding in the directors’ box when Leon ­Goretzka was withdrawn to a near-universal standing ovation on…",
+    "In the claret-and-blue corner, Prince William was on his feet applauding in the directors’ box when Leon ­Goretzka was withdrawn to a near-universal standing ovation on 79 minutes. At that point, the much-­decorated former Bayern Munich midfielder looked likely to be the match-winner on another supercharged night under the lights and the ­reigning champions hunting a three-peat destined for disappointment. In the end, though, it was the hosts left kicking themselves, ­Willian Pacho heading in Vitinha’s ­devilish cross from a training-ground free-kick routine with two minutes remaining to preserve Paris Saint-Germain’s unbeaten run.",
+    "Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Aston_villa_west_bromwich_1887_final.jpg/960px-Aston_villa_west_bromwich_1887_final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-victor-montagliani-be-re-elected-unopposed-conca",
+   "slug": "victor-montagliani-to-be-re-elected-unopposed-as-concacaf-pr-conca",
+   "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+   "dek": "Mexico is lone holdout of 41 federations to endorse Canadian opted not to challenge Infantino for Fifa job Victor Montagliani will be re-elected unopposed as president of…",
+   "description": "Mexico is lone holdout of 41 federations to endorse Canadian opted not to challenge Infantino for Fifa job Victor Montagliani will be re-elected unopposed as president of Concacaf next year. The Guardian has learned that the Canadian businessman has secured letters of endorsement from 40 of the 41 Concacaf federations, while no other candidates have put themselves forward for election before Wednesday’s nomination deadline. Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-08T22:00:49.000Z",
+   "fetched_at": "2026-12-09T02:00:12.179Z",
+   "body": [
+    "Our briefing: Mexico is lone holdout of 41 federations to endorse Canadian opted not to challenge Infantino for Fifa job Victor Montagliani will be re-elected unopposed as president of…",
+    "Mexico is lone holdout of 41 federations to endorse Canadian opted not to challenge Infantino for Fifa job Victor Montagliani will be re-elected unopposed as president of Concacaf next year. The Guardian has learned that the Canadian businessman has secured letters of endorsement from 40 of the 41 Concacaf federations, while no other candidates have put themselves forward for election before Wednesday’s nomination deadline. Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-barcelona-v-manchester-city-live-hosts-cling-sea",
+   "slug": "barcelona-v-manchester-city-live-hosts-cling-on-to-seal-win--g-sea",
+   "title": "Barcelona v Manchester City LIVE: Hosts cling on to seal win despite late barrage of pressure",
+   "dek": "Barcelona 2-1 Manchester City: Raphinha sealed all three points in a thrilling conclusion to City’s first game since the release of the full 958-page report into their…",
+   "description": "Barcelona 2-1 Manchester City: Raphinha sealed all three points in a thrilling conclusion to City’s first game since the release of the full 958-page report into their financial wrongdoing",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T21:59:32.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Barcelona 2-1 Manchester City: Raphinha sealed all three points in a thrilling conclusion to City’s first game since the release of the full 958-page report into their…",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg/960px-2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Luis Miguel Bugallo Sánchez (Lmbuga) — CC BY-SA 3.0"
+  },
+  {
+   "id": "bbc-man-utd-keen-spurs-udogie-wednesday-s-gossip",
+   "slug": "man-utd-keen-on-spurs-udogie-wednesday-s-gossip-ossip",
+   "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+   "dek": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City…",
+   "description": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
+   "category": "Transfers & Rumours",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-08T21:06:21.000Z",
+   "fetched_at": "2026-12-09T02:00:12.145Z",
+   "body": [
+    "Our briefing: Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City…",
+    "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Manchester_United_1908-09.jpg/960px-Manchester_United_1908-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-jos-mourinho-claims-2018-title-should-go-his-man",
+   "slug": "jos-mourinho-claims-2018-title-should-go-to-his-manchester-u-s-man",
+   "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+   "dek": "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider…",
+   "description": "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game. The Real Madrid manager, who is preparing for Wednesday night’s Champions League tie against Arsenal at the Emirates Stadium, even joked that his midfielder Bernardo Silva – formerly of City – could simply hand over his medal to him in a dressing room ceremony. Continue reading...",
+   "category": "Tactics & Analysis",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-08T20:56:34.000Z",
+   "fetched_at": "2026-12-09T02:00:12.179Z",
+   "body": [
+    "Our briefing: ‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider…",
+    "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game. The Real Madrid manager, who is preparing for Wednesday night’s Champions League tie against Arsenal at the Emirates Stadium, even joked that his midfielder Bernardo Silva – formerly of City – could simply hand over his medal to him in a dressing room ceremony. Continue reading...",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Manchester_United_Old_Trafford_%28cropped%29.jpg/960px-Manchester_United_Old_Trafford_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
+  },
+  {
+   "id": "independent-jose-mourinho-jokes-bernardo-silva-can-give-me-h",
+   "slug": "jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if---me-h",
+   "title": "Jose Mourinho jokes Bernardo Silva can ‘give me his medal’ if Man City title stripped",
+   "dek": "Jose Mourinho’s Manchester United finished as runners-up to City in the 2017-18 season",
+   "description": "Jose Mourinho’s Manchester United finished as runners-up to City in the 2017-18 season",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T20:28:23.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Jose Mourinho’s Manchester United finished as runners-up to City in the 2017-18 season",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Manchester_City_dressing_room_2022.jpg/960px-Manchester_City_dressing_room_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Christian David — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-man-utd-make-major-change-pre-match-plans-avoid-",
+   "slug": "man-utd-make-major-change-to-pre-match-plans-to-avoid-repeat-void-",
+   "title": "Man Utd make major change to pre-match plans to avoid repeat of training ground protest",
+   "dek": "Mauricio Pochettino’s side made the change ahead of their Champions League clash against RB Leipzig",
+   "description": "Mauricio Pochettino’s side made the change ahead of their Champions League clash against RB Leipzig",
+   "category": "Previews",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T18:53:54.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Mauricio Pochettino’s side made the change ahead of their Champions League clash against RB Leipzig",
+    "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg/960px-Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ardfern — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-we-need-always-remember-diogo-alisson-s-jota-ple",
+   "slug": "we-need-to-always-remember-diogo-alisson-s-jota-pledge-befor-a-ple",
+   "title": "‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
+   "dek": "Liverpool and Porto to pay tribute before Champions League match Forward, who died in 2025, played for both clubs Alisson Becker has said football should always remember…",
+   "description": "Liverpool and Porto to pay tribute before Champions League match Forward, who died in 2025, played for both clubs Alisson Becker has said football should always remember Diogo Jota’s contribution to the game before a tribute to the former Liverpool and Porto forward at Anfield. Two of Jota’s clubs meet in the Champions League on Wednesday when the team captains, Virgil van Dijk and Diogo Costa, will hold commemorative Jota shirts signed by the respective squads. The shirts will be presented to Jota’s wife, Rute, before kick-off. Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-08T18:53:13.000Z",
+   "fetched_at": "2026-12-09T02:00:12.179Z",
+   "body": [
+    "Our briefing: Liverpool and Porto to pay tribute before Champions League match Forward, who died in 2025, played for both clubs Alisson Becker has said football should always remember…",
+    "Liverpool and Porto to pay tribute before Champions League match Forward, who died in 2025, played for both clubs Alisson Becker has said football should always remember Diogo Jota’s contribution to the game before a tribute to the former Liverpool and Porto forward at Anfield. Two of Jota’s clubs meet in the Champions League on Wednesday when the team captains, Virgil van Dijk and Diogo Costa, will hold commemorative Jota shirts signed by the respective squads. The shirts will be presented to Jota’s wife, Rute, before kick-off.",
+    "Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-keane-talks-over-new-york-city-fc-head-coach-job",
+   "slug": "keane-in-talks-over-new-york-city-fc-head-coach-job-h-job",
+   "title": "Keane in talks over New York City FC head coach job",
+   "dek": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+   "description": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-08T18:38:32.000Z",
+   "fetched_at": "2026-12-09T02:00:12.146Z",
+   "body": [
+    "Our briefing: Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+    "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-braintree-town-chairman-resigns-after-players-sa",
+   "slug": "braintree-town-chairman-resigns-after-players-say-wages-have-rs-sa",
+   "title": "Braintree Town chairman resigns after players say wages have not been paid",
+   "dek": "Braintree Town were relegated from the National League last season and had a transfer embargo imposed this summer due to financial difficulties",
+   "description": "Braintree Town were relegated from the National League last season and had a transfer embargo imposed this summer due to financial difficulties",
+   "category": "Transfers & Rumours",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T17:50:25.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Braintree Town were relegated from the National League last season and had a transfer embargo imposed this summer due to financial difficulties",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Soccer_Player_Candace_edwards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": "YHC — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-who-supporting-gianni-infantino-how-many-votes-w",
+   "slug": "who-is-supporting-gianni-infantino-and-how-many-votes-will-s-tes-w",
+   "title": "Who is supporting Gianni Infantino and how many votes will secure re-election as Fifa president?",
+   "dek": "Infantino needs to reach the magic number of 106 votes to secure re-election next March",
+   "description": "Infantino needs to reach the magic number of 106 votes to secure re-election next March",
+   "category": "Tactics & Analysis",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T17:45:54.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Infantino needs to reach the magic number of 106 votes to secure re-election next March",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Petrovskiy_football_stadium_in_SPB.jpg/960px-Petrovskiy_football_stadium_in_SPB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Florstein (Telegram:WikiPhoto.Space) — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-why-crystal-palace-v-man-united-7pm-sunday",
+   "slug": "why-is-crystal-palace-v-man-united-at-7pm-on-sunday-unday",
+   "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
+   "dek": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
+   "description": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
+   "category": "Tactics & Analysis",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-08T16:52:06.000Z",
+   "fetched_at": "2026-12-09T02:00:12.146Z",
+   "body": [
+    "Our briefing: Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Soccer_practice%2C_Crystal_Palace_Park_-_geograph.org.uk_-_7630630.jpg/960px-Soccer_practice%2C_Crystal_Palace_Park_-_geograph.org.uk_-_7630630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Dylan Moore — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-cody-gakpo-closing-liverpool-comeback-ahead-port",
+   "slug": "cody-gakpo-closing-in-on-liverpool-comeback-ahead-of-porto-c--port",
+   "title": "Cody Gakpo closing in on Liverpool comeback ahead of Porto Champions League clash",
+   "dek": "Andoni Iraola has provided an update on the forward’s fitness ahead of Liverpool’s Champions League meeting with Porto",
+   "description": "Andoni Iraola has provided an update on the forward’s fitness ahead of Liverpool’s Champions League meeting with Porto",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T16:32:29.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Andoni Iraola has provided an update on the forward’s fitness ahead of Liverpool’s Champions League meeting with Porto",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Galatasaray_Liverpool_CL_2006.jpg/960px-Galatasaray_Liverpool_CL_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "tekinim — CC BY 2.0"
   },
   {
    "id": "bbc-swindon-appoint-woodman-new-manager",
@@ -49,16 +565,77 @@
    "league": "Football",
    "source": "bbc",
    "sourceName": "BBC Sport",
-   "published": "2026-12-08T16:10:47.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
+   "published": "2026-12-08T16:21:08.000Z",
+   "fetched_at": "2026-12-09T02:00:12.146Z",
    "body": [
     "Our briefing: Swindon Town appoint former Bromley boss Andy Woodman as their new manager on a deal until 2028.",
     "Swindon Town appoint former Bromley boss Andy Woodman as their new manager on a deal until 2028.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+   "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/CPSL_2005_semifinals_-_Esther_Shiner_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": "Robin Glover — CC BY 4.0"
+  },
+  {
+   "id": "independent-ezri-konsa-embraces-battle-returning-william-sal",
+   "slug": "ezri-konsa-embraces-battle-with-returning-william-saliba-for-m-sal",
+   "title": "Ezri Konsa embraces battle with returning William Saliba for Arsenal starting spot",
+   "dek": "Konsa says competing with one of Europe's leading centre-backs is a challenge he welcomes as Mikel Arteta weighs up his defensive options",
+   "description": "Konsa says competing with one of Europe's leading centre-backs is a challenge he welcomes as Mikel Arteta weighs up his defensive options",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T16:19:26.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Konsa says competing with one of Europe's leading centre-backs is a challenge he welcomes as Mikel Arteta weighs up his defensive options",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Arsenal_Stadium_Highbury_east_facade.jpg/960px-Arsenal_Stadium_Highbury_east_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "No machine-readable author provided. Qwghlm~commonswiki assumed (based on copyright claims). — CC BY-SA 3.0"
+  },
+  {
+   "id": "independent-alisson-gives-liverpool-contract-update-ahead-fi",
+   "slug": "alisson-gives-liverpool-contract-update-ahead-of-final-six-m-ad-fi",
+   "title": "Alisson gives Liverpool contract update ahead of final six months of current deal",
+   "dek": "Alisson is into his ninth season at Liverpool but his contract is due to expire next summer",
+   "description": "Alisson is into his ninth season at Liverpool but his contract is due to expire next summer",
+   "category": "Transfers & Rumours",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-08T16:19:04.000Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
+   "body": [
+    "Our briefing: Alisson is into his ninth season at Liverpool but his contract is due to expire next summer",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Magistrates%27_Court%2C_Dale_Street%2C_Liverpool_2018.jpg/960px-Magistrates%27_Court%2C_Dale_Street%2C_Liverpool_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Rodhullandemu — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-manchester-city-say-their-defence-irrefutable-th",
+   "slug": "manchester-city-say-their-defence-is-irrefutable-this-is-the-le-th",
+   "title": "Manchester City say their defence is irrefutable - this is their argument",
+   "dek": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial…",
+   "description": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-08T16:11:05.000Z",
+   "fetched_at": "2026-12-09T02:00:12.145Z",
+   "body": [
+    "Our briefing: BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial…",
+    "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Duke_goalkeeper_v_maryland_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": null
   },
   {
    "id": "independent-man-city-scandal-s-next-step-spreading-fear-thro",
@@ -71,14 +648,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-08T16:10:45.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
+   "fetched_at": "2026-12-09T02:00:12.226Z",
    "body": [
     "Our briefing: There is some desire for a separate investigation into the suitability of Man City directors and their ownership but the prospect of spiralling costs has left the EFL…",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Manchester_City_dressing_room_2022.jpg/960px-Manchester_City_dressing_room_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Christian David — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg/960px-Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Chris Morgan — CC BY-SA 2.0"
   },
   {
    "id": "independent-man-united-latest-protest-updates-police-arrive-",
@@ -111,15 +688,38 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-08T16:08:25.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
+   "fetched_at": "2026-12-09T02:00:12.227Z",
    "body": [
     "Our briefing: The Independent’s football writers Miguel Delaney and Richard Jolly join Lawrence Ostlere to discuss the full 958-page verdict on the Manchester City case. The…",
     "The Independent’s football writers Miguel Delaney and Richard Jolly join Lawrence Ostlere to discuss the full 958-page verdict on the Manchester City case. The extraordinary report lays bare the details behind City’s scheming, but the club will not budge in its insistence of innocence. Miguel explains the latest timeline for the appeal and sanction hearings.",
     "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg/960px-Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Chris Morgan — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/960px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank kumar — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-football-daily-ocado-cl-sico-copa-del-moyes-fa-c",
+   "slug": "daily-from-the-ocado-cl-sico-to-the-copa-del-moyes-the-fa-cu--fa-c",
+   "title": "Daily | From the Ocado clásico to the Copa del Moyes, the FA Cup draw delivers",
+   "dek": "Sign up now! Sign up now! Sign up now? Sign up now! Thanks to a thinly-spread fixture list and a near-total lack of upsets, the weekend’s FA Cup second-round action…",
+   "description": "Sign up now! Sign up now! Sign up now? Sign up now! Thanks to a thinly-spread fixture list and a near-total lack of upsets, the weekend’s FA Cup second-round action lacked much sparkle. Wimborne Town’s run was ended in clinical fashion by Bradford City, 2-0 winners in Dorset on Friday night, which means we’re now following the Bantams into the third round. “They came out and had a go, but we were in control for the whole game,” tooted Bradford boss (and Championship Manager legend) Michael Duff, pouring cold water on the part-timers’ party. Duff’s side might find the going tougher in the next round, with Arsenal heading to Valley Parade after Monday’s blockbuster third-round draw . Continue reading...",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-08T16:03:23.000Z",
+   "fetched_at": "2026-12-09T02:00:12.182Z",
+   "body": [
+    "Our briefing: Sign up now! Sign up now! Sign up now? Sign up now! Thanks to a thinly-spread fixture list and a near-total lack of upsets, the weekend’s FA Cup second-round action…",
+    "Sign up now! Sign up now! Sign up now?",
+    "Sign up now! Thanks to a thinly-spread fixture list and a near-total lack of upsets, the weekend’s FA Cup second-round action lacked much sparkle. Wimborne Town’s run was ended in clinical fashion by Bradford City, 2-0 winners in Dorset on Friday night, which means we’re now following the Bantams into the third round.",
+    "“They came out and had a go, but we were in control for the whole game,” tooted Bradford boss (and Championship Manager legend) Michael Duff, pouring cold water on the part-timers’ party. Duff’s side might find the going tougher in the next round, with Arsenal heading to Valley Parade after Monday’s blockbuster third-round draw . Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duke_soccer_match_1963.jpg/960px-Duke_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
   },
   {
    "id": "independent-mikel-arteta-urges-arsenal-seize-chance-end-winl",
@@ -132,7 +732,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-08T15:54:35.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
+   "fetched_at": "2026-12-09T02:00:12.227Z",
    "body": [
     "Our briefing: The Gunners have gone five games without a victory and face a crucial Champions League test against Jose Mourinho’s side at the Emirates",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
@@ -174,14 +774,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-08T15:26:33.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
+   "fetched_at": "2026-12-09T02:00:12.227Z",
    "body": [
     "Our briefing: Manchester United will host RB Leipzig at Old Trafford on Tuesday night",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Leipzig_stadium.jpg/960px-Leipzig_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Panorama_Leipzig_Richtung_Westen_von_Tower_2013.jpg/960px-Panorama_Leipzig_Richtung_Westen_von_Tower_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Tuxyso — CC BY-SA 3.0"
   },
   {
    "id": "independent-liverpool-porto-pay-tribute-diogo-jota-before-ch",
@@ -194,14 +794,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-08T15:02:59.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
+   "fetched_at": "2026-12-09T02:00:12.227Z",
    "body": [
     "Our briefing: Jota scored nine goals while on loan at Porto early in his career",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Magistrates%27_Court%2C_Dale_Street%2C_Liverpool_2018.jpg/960px-Magistrates%27_Court%2C_Dale_Street%2C_Liverpool_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Rodhullandemu — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
   },
   {
    "id": "bbc-championship-refereeing-standards-must-improve-m",
@@ -228,638 +828,22 @@
    "id": "guardian-sam-kerr-s-stats-are-consistent-so-why-does-it-f",
    "slug": "sam-kerr-s-stats-are-consistent-so-why-does-it-feel-like-her--it-f",
    "title": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
-   "dek": "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas set-up A few minutes before the…",
-   "description": "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas set-up A few minutes before the Matildas took to the field for their second friendly against Colombia in Geelong last week, a scattering of substitutes, anonymised by their identical warm-up jackets, quietly trickled out of the tunnel and took their spots on the sideline benches. As the stadium announcer trumpeted out the names of the starting team, with increased enthusiasm for names like Mary Fowler, Ellie Carpenter and Kyra Cooney-Cross, it slowly dawned upon the rest of the stadium that Sam Kerr was not among them. Continue reading...",
+   "dek": "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas’ setup Sign up for our weekly…",
+   "description": "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas’ setup Sign up for our weekly round-up of women’s football A few minutes before the Matildas took to the field for their second friendly against Colombia in Geelong last week, a scattering of substitutes, anonymised by their identical warm-up jackets, quietly trickled out of the tunnel and took their spots on the sideline benches. As the stadium announcer trumpeted out the names of the starting team, with increased enthusiasm for names like Mary Fowler, Ellie Carpenter and Kyra Cooney-Cross, it slowly dawned upon the rest of the stadium that Sam Kerr was not among them. Continue reading...",
    "category": "Transfers & Rumours",
    "league": "Football",
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-08T14:00:41.000Z",
-   "fetched_at": "2026-12-08T16:19:43.027Z",
+   "fetched_at": "2026-12-09T02:00:12.180Z",
    "body": [
-    "Our briefing: Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas set-up A few minutes before the…",
-    "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas set-up A few minutes before the Matildas took to the field for their second friendly against Colombia in Geelong last week, a scattering of substitutes, anonymised by their identical warm-up jackets, quietly trickled out of the tunnel and took their spots on the sideline benches. As the stadium announcer trumpeted out the names of the starting team, with increased enthusiasm for names like Mary Fowler, Ellie Carpenter and Kyra Cooney-Cross, it slowly dawned upon the rest of the stadium that Sam Kerr was not among them. Continue reading...",
+    "Our briefing: Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas’ setup Sign up for our weekly…",
+    "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas’ setup Sign up for our weekly round-up of women’s football A few minutes before the Matildas took to the field for their second friendly against Colombia in Geelong last week, a scattering of substitutes, anonymised by their identical warm-up jackets, quietly trickled out of the tunnel and took their spots on the sideline benches. As the stadium announcer trumpeted out the names of the starting team, with increased enthusiasm for names like Mary Fowler, Ellie Carpenter and Kyra Cooney-Cross, it slowly dawned upon the rest of the stadium that Sam Kerr was not among them. Continue reading...",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Soccer_Player_Candace_edwards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": "YHC — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-man-utd-fan-group-rules-out-protest-before-leipz",
-   "slug": "man-utd-fan-group-rules-out-protest-before-leipzig-game-leipz",
-   "title": "Man Utd fan group rules out protest before Leipzig game",
-   "dek": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign…",
-   "description": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T13:07:35.000Z",
-   "fetched_at": "2026-12-08T16:19:42.957Z",
-   "body": [
-    "Our briefing: Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign…",
-    "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Manchester_United_Old_Trafford_%28cropped%29.jpg/960px-Manchester_United_Old_Trafford_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
-  },
-  {
-   "id": "bbc-football-s-hidden-climate-costs-could-clubs-go-o",
-   "slug": "football-s-hidden-climate-costs-could-clubs-go-out-of-busine--go-o",
-   "title": "Football's hidden climate costs - could clubs go out of business?",
-   "dek": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a…",
-   "description": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T12:54:30.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a…",
-    "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "independent-lionel-messi-admits-he-has-struggled-motivation-",
-   "slug": "lionel-messi-admits-he-has-struggled-for-motivation-as-he-co-tion-",
-   "title": "Lionel Messi admits he has struggled for motivation as he considers future",
-   "dek": "The Inter Miami forward is contracted until 2028 but says he will assess his future one season at a time after a demanding year.",
-   "description": "The Inter Miami forward is contracted until 2028 but says he will assess his future one season at a time after a demanding year.",
-   "category": "Transfers & Rumours",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-08T12:41:13.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
-   "body": [
-    "Our briefing: The Inter Miami forward is contracted until 2028 but says he will assess his future one season at a time after a demanding year.",
-    "The Inter Miami forward is contracted until 2028 but says he will assess his future one season at a time after a demanding year.",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by The Independent."
    ],
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif/lossy-page1-960px-Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Jukka Kuusisto — CC BY 4.0"
-  },
-  {
-   "id": "guardian-carla-ward-shapes-golden-generation-republic-ire",
-   "slug": "carla-ward-shapes-golden-generation-as-republic-of-ireland-h-c-ire",
-   "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
-   "dek": "Head coach has proved to be what the team needed, helped by Irish greats Katie McCabe and Denise O’Sullivan When the final whistle blew on Saturday at a sold-out Aviva…",
-   "description": "Head coach has proved to be what the team needed, helped by Irish greats Katie McCabe and Denise O’Sullivan When the final whistle blew on Saturday at a sold-out Aviva Stadium in Dublin, tears fell, voices cracked and jubilation echoed. It was the biggest crowd for a women’s football match in Ireland. Victory against Poland confirmed the Republic of Ireland’s place at the Women’s World Cup in 2027 and bookended an extraordinary 10-year journey for the team. The head coach, Carla Ward, stood on the touchline, taking it all in. It wasn’t long before she was embraced by her seven-year-old daughter, Hartley, who had surprised her by flying in from England to celebrate, despite starring in a nativity play at 10am the next day. It was scarcely believable that just 19 months earlier, Ward had stood on a touchline in Koper, Slovenia, when the final whistle blew on a 4-0 defeat for her Ireland side. Continue reading...",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T12:14:00.000Z",
-   "fetched_at": "2026-12-08T16:19:43.027Z",
-   "body": [
-    "Our briefing: Head coach has proved to be what the team needed, helped by Irish greats Katie McCabe and Denise O’Sullivan When the final whistle blew on Saturday at a sold-out Aviva…",
-    "Head coach has proved to be what the team needed, helped by Irish greats Katie McCabe and Denise O’Sullivan When the final whistle blew on Saturday at a sold-out Aviva Stadium in Dublin, tears fell, voices cracked and jubilation echoed. It was the biggest crowd for a women’s football match in Ireland. Victory against Poland confirmed the Republic of Ireland’s place at the Women’s World Cup in 2027 and bookended an extraordinary 10-year journey for the team.",
-    "The head coach, Carla Ward, stood on the touchline, taking it all in. It wasn’t long before she was embraced by her seven-year-old daughter, Hartley, who had surprised her by flying in from England to celebrate, despite starring in a nativity play at 10am the next day. It was scarcely believable that just 19 months earlier, Ward had stood on a touchline in Koper, Slovenia, when the final whistle blew on a 4-0 defeat for her Ireland side.",
-    "Continue reading...",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Duke_goalkeeper_v_maryland_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": null
-  },
-  {
-   "id": "guardian-lionel-messi-taking-future-year-year-but-commits",
-   "slug": "lionel-messi-taking-future-year-by-year-but-commits-to-inter-mmits",
-   "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-   "dek": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors…",
-   "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-   "category": "News",
-   "league": "Serie A",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T11:50:54.000Z",
-   "fetched_at": "2026-12-08T16:19:43.027Z",
-   "body": [
-    "Our briefing: Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors…",
-    "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign.",
-    "Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stadio_Giuseppe_Meazza_inter_vs_ac_milan_tifo.jpg/960px-Stadio_Giuseppe_Meazza_inter_vs_ac_milan_tifo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Vincenzo.togni — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-when-women-s-world-cup-draw-how-does-it-work",
-   "slug": "when-is-the-women-s-world-cup-draw-and-how-does-it-work--work",
-   "title": "When is the Women's World Cup draw and how does it work?",
-   "dek": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
-   "description": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T11:33:47.000Z",
-   "fetched_at": "2026-12-08T16:19:42.959Z",
-   "body": [
-    "Our briefing: Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
-    "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duke_soccer_match_1963.jpg/960px-Duke_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "guardian-david-squires-protests-problems-manchester-s-meg",
-   "slug": "david-squires-on-protests-and-problems-for-manchester-s-mega-s-meg",
-   "title": "David Squires on … protests and problems for Manchester’s mega-clubs",
-   "dek": "Our cartoonist on a fraught weekend as United fans blockaded their own team bus and the full judgment on City’s guilty verdict was published Buy a copy of a cartoon in…",
-   "description": "Our cartoonist on a fraught weekend as United fans blockaded their own team bus and the full judgment on City’s guilty verdict was published Buy a copy of a cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T11:23:13.000Z",
-   "fetched_at": "2026-12-08T16:19:43.026Z",
-   "body": [
-    "Our briefing: Our cartoonist on a fraught weekend as United fans blockaded their own team bus and the full judgment on City’s guilty verdict was published Buy a copy of a cartoon in…",
-    "Our cartoonist on a fraught weekend as United fans blockaded their own team bus and the full judgment on City’s guilty verdict was published Buy a copy of a cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Petrovskiy_football_stadium_in_SPB.jpg/960px-Petrovskiy_football_stadium_in_SPB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Florstein (Telegram:WikiPhoto.Space) — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-he-changed-everything-man-who-had-juve-adopt-not",
-   "slug": "he-changed-everything-the-man-who-had-juve-adopt-notts-black-t-not",
-   "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
-   "dek": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon…",
-   "description": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T11:01:45.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon…",
-    "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "guardian-england-republic-ireland-book-world-cup-spots-wo",
-   "slug": "england-and-republic-of-ireland-book-world-cup-spots-women-s-ts-wo",
-   "title": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
-   "dek": "Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to…",
-   "description": "Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lionesses secured their World Cup spot with a 7-0 aggregate win over Ukraine as Lucy Bronze celebrated her 150th cap . The panel discuss Sarina Wiegman’s tactical experimentation, the emergence of young talent and whether England are genuine contenders for next summer’s tournament. Jubilant scenes erupted at a sold-out Aviva Stadium as the Republic of Ireland qualified for their second consecutive World Cup. The panel reflect on Carla Ward’s impact and what qualification could mean for the growth of women’s football in Ireland. Continue reading...",
-   "category": "News",
-   "league": "International",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T10:58:16.000Z",
-   "fetched_at": "2026-12-08T16:19:43.031Z",
-   "body": [
-    "Our briefing: Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to…",
-    "Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lionesses secured their World Cup spot with a 7-0 aggregate win over Ukraine as Lucy Bronze celebrated her 150th cap . The panel discuss Sarina Wiegman’s tactical experimentation, the emergence of young talent and whether England are genuine contenders for next summer’s tournament.",
-    "Jubilant scenes erupted at a sold-out Aviva Stadium as the Republic of Ireland qualified for their second consecutive World Cup. The panel reflect on Carla Ward’s impact and what qualification could mean for the growth of women’s football in Ireland. Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/CPSL_2005_semifinals_-_Esther_Shiner_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": "Robin Glover — CC BY 4.0"
-  },
-  {
-   "id": "independent-paul-scholes-urges-martin-odegaard-take-simple-a",
-   "slug": "paul-scholes-urges-martin-odegaard-to-take-simple-advice-to--ple-a",
-   "title": "Paul Scholes urges Martin Odegaard to take simple advice to improve Arsenal form",
-   "dek": "The former Manchester United midfielder believes the Arsenal captain’s role needs to change after a poor run of form for Mikel Arteta’s side, despite remaining at the top…",
-   "description": "The former Manchester United midfielder believes the Arsenal captain’s role needs to change after a poor run of form for Mikel Arteta’s side, despite remaining at the top of the Premier League",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-08T10:55:56.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
-   "body": [
-    "Our briefing: The former Manchester United midfielder believes the Arsenal captain’s role needs to change after a poor run of form for Mikel Arteta’s side, despite remaining at the top…",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Arsenal_Stadium_Highbury_east_facade.jpg/960px-Arsenal_Stadium_Highbury_east_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "No machine-readable author provided. Qwghlm~commonswiki assumed (based on copyright claims). — CC BY-SA 3.0"
-  },
-  {
-   "id": "bbc-northampton-name-ex-york-boss-maynard-manager",
-   "slug": "northampton-name-ex-york-boss-maynard-as-manager-nager",
-   "title": "Northampton name ex-York boss Maynard as manager",
-   "dek": "Northampton Town appoint former York City boss Stuart Maynard as their new manager.",
-   "description": "Northampton Town appoint former York City boss Stuart Maynard as their new manager.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T10:48:43.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: Northampton Town appoint former York City boss Stuart Maynard as their new manager.",
-    "Northampton Town appoint former York City boss Stuart Maynard as their new manager.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
-  },
-  {
-   "id": "guardian-east-asian-football-federations-back-infantino-r",
-   "slug": "east-asian-football-federations-back-infantino-re-election-i-ino-r",
-   "title": "East Asian football federations back Infantino re-election in blow to Tashima",
-   "dek": "South Korea and China among eight to back Infantino Tashima planning to run against incumbent in election Eight East Asian football federations including China and North…",
-   "description": "South Korea and China among eight to back Infantino Tashima planning to run against incumbent in election Eight East Asian football federations including China and North Korea said they are backing Gianni Infantino for re-election as Fifa president, in a blow to the Japanese candidate Kozo Tashima. The East Asian Football Federation, which is made up of 10 member associations, held an executive committee meeting in China on Monday attended by Infantino as he shores up support for the vote in March. Continue reading...",
-   "category": "Injuries",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T10:17:31.000Z",
-   "fetched_at": "2026-12-08T16:19:43.026Z",
-   "body": [
-    "Our briefing: South Korea and China among eight to back Infantino Tashima planning to run against incumbent in election Eight East Asian football federations including China and North…",
-    "South Korea and China among eight to back Infantino Tashima planning to run against incumbent in election Eight East Asian football federations including China and North Korea said they are backing Gianni Infantino for re-election as Fifa president, in a blow to the Japanese candidate Kozo Tashima. The East Asian Football Federation, which is made up of 10 member associations, held an executive committee meeting in China on Monday attended by Infantino as he shores up support for the vote in March. Continue reading...",
-    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Health_Report-_Soccer_Concussions.webm/500px-Health_Report-_Soccer_Concussions.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "imageCredit": null
-  },
-  {
-   "id": "independent-declan-rice-signs-new-long-term-arsenal-contract",
-   "slug": "declan-rice-signs-new-long-term-arsenal-contract-tract",
-   "title": "Declan Rice signs new long-term Arsenal contract",
-   "dek": "Rice has penned a deal until 2031, with the option of a further year",
-   "description": "Rice has penned a deal until 2031, with the option of a further year",
-   "category": "Transfers & Rumours",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-08T10:12:26.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
-   "body": [
-    "Our briefing: Rice has penned a deal until 2031, with the option of a further year",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Land_transfer_to_town_of_Watertown_of_certain_arsenal_property%2C_15_Aug_68_-_DPLA_-_bba2dd9976f09e5230fdc303b496e31a.jpg/960px-Land_transfer_to_town_of_Watertown_of_certain_arsenal_property%2C_15_Aug_68_-_DPLA_-_bba2dd9976f09e5230fdc303b496e31a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "guardian-place-joy-became-place-war-can-abbasiyyin-stadiu",
-   "slug": "a-place-of-joy-became-a-place-of-war-can-the-abbasiyyin-stad-tadiu",
-   "title": "‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
-   "dek": "Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place…",
-   "description": "Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jamal al-Sharif celebrated his breakthrough now exists only in his memories. It was in the catacombs of the Abbasiyyin Stadium in Damascus, spring of 1983. Al-Sharif looked nervously at a door. Shortly after, the president of the Syrian Football Federation emerged and informed al-Sharif he would be refereeing the Syrian Cup final for the first time. Al-Sharif was delighted. He had grown up in Damascus and watched dozens of matches at the Abbasiyyin Stadium, Syria’s most important sporting venue. More than 43 years later, al‑Sharif opens a heavy door and finds himself back in the room where he had received the joyful news. The furniture has disappeared; the windows are shattered. A door frame is riddled with bullet holes. Soot and smoke have left black stains on the walls. There is a metallic smell. “I hope,” he says, “that we will be able to rebuild this stadium one day.” Continue reading...",
-   "category": "News",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T10:00:57.000Z",
-   "fetched_at": "2026-12-08T16:19:43.026Z",
-   "body": [
-    "Our briefing: Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place…",
-    "Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jamal al-Sharif celebrated his breakthrough now exists only in his memories. It was in the catacombs of the Abbasiyyin Stadium in Damascus, spring of 1983. Al-Sharif looked nervously at a door.",
-    "Shortly after, the president of the Syrian Football Federation emerged and informed al-Sharif he would be refereeing the Syrian Cup final for the first time. Al-Sharif was delighted. He had grown up in Damascus and watched dozens of matches at the Abbasiyyin Stadium, Syria’s most important sporting venue.",
-    "More than 43 years later, al‑Sharif opens a heavy door and finds himself back in the room where he had received the joyful news. The furniture has disappeared; the windows are shattered. A door frame is riddled with bullet holes.",
-    "Soot and smoke have left black stains on the walls. There is a metallic smell. “I hope,” he says, “that we will be able to rebuild this stadium one day.",
-    "” Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-how-follow-champions-league-bbc",
-   "slug": "how-to-follow-the-champions-league-on-the-bbc-e-bbc",
-   "title": "How to follow the Champions League on the BBC",
-   "dek": "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
-   "description": "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
-   "category": "Tactics & Analysis",
-   "league": "Champions League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T09:51:36.000Z",
-   "fetched_at": "2026-12-08T16:19:42.959Z",
-   "body": [
-    "Our briefing: The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
-    "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg/960px-Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-watch-rangers-go-top-beating-hibs-amid-controver",
-   "slug": "watch-rangers-go-top-by-beating-hibs-amid-controversy-rover",
-   "title": "Watch: Rangers go top by beating Hibs amid controversy",
-   "dek": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
-   "description": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T09:04:50.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
-    "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ibrox_Stadium%2C_Rangers_FC.jpg/960px-Ibrox_Stadium%2C_Rangers_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Lesterhobbes764 — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-i-learned-ronaldo-nani-now-nusa-takes-man-utd",
-   "slug": "i-learned-from-ronaldo-and-nani-now-nusa-takes-on-man-utd-n-utd",
-   "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
-   "dek": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-   "description": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T08:59:42.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-    "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/25_July_2010_Kansas_City_Wizards_vs_Manchester_United_friendly.jpg/960px-25_July_2010_Kansas_City_Wizards_vs_Manchester_United_friendly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Conman33 — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-rodri-barca-s-missing-piece-champions-league-jig",
-   "slug": "is-rodri-barca-s-missing-piece-of-champions-league-jigsaw-e-jig",
-   "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
-   "dek": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
-   "description": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
-   "category": "News",
-   "league": "Champions League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T08:46:12.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
-    "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "bbc-speed-merchant-mbaye-only-getting-started-villa",
-   "slug": "speed-merchant-mbaye-only-getting-started-at-villa-villa",
-   "title": "Speed merchant Mbaye only getting started at Villa",
-   "dek": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League…",
-   "description": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T08:22:28.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League…",
-    "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kashima_Soccer_Stadium_6.jpg/960px-Kashima_Soccer_Stadium_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-arsenal-midfielder-rice-commits-new-long-term-co",
-   "slug": "arsenal-midfielder-rice-commits-to-new-long-term-contract-rm-co",
-   "title": "Arsenal midfielder Rice commits to new long-term contract",
-   "dek": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
-   "description": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
-   "category": "Transfers & Rumours",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T08:11:06.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
-    "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/NDL11904200_Notice_of_Transfer_of_Equipment_Report_%28Shirahama_Arsenal%2C_Osaka_Arsenal%2C_etc.%29_part1.pdf/page1-960px-NDL11904200_Notice_of_Transfer_of_Equipment_Report_%28Shirahama_Arsenal%2C_Osaka_Arsenal%2C_etc.%29_part1.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "independent-barcelona-vs-man-city-tv-channel-kick-off-time-h",
-   "slug": "is-barcelona-vs-man-city-on-tv-channel-kick-off-time-and-how-ime-h",
-   "title": "Is Barcelona vs Man City on TV? Channel, kick-off time and how to watch Champions League clash",
-   "dek": "Manchester City face an almighty test in their bid to get back to winning ways in the Champions League as they travel to title in-form giants Barcelona .",
-   "description": "Manchester City face an almighty test in their bid to get back to winning ways in the Champions League as they travel to title in-form giants Barcelona .",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-08T08:09:53.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
-   "body": [
-    "Our briefing: Manchester City face an almighty test in their bid to get back to winning ways in the Champions League as they travel to title in-form giants Barcelona .",
-    "Manchester City face an almighty test in their bid to get back to winning ways in the Champions League as they travel to title in-form giants Barcelona .",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/960px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "guardian-defending-our-city-marseille-fans-focus-amid-hor",
-   "slug": "defending-our-city-marseille-fans-in-focus-amid-horrendous-v-d-hor",
-   "title": "‘Defending our city’: Marseille fans in focus amid horrendous violence and anti-racism march",
-   "dek": "Recent attack on Levski Sofia fans has shone spotlight on the club’s 7,000-strong ultra group South Winners It was about five minutes before Pierre-Emile Højbjerg’s…",
-   "description": "Recent attack on Levski Sofia fans has shone spotlight on the club’s 7,000-strong ultra group South Winners It was about five minutes before Pierre-Emile Højbjerg’s dramatic late winner for Marseille in the Derby de la Mediterranée when the South Winners made their point. “ Bibi on est tous avec toi [Bibi we are all with you]” read the message among the blanket of orange in the upper section of State Vélodrome’s Virage Sud stand behind the goal being defended by Nice. A few days earlier, a 27‑year‑old man, apparently a member of the group, was formally placed under investigation for aggravated violence before the Europa League game against Levski Sofia . He has reportedly admitted to using a belt and a stick to attack supporters of the Bulgarian club after they were seen performing Nazi salutes. Continue reading...",
-   "category": "News",
-   "league": "Ligue 1",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T08:00:55.000Z",
-   "fetched_at": "2026-12-08T16:19:43.027Z",
-   "body": [
-    "Our briefing: Recent attack on Levski Sofia fans has shone spotlight on the club’s 7,000-strong ultra group South Winners It was about five minutes before Pierre-Emile Højbjerg’s…",
-    "Recent attack on Levski Sofia fans has shone spotlight on the club’s 7,000-strong ultra group South Winners It was about five minutes before Pierre-Emile Højbjerg’s dramatic late winner for Marseille in the Derby de la Mediterranée when the South Winners made their point. “ Bibi on est tous avec toi [Bibi we are all with you]” read the message among the blanket of orange in the upper section of State Vélodrome’s Virage Sud stand behind the goal being defended by Nice. A few days earlier, a 27‑year‑old man, apparently a member of the group, was formally placed under investigation for aggravated violence before the Europa League game against Levski Sofia .",
-    "He has reportedly admitted to using a belt and a stick to attack supporters of the Bulgarian club after they were seen performing Nazi salutes. Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/FC_Salzburg_gegen_Olympique_Marseille_%283._Mai_2018%29_34.jpg/960px-FC_Salzburg_gegen_Olympique_Marseille_%283._Mai_2018%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Werner100359 — CC BY-SA 4.0"
-  },
-  {
-   "id": "guardian-100-best-female-footballers-world-2026-nos-100-7",
-   "slug": "the-100-best-female-footballers-in-the-world-2026-nos-100-71-100-7",
-   "title": "The 100 best female footballers in the world 2026 – Nos 100-71",
-   "dek": "Signe Gaupset, Sofia Cantore and Bernadette Kakounan are three of the players among the first 30 in our countdown 2025 list | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 |…",
-   "description": "Signe Gaupset, Sofia Cantore and Bernadette Kakounan are three of the players among the first 30 in our countdown 2025 list | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 Subscribe to Moving the Goalposts, our free newsletter Meet the judges Continue reading...",
-   "category": "News",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T08:00:54.000Z",
-   "fetched_at": "2026-12-08T16:19:43.026Z",
-   "body": [
-    "Our briefing: Signe Gaupset, Sofia Cantore and Bernadette Kakounan are three of the players among the first 30 in our countdown 2025 list | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 |…",
-    "Signe Gaupset, Sofia Cantore and Bernadette Kakounan are three of the players among the first 30 in our countdown 2025 list | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 Subscribe to Moving the Goalposts, our free newsletter Meet the judges Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "guardian-damning-body-evidence-ruling-without-precedent-y",
-   "slug": "a-damning-body-of-evidence-a-ruling-without-precedent-yet-ci-ent-y",
-   "title": "A damning body of evidence, a ruling without precedent, yet City fight to the death | David Conn",
-   "dek": "Club are expected to stick to an argument about funding via a rarefied royal body at the imminent appeal hearing There is, of course, still the appeal to come. In that…",
-   "description": "Club are expected to stick to an argument about funding via a rarefied royal body at the imminent appeal hearing There is, of course, still the appeal to come. In that process, it appears Manchester City’s executives and their cadre of lawyers will argue that the three senior professionals on the disciplinary commission just got it all wrong in their eye‑watering 958-page ruling of mountainous wrongdoing. That Graeme McPherson KC, another very experienced commercial lawyer, Raj Parker, and a forensic accountant David Stern, who ploughed through “many tens of thousands of pages” of evidence, considered 42 days of hearings, then took almost two years over publishing their decision, mistook the “irrefutable evidence” City had presented of their innocence. The commission addressed City’s defence squarely within the staggering ruling and findings, that the club financially cheated for nine seasons, from 2009-10 to 2017-18, serially breaching the duty to act in “utmost good faith” towards the league and its other clubs, then obstructed the Premier League’s investigation into this wrongdoing for years. Continue reading...",
-   "category": "News",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-08T08:00:54.000Z",
-   "fetched_at": "2026-12-08T16:19:43.027Z",
-   "body": [
-    "Our briefing: Club are expected to stick to an argument about funding via a rarefied royal body at the imminent appeal hearing There is, of course, still the appeal to come. In that…",
-    "Club are expected to stick to an argument about funding via a rarefied royal body at the imminent appeal hearing There is, of course, still the appeal to come. In that process, it appears Manchester City’s executives and their cadre of lawyers will argue that the three senior professionals on the disciplinary commission just got it all wrong in their eye‑watering 958-page ruling of mountainous wrongdoing. That Graeme McPherson KC, another very experienced commercial lawyer, Raj Parker, and a forensic accountant David Stern, who ploughed through “many tens of thousands of pages” of evidence, considered 42 days of hearings, then took almost two years over publishing their decision, mistook the “irrefutable evidence” City had presented of their innocence.",
-    "The commission addressed City’s defence squarely within the staggering ruling and findings, that the club financially cheated for nine seasons, from 2009-10 to 2017-18, serially breaching the duty to act in “utmost good faith” towards the league and its other clubs, then obstructed the Premier League’s investigation into this wrongdoing for years. Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "bbc-listen-rangers-win-hibs-rage-while-scotland-have",
-   "slug": "listen-rangers-win-hibs-rage-while-scotland-have-mountain-to--have",
-   "title": "Listen: Rangers win, Hibs rage while Scotland have mountain to climb",
-   "dek": "Penalty controversy, David Gray's Killie appointment and Scotland's Euro 2028 hopes.",
-   "description": "Penalty controversy, David Gray's Killie appointment and Scotland's Euro 2028 hopes.",
-   "category": "News",
-   "league": "International",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T08:00:00.000Z",
-   "fetched_at": "2026-12-08T16:19:42.960Z",
-   "body": [
-    "Our briefing: Penalty controversy, David Gray's Killie appointment and Scotland's Euro 2028 hopes.",
-    "Penalty controversy, David Gray's Killie appointment and Scotland's Euro 2028 hopes.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Balmoral_Stadium_-_home_of_Cove_Rangers_FC_%28geograph_6062102%29.jpg/960px-Balmoral_Stadium_-_home_of_Cove_Rangers_FC_%28geograph_6062102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Peter Moore — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-celtic-eye-6m-rated-hacken-teen-doumbia-gossip",
-   "slug": "celtic-eye-6m-rated-hacken-teen-doumbia-gossip-ossip",
-   "title": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
-   "dek": "Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe.",
-   "description": "Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T07:23:40.000Z",
-   "fetched_at": "2026-12-08T16:19:42.960Z",
-   "body": [
-    "Our briefing: Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe.",
-    "Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg/960px-Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Vincenzo.togni — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-messi-considering-future-year-year",
-   "slug": "messi-considering-future-year-by-year--year",
-   "title": "Messi considering future 'year by year'",
-   "dek": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult…",
-   "description": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T07:22:25.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult…",
-    "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "independent-matheus-cunha-provides-man-united-rare-cause-hop",
-   "slug": "matheus-cunha-provides-man-united-with-rare-cause-for-hope-a-e-hop",
-   "title": "Matheus Cunha provides Man United with rare cause for hope ahead of RB Leipzig reunion",
-   "dek": "Cunha’s form has been mixed this season but he has been responsible for some of United’s rare highs, and Mauricio Pochettino will need the Brazilian’s penchant for the…",
-   "description": "Cunha’s form has been mixed this season but he has been responsible for some of United’s rare highs, and Mauricio Pochettino will need the Brazilian’s penchant for the spectacular in a major Champions League test",
-   "category": "Previews",
-   "league": "Bundesliga",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-08T07:12:32.000Z",
-   "fetched_at": "2026-12-08T16:19:43.141Z",
-   "body": [
-    "Our briefing: Cunha’s form has been mixed this season but he has been responsible for some of United’s rare highs, and Mauricio Pochettino will need the Brazilian’s penchant for the…",
-    "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2029_by_Stepro.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2029_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-pochettino-s-attacking-tactics-need-time-but-ear",
-   "slug": "pochettino-s-attacking-tactics-need-time-but-early-signs-imp-t-ear",
-   "title": "Pochettino's attacking tactics need time but early signs impressive",
-   "dek": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-   "description": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-   "category": "Transfers & Rumours",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-08T06:50:32.000Z",
-   "fetched_at": "2026-12-08T16:19:42.958Z",
-   "body": [
-    "Our briefing: Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-    "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Badalik_Szabolcs_Hungarian_beach_soccer_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": "Pacsottiti — CC BY 4.0"
   }
  ]
 }
