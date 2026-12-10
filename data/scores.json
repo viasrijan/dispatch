@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-10T05:52:43.693Z",
+ "generated_at": "2026-12-10T22:04:04.079Z",
  "matches": [
+  {
+   "league": "Bundesliga",
+   "home": "Hamburg SV",
+   "away": "Schalke 04",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Fri, December 11th at 2:30 PM EST",
+   "date": "2026-12-11T19:30Z"
+  },
   {
    "league": "La Liga",
    "home": "Elche",
@@ -91,19 +104,6 @@
    "clock": "",
    "time": "Fri, December 11th at 2:45 PM EST",
    "date": "2026-12-11T19:45Z"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Hamburg SV",
-   "away": "Schalke 04",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
-   "clock": "",
-   "time": "Fri, December 11th at 2:30 PM EST",
-   "date": "2026-12-11T19:30Z"
   }
  ]
 }
