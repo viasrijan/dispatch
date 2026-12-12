@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T05:18:46.693Z",
- "updated_utc": "2026-12-12T05:18Z",
- "cycle": 29950878,
+ "generated_at": "2026-12-12T20:57:48.626Z",
+ "updated_utc": "2026-12-12T20:57Z",
+ "cycle": 29951817,
  "sources_used": [
   {
    "id": "bbc",
@@ -14,13 +14,9 @@
   {
    "id": "independent",
    "name": "The Independent"
-  },
-  {
-   "id": "espn",
-   "name": "ESPN FC"
   }
  ],
- "hero_id": "bbc-first-look-fairy-tale-comedy-about-troll-ghost-w",
+ "hero_id": "bbc-verbruggen-man-utd-radar-sunday-s-gossip",
  "articles": [
   {
    "id": "bbc-first-look-fairy-tale-comedy-about-troll-ghost-w",
@@ -43,6 +39,683 @@
    "imageCredit": "John Shorten — CC BY 4.0"
   },
   {
+   "id": "independent-man-city-chelsea-show-their-spirit-expensive-fla",
+   "slug": "man-city-and-chelsea-show-their-spirit-and-expensive-flaws-i-e-fla",
+   "title": "Man City and Chelsea show their spirit and expensive flaws in chaotic draw",
+   "dek": "Manchester City 3-3 Chelsea: Enzo Maresca and Xabi Alonso want their sides to have control but a madcap game defined by defensive errors saw both teams throw away leads…",
+   "description": "Manchester City 3-3 Chelsea: Enzo Maresca and Xabi Alonso want their sides to have control but a madcap game defined by defensive errors saw both teams throw away leads in the December rain",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T20:46:33.000Z",
+   "fetched_at": "2026-12-12T20:57:38.299Z",
+   "body": [
+    "Our briefing: Manchester City 3-3 Chelsea: Enzo Maresca and Xabi Alonso want their sides to have control but a madcap game defined by defensive errors saw both teams throw away leads…",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Chelsea_Randall_at_Adelaide%E2%80%93Sydney_AFLW_Round_1_match_%28028A9959%29.jpg/960px-Chelsea_Randall_at_Adelaide%E2%80%93Sydney_AFLW_Round_1_match_%28028A9959%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Yu Chu Chin — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-jesus-scores-double-barcelona-put-six-past-malag",
+   "slug": "jesus-scores-double-as-barcelona-put-six-past-malaga-malag",
+   "title": "Jesus scores double as Barcelona put six past Malaga",
+   "dek": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+   "description": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+   "category": "News",
+   "league": "La Liga",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T20:42:26.000Z",
+   "fetched_at": "2026-12-12T20:57:38.092Z",
+   "body": [
+    "Our briefing: Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+    "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg/960px-LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Paolo Costa Baldi — CC BY-SA 3.0"
+  },
+  {
+   "id": "bbc-verbruggen-man-utd-radar-sunday-s-gossip",
+   "slug": "verbruggen-on-man-utd-radar-sunday-s-gossip-ossip",
+   "title": "Verbruggen on Man Utd radar - Sunday's gossip",
+   "dek": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+   "description": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T20:33:13.000Z",
+   "fetched_at": "2026-12-12T20:57:38.091Z",
+   "body": [
+    "Our briefing: Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+    "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/960px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
+  },
+  {
+   "id": "independent-morgan-rogers-cole-palmer-respond-after-gary-nev",
+   "slug": "morgan-rogers-and-cole-palmer-respond-after-gary-neville-s-a-y-nev",
+   "title": "Morgan Rogers and Cole Palmer respond after Gary Neville’s ‘arrogance’ claim on hotel incident",
+   "dek": "Chelsea team-mates Palmer and Rogers were spotted being refused entry to a hotel, as part of a group of 12 people, in the early hours of Monday morning – before they both…",
+   "description": "Chelsea team-mates Palmer and Rogers were spotted being refused entry to a hotel, as part of a group of 12 people, in the early hours of Monday morning – before they both scored in the Saturday’s game at Manchester City",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T20:28:04.000Z",
+   "fetched_at": "2026-12-12T20:57:38.299Z",
+   "body": [
+    "Our briefing: Chelsea team-mates Palmer and Rogers were spotted being refused entry to a hotel, as part of a group of 12 people, in the early hours of Monday morning – before they both…",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Duke_goalkeeper_v_maryland_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-european-football-l-pez-jesus-star-barcelona-hit",
+   "slug": "european-football-l-pez-and-jesus-star-as-barcelona-hit-mala-a-hit",
+   "title": "European football: López and Jesus star as Barcelona hit Malaga for six",
+   "dek": "Dortmund’s Veerman sets up four in win over Augsburg PSG win Paris derby 2-0 to extend Ligue 1 lead Fermín López and Gabriel Jesus struck twice each as Barcelona thrashed…",
+   "description": "Dortmund’s Veerman sets up four in win over Augsburg PSG win Paris derby 2-0 to extend Ligue 1 lead Fermín López and Gabriel Jesus struck twice each as Barcelona thrashed Málaga 6-0 to move 11 points clear at the top of La Liga. Raphinha and Karim Adeyemi were also on target for Hansi Flick’s dominant side as they stretched their lead on second-placed Real Madrid, who host Osasuna on Sunday. Barça claimed a 10th consecutive victory across all competitions at La Rosaleda stadium, where they never looked like slipping up. Continue reading...",
+   "category": "Match Reports",
+   "league": "La Liga",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T20:11:47.000Z",
+   "fetched_at": "2026-12-12T20:57:38.219Z",
+   "body": [
+    "Our briefing: Dortmund’s Veerman sets up four in win over Augsburg PSG win Paris derby 2-0 to extend Ligue 1 lead Fermín López and Gabriel Jesus struck twice each as Barcelona thrashed…",
+    "Dortmund’s Veerman sets up four in win over Augsburg PSG win Paris derby 2-0 to extend Ligue 1 lead Fermín López and Gabriel Jesus struck twice each as Barcelona thrashed Málaga 6-0 to move 11 points clear at the top of La Liga. Raphinha and Karim Adeyemi were also on target for Hansi Flick’s dominant side as they stretched their lead on second-placed Real Madrid, who host Osasuna on Sunday. Barça claimed a 10th consecutive victory across all competitions at La Rosaleda stadium, where they never looked like slipping up.",
+    "Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Camp_Nou_during_2014_La_Liga_match_FC_Barcelona%282%29_-_Athletic_Bilbao%280%29_08.jpg/960px-Camp_Nou_during_2014_La_Liga_match_FC_Barcelona%282%29_-_Athletic_Bilbao%280%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank Kumar — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-ghosts-1972-are-knocking-spooked-united-face-pal",
+   "slug": "ghosts-of-1972-are-knocking-as-spooked-united-face-a-palace--e-pal",
+   "title": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
+   "dek": "Just like the 5-0 drubbing by Crystal Palace 54 years ago, Sunday is a pivotal moment for the top flight’s bottom two clubs It was 54 years ago next Wednesday that…",
+   "description": "Just like the 5-0 drubbing by Crystal Palace 54 years ago, Sunday is a pivotal moment for the top flight’s bottom two clubs It was 54 years ago next Wednesday that Manchester United went to Crystal Palace and hit what remains their postwar nadir. As it will be when they meet at Selhurst Park on Sunday, United were second-bottom and Palace bottom. “Palace were awful and they won 5-0,” said Denis Law, forced by injuries into a midfield role that afternoon. “What does that say about us?” Decline had set in quickly at United after winning the European Cup in 1968, as though that emotional triumph, 10 years after the Munich air crash , had been almost too big for the club to process. An exhausted Matt Busby retired, at the age of 59, the following season, but remained in a general manager role, undermining his successors. Continue reading...",
+   "category": "Transfers & Rumours",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T20:00:43.000Z",
+   "fetched_at": "2026-12-12T20:57:38.219Z",
+   "body": [
+    "Our briefing: Just like the 5-0 drubbing by Crystal Palace 54 years ago, Sunday is a pivotal moment for the top flight’s bottom two clubs It was 54 years ago next Wednesday that…",
+    "Just like the 5-0 drubbing by Crystal Palace 54 years ago, Sunday is a pivotal moment for the top flight’s bottom two clubs It was 54 years ago next Wednesday that Manchester United went to Crystal Palace and hit what remains their postwar nadir. As it will be when they meet at Selhurst Park on Sunday, United were second-bottom and Palace bottom. “Palace were awful and they won 5-0,” said Denis Law, forced by injuries into a midfield role that afternoon.",
+    "“What does that say about us? ” Decline had set in quickly at United after winning the European Cup in 1968, as though that emotional triumph, 10 years after the Munich air crash , had been almost too big for the club to process. An exhausted Matt Busby retired, at the age of 59, the following season, but remained in a general manager role, undermining his successors.",
+    "Continue reading...",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Soccer_Player_Candace_edwards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": "YHC — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-ipswich-drop-into-relegation-zone-newcastle-ease",
+   "slug": "ipswich-drop-into-relegation-zone-as-newcastle-ease-to-victo--ease",
+   "title": "Ipswich drop into relegation zone as Newcastle ease to victory",
+   "dek": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop…",
+   "description": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T19:59:32.000Z",
+   "fetched_at": "2026-12-12T20:57:38.091Z",
+   "body": [
+    "Our briefing: Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop…",
+    "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Fulham_v_Newcastle_United_24052026_%281%29.jpg/960px-Fulham_v_Newcastle_United_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "bbc-brentford-move-into-top-four-after-comfortable-w",
+   "slug": "brentford-move-into-top-four-after-comfortable-win-against-f-ble-w",
+   "title": "Brentford move into top four after comfortable win against Fulham",
+   "dek": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top…",
+   "description": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T19:59:28.000Z",
+   "fetched_at": "2026-12-12T20:57:38.092Z",
+   "body": [
+    "Our briefing: Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top…",
+    "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fulham_Players_Pre-Match_Training_on_7_November_2015.JPG/960px-Fulham_Players_Pre-Match_Training_on_7_November_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Timmy96 — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-liverpool-frustrated-leeds-goalless-draw-anfield",
+   "slug": "liverpool-frustrated-by-leeds-in-goalless-draw-at-anfield-field",
+   "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
+   "dek": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+   "description": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T19:59:25.000Z",
+   "fetched_at": "2026-12-12T20:57:38.091Z",
+   "body": [
+    "Our briefing: Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+    "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Galatasaray_Liverpool_CL_2006.jpg/960px-Galatasaray_Liverpool_CL_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "tekinim — CC BY 2.0"
+  },
+  {
+   "id": "bbc-lewis-potter-catches-eye-front-tuchel",
+   "slug": "lewis-potter-catches-the-eye-in-front-of-tuchel-uchel",
+   "title": "Lewis-Potter catches the eye in front of Tuchel",
+   "dek": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+   "description": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T19:54:58.000Z",
+   "fetched_at": "2026-12-12T20:57:38.091Z",
+   "body": [
+    "Our briefing: Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+    "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "John Shorten — CC BY 4.0"
+  },
+  {
+   "id": "guardian-rogers-palmer-earn-chelsea-chaotic-draw-manchest",
+   "slug": "rogers-and-palmer-earn-chelsea-chaotic-draw-at-manchester-ci-chest",
+   "title": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
+   "dek": "Enzo Maresca spent the first Christmas after his “divorce” from Chelsea by inviting his former family to a pantomime with his Manchester City stepkids. It was a ludicrous…",
+   "description": "Enzo Maresca spent the first Christmas after his “divorce” from Chelsea by inviting his former family to a pantomime with his Manchester City stepkids. It was a ludicrous production full of comedy, drama and bizarre use of technology to keep everyone on the edge of their seats to the end. Keeping up with the jokes was the hardest bit. City’s first-half performance was laughable and they went in dejected at the interval after Levi Colwill’s opener, only to come roaring back with some stunning one-liners. Erling Haaland and Iliman Ndiaye turned it around, only for Morgan Rogers and Cole Palmer to get off the naughty step to shift the narrative. It ended level thanks to a ludicrous own goal as two characters collided to leave custard pie on their faces, and even the video assistant could not spare their embarrassment. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T19:54:16.000Z",
+   "fetched_at": "2026-12-12T20:57:38.218Z",
+   "body": [
+    "Our briefing: Enzo Maresca spent the first Christmas after his “divorce” from Chelsea by inviting his former family to a pantomime with his Manchester City stepkids. It was a ludicrous…",
+    "Enzo Maresca spent the first Christmas after his “divorce” from Chelsea by inviting his former family to a pantomime with his Manchester City stepkids. It was a ludicrous production full of comedy, drama and bizarre use of technology to keep everyone on the edge of their seats to the end. Keeping up with the jokes was the hardest bit.",
+    "City’s first-half performance was laughable and they went in dejected at the interval after Levi Colwill’s opener, only to come roaring back with some stunning one-liners. Erling Haaland and Iliman Ndiaye turned it around, only for Morgan Rogers and Cole Palmer to get off the naughty step to shift the narrative. It ended level thanks to a ludicrous own goal as two characters collided to leave custard pie on their faces, and even the video assistant could not spare their embarrassment.",
+    "Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chelsea_Randall_at_Adelaide%E2%80%93Sydney_AFLW_Round_1_match_%28028A9957%29.jpg/960px-Chelsea_Randall_at_Adelaide%E2%80%93Sydney_AFLW_Round_1_match_%28028A9957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Yu Chu Chin — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-rogers-palmer-shine-against-former-club-man-city",
+   "slug": "rogers-and-palmer-shine-against-former-club-man-city-v-chels--city",
+   "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
+   "dek": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+   "description": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+   "category": "Tactics & Analysis",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T19:34:49.000Z",
+   "fetched_at": "2026-12-12T20:57:38.091Z",
+   "body": [
+    "Our briefing: How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+    "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Stadium_Street%2C_Chelsea_-_geograph.org.uk_-_4585241.jpg/960px-Stadium_Street%2C_Chelsea_-_geograph.org.uk_-_4585241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Chris Whippet — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-what-does-league-meeting-tell-us-about-hibs-v-ra",
+   "slug": "what-does-league-meeting-tell-us-about-hibs-v-rangers-final--v-ra",
+   "title": "What does league meeting tell us about Hibs v Rangers final?",
+   "dek": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+   "description": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T19:16:03.000Z",
+   "fetched_at": "2026-12-12T20:57:38.092Z",
+   "body": [
+    "Our briefing: Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+    "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ibrox_Stadium%2C_Rangers_FC.jpg/960px-Ibrox_Stadium%2C_Rangers_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Lesterhobbes764 — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-what-would-trophy-mean-mcinnes-rangers",
+   "slug": "what-would-a-trophy-mean-for-mcinnes-rangers-ngers",
+   "title": "What would a trophy mean for McInnes' Rangers?",
+   "dek": "What would a trophy mean for Derek McInnes' Rangers, as they prepare to take on Hibernian in the Scottish League Cup final?",
+   "description": "What would a trophy mean for Derek McInnes' Rangers, as they prepare to take on Hibernian in the Scottish League Cup final?",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T19:04:12.000Z",
+   "fetched_at": "2026-12-12T20:57:38.093Z",
+   "body": [
+    "Our briefing: What would a trophy mean for Derek McInnes' Rangers, as they prepare to take on Hibernian in the Scottish League Cup final?",
+    "What would a trophy mean for Derek McInnes' Rangers, as they prepare to take on Hibernian in the Scottish League Cup final?",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Balmoral_Stadium_-_home_of_Cove_Rangers_FC_%28geograph_6062102%29.jpg/960px-Balmoral_Stadium_-_home_of_Cove_Rangers_FC_%28geograph_6062102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Peter Moore — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-liverpool-s-goalscoring-problems-prove-costly-ir",
+   "slug": "liverpool-s-goalscoring-problems-prove-costly-for-iraola-ly-ir",
+   "title": "Liverpool's goalscoring problems prove costly for Iraola",
+   "dek": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+   "description": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T19:03:24.000Z",
+   "fetched_at": "2026-12-12T20:57:38.091Z",
+   "body": [
+    "Our briefing: Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+    "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Elftal_van_Liverpool%2C_Bestanddeelnr_919-7002.jpg/960px-Elftal_van_Liverpool%2C_Bestanddeelnr_919-7002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "bbc-pathetic-humiliating-pressure-increases-o-neil-a",
+   "slug": "pathetic-and-humiliating-pressure-increases-on-o-neil-after--eil-a",
+   "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
+   "dek": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
+   "description": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T18:51:30.000Z",
+   "fetched_at": "2026-12-12T20:57:38.091Z",
+   "body": [
+    "Our briefing: Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
+    "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+  },
+  {
+   "id": "guardian-championship-roundup-boro-go-top-win-preston-wol",
+   "slug": "championship-roundup-boro-go-top-with-win-at-preston-wolves--n-wol",
+   "title": "Championship roundup: Boro go top with win at Preston; Wolves held by Millwall",
+   "dek": "Preston 1-3 Middlesbrough; Wolves 1-1 Millwall Stoke edge West Brom; West Ham earn welcome win Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston…",
+   "description": "Preston 1-3 Middlesbrough; Wolves 1-1 Millwall Stoke edge West Brom; West Ham earn welcome win Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale, putting Boro top of the Championship. Leo Castledine had put themahead after 23 minutes from close range before Cozier-Duberry, on loan from Brighton, scored their second from just outside the area in the 52nd minute. Thierry Small gave Preston hope with a well-taken finish just before the hour, but Cozier-Duberry then teed up Ashley Phillips, who came off the bench in the second half, for a clinical 80th-minute third. Continue reading...",
+   "category": "Transfers & Rumours",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T18:43:44.000Z",
+   "fetched_at": "2026-12-12T20:57:38.219Z",
+   "body": [
+    "Our briefing: Preston 1-3 Middlesbrough; Wolves 1-1 Millwall Stoke edge West Brom; West Ham earn welcome win Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston…",
+    "Preston 1-3 Middlesbrough; Wolves 1-1 Millwall Stoke edge West Brom; West Ham earn welcome win Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale, putting Boro top of the Championship. Leo Castledine had put themahead after 23 minutes from close range before Cozier-Duberry, on loan from Brighton, scored their second from just outside the area in the 52nd minute. Thierry Small gave Preston hope with a well-taken finish just before the hour, but Cozier-Duberry then teed up Ashley Phillips, who came off the bench in the second half, for a clinical 80th-minute third.",
+    "Continue reading...",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Wolverhampton_Wanderers_FC_league_results_1889-2008.PNG/960px-Wolverhampton_Wanderers_FC_league_results_1889-2008.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "independent-liverpool-s-home-frustration-continues-but-what-",
+   "slug": "liverpool-s-home-frustration-continues-but-what-went-wrong-a-what-",
+   "title": "Liverpool’s home frustration continues – but what went wrong against Leeds?",
+   "dek": "An end-to-end game at Anfield finished goalless despite Liverpool and Leeds trading 31 shots between them",
+   "description": "An end-to-end game at Anfield finished goalless despite Liverpool and Leeds trading 31 shots between them",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T18:03:14.000Z",
+   "fetched_at": "2026-12-12T20:57:38.299Z",
+   "body": [
+    "Our briefing: An end-to-end game at Anfield finished goalless despite Liverpool and Leeds trading 31 shots between them",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/960px-Liverpool_anfield_road_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
+  },
+  {
+   "id": "independent-brentford-break-into-premier-league-top-four-are",
+   "slug": "brentford-break-into-premier-league-top-four-are-they-conten-r-are",
+   "title": "Brentford break into Premier League top four – are they contenders for Champions League?",
+   "dek": "Fulham 0-2 Brentford: The visitors made a lightning-quick start as goals from Jaidon Anthony and Keane Lewis-Potter wrapped up victory in the west London derby",
+   "description": "Fulham 0-2 Brentford: The visitors made a lightning-quick start as goals from Jaidon Anthony and Keane Lewis-Potter wrapped up victory in the west London derby",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T17:44:13.000Z",
+   "fetched_at": "2026-12-12T20:57:38.299Z",
+   "body": [
+    "Our briefing: Fulham 0-2 Brentford: The visitors made a lightning-quick start as goals from Jaidon Anthony and Keane Lewis-Potter wrapped up victory in the west London derby",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Line-up_at_the_Brentford_v_Nottingham_Forest_football_match_on_21_December_2024_at_Brentford_Community_Stadium.jpg/960px-Line-up_at_the_Brentford_v_Nottingham_Forest_football_match_on_21_December_2024_at_Brentford_Community_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Jim Linwood from London — CC BY 2.0"
+  },
+  {
+   "id": "independent-ipswich-fans-call-gary-o-neil-be-sacked-newcastl",
+   "slug": "ipswich-fans-call-for-gary-o-neil-to-be-sacked-as-newcastle--castl",
+   "title": "Ipswich fans call for Gary O’Neil to be sacked as Newcastle summer signing finally delivers",
+   "dek": "Ipswich 0-3 Newcastle: Matias Fernandez-Pardo scored his first two Magpies goals to drop the Tractor Boys into the relegation zone as fans turned on O’Neil",
+   "description": "Ipswich 0-3 Newcastle: Matias Fernandez-Pardo scored his first two Magpies goals to drop the Tractor Boys into the relegation zone as fans turned on O’Neil",
+   "category": "Transfers & Rumours",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T17:14:53.000Z",
+   "fetched_at": "2026-12-12T20:57:38.299Z",
+   "body": [
+    "Our briefing: Ipswich 0-3 Newcastle: Matias Fernandez-Pardo scored his first two Magpies goals to drop the Tractor Boys into the relegation zone as fans turned on O’Neil",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Outside_Newcastle_Central_Station_-_geograph.org.uk_-_2661040.jpg/960px-Outside_Newcastle_Central_Station_-_geograph.org.uk_-_2661040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "David Hillas — CC BY-SA 2.0"
+  },
+  {
+   "id": "guardian-liverpool-leeds-go-toe-toe-but-miss-late-chances",
+   "slug": "liverpool-and-leeds-go-toe-to-toe-but-miss-late-chances-to-l-ances",
+   "title": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
+   "dek": "Daniel Farke usually reserves his fist-pump celebrations for a Leeds win. A battling point at Liverpool proved worthy of a repeat performance from a delighted, but…",
+   "description": "Daniel Farke usually reserves his fist-pump celebrations for a Leeds win. A battling point at Liverpool proved worthy of a repeat performance from a delighted, but struggling Leeds manager. “I was so happy with our performance and the fans were asking for it [the fist-pumps] so I’ll put it down to the flu I’ve had this week and all the painkillers the medical department have given me,” said Farke of his post-match jubilance. “We wanted to win but this is a terrific result for us at Anfield, one of the toughest places in Europe you can go.” But not this season. Continue reading...",
+   "category": "Injuries",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T17:11:12.000Z",
+   "fetched_at": "2026-12-12T20:57:38.218Z",
+   "body": [
+    "Our briefing: Daniel Farke usually reserves his fist-pump celebrations for a Leeds win. A battling point at Liverpool proved worthy of a repeat performance from a delighted, but…",
+    "Daniel Farke usually reserves his fist-pump celebrations for a Leeds win. A battling point at Liverpool proved worthy of a repeat performance from a delighted, but struggling Leeds manager. “I was so happy with our performance and the fans were asking for it [the fist-pumps] so I’ll put it down to the flu I’ve had this week and all the painkillers the medical department have given me,” said Farke of his post-match jubilance.",
+    "“We wanted to win but this is a terrific result for us at Anfield, one of the toughest places in Europe you can go. ” But not this season. Continue reading...",
+    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Danger_Risk_of_Life-Changing_Injuries%2C_Liverpool_Street_tube_station_2025-11-16.jpg/960px-Danger_Risk_of_Life-Changing_Injuries%2C_Liverpool_Street_tube_station_2025-11-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Cory Doctorow — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-anthony-lewis-potter-catch-fulham-cold-fire-bren",
+   "slug": "anthony-and-lewis-potter-catch-fulham-cold-to-fire-brentford--bren",
+   "title": "Anthony and Lewis-Potter catch Fulham cold to fire Brentford dreams",
+   "dek": "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere.…",
+   "description": "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere. Keith Andrews’ team ended Saturday down the District line in a Champions League position. Early goals from Jaidon Anthony and Keane Lewis-Potter were thereafter protected with the doggedness that defines Brentford. “The plan for building from last year was to get better,” Andrews said after a derby win where post-match celebrations were shared with fans in the Putney End. Brentford missed out on Europe last season by a hair’s breadth. “We’re in a good place,” Andrews said. “It’s important to understand the fabric of the football club. Our owner, the people that are fans, the emotional attachment they have and the journey that we’re on.” Continue reading...",
+   "category": "News",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T17:10:08.000Z",
+   "fetched_at": "2026-12-12T20:57:38.219Z",
+   "body": [
+    "Our briefing: Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere.…",
+    "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere. Keith Andrews’ team ended Saturday down the District line in a Champions League position.",
+    "Early goals from Jaidon Anthony and Keane Lewis-Potter were thereafter protected with the doggedness that defines Brentford. “The plan for building from last year was to get better,” Andrews said after a derby win where post-match celebrations were shared with fans in the Putney End. Brentford missed out on Europe last season by a hair’s breadth.",
+    "“We’re in a good place,” Andrews said. “It’s important to understand the fabric of the football club. Our owner, the people that are fans, the emotional attachment they have and the journey that we’re on.",
+    "” Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Fulham_FC%27s_Craven_Cottage_Stadium%2C_from_Barn_Elms_Park%2C_1990_-_geograph.org.uk_-_4695047.jpg/960px-Fulham_FC%27s_Craven_Cottage_Stadium%2C_from_Barn_Elms_Park%2C_1990_-_geograph.org.uk_-_4695047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ben Brooksbank — CC BY-SA 2.0"
+  },
+  {
+   "id": "guardian-newcastle-s-lightning-start-piles-pressure-o-nei",
+   "slug": "newcastle-s-lightning-start-piles-pressure-on-o-neil-after-f-o-nei",
+   "title": "Newcastle’s lightning start piles pressure on O’Neil after Fernandez-Pardo double",
+   "dek": "It’s never a great sign when your own fans start singing, “You’re getting sacked in the morning”, and there’s an even greater sense of foreboding when they’re doing so in…",
+   "description": "It’s never a great sign when your own fans start singing, “You’re getting sacked in the morning”, and there’s an even greater sense of foreboding when they’re doing so in the seventh minute of the game. Two years to the week since Gary O’Neil was sacked as manager of Wolves – after a defeat by Ipswich – it feels as though he is teetering on the brink at Ipswich. They hadn’t won any of their previous eight games, and by the ninth minute, by which point they were three down, it was clear that run would be extended to nine and they would end the day in the relegation zone. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T17:01:25.000Z",
+   "fetched_at": "2026-12-12T20:57:38.219Z",
+   "body": [
+    "Our briefing: It’s never a great sign when your own fans start singing, “You’re getting sacked in the morning”, and there’s an even greater sense of foreboding when they’re doing so in…",
+    "It’s never a great sign when your own fans start singing, “You’re getting sacked in the morning”, and there’s an even greater sense of foreboding when they’re doing so in the seventh minute of the game. Two years to the week since Gary O’Neil was sacked as manager of Wolves – after a defeat by Ipswich – it feels as though he is teetering on the brink at Ipswich. They hadn’t won any of their previous eight games, and by the ninth minute, by which point they were three down, it was clear that run would be extended to nine and they would end the day in the relegation zone.",
+    "Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Fulham_v_Newcastle_United_07112026_%281%29.jpg/960px-Fulham_v_Newcastle_United_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-england-follow-tuchel-template-women-s-world-cup",
+   "slug": "england-to-follow-tuchel-template-at-women-s-world-cup-base--d-cup",
+   "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+   "dek": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of…",
+   "description": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026 World Cup campaign by basing themselves at a single venue throughout the World Cup and flying to their matches next summer. A delegation of Football Association staff stayed in Brazil after Friday’s draw to conduct visits of hotels and training facilities, with their initial preference understood to be for a base camp close to Rio de Janeiro. England were handed group games in the Maracanã, São Paulo and Belo Horizonte when the match schedule was confirmed on Saturday. All three cities are in the south-east of Brazil with flight times between them about one hour and a maximum distance of 400 miles. England will return to São Paulo for the last 16 if they win Group B. Continue reading...",
+   "category": "Match Reports",
+   "league": "International",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T16:23:43.000Z",
+   "fetched_at": "2026-12-12T20:57:38.219Z",
+   "body": [
+    "Our briefing: Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of…",
+    "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026 World Cup campaign by basing themselves at a single venue throughout the World Cup and flying to their matches next summer. A delegation of Football Association staff stayed in Brazil after Friday’s draw to conduct visits of hotels and training facilities, with their initial preference understood to be for a base camp close to Rio de Janeiro. England were handed group games in the Maracanã, São Paulo and Belo Horizonte when the match schedule was confirmed on Saturday.",
+    "All three cities are in the south-east of Brazil with flight times between them about one hour and a maximum distance of 400 miles. England will return to São Paulo for the last 16 if they win Group B. Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duke_soccer_match_1963.jpg/960px-Duke_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-manchester-city-may-have-avoided-paying-up-58m-t",
+   "slug": "manchester-city-may-have-avoided-paying-up-to-58m-tax-analys-58m-t",
+   "title": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+   "dek": "Thinktank claims club’s £10m-a-year payments to players for ‘image rights’ were largely disguised wages Manchester City may have avoided paying as much as £58m of tax in…",
+   "description": "Thinktank claims club’s £10m-a-year payments to players for ‘image rights’ were largely disguised wages Manchester City may have avoided paying as much as £58m of tax in just eight seasons, according to expert analysis. The club is facing investigations into its finances, and Andy Burnham has faced questions for the number of meetings he had with officials while he was the mayor of Greater Manchester. Continue reading...",
+   "category": "Tactics & Analysis",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T16:17:01.000Z",
+   "fetched_at": "2026-12-12T20:57:38.220Z",
+   "body": [
+    "Our briefing: Thinktank claims club’s £10m-a-year payments to players for ‘image rights’ were largely disguised wages Manchester City may have avoided paying as much as £58m of tax in…",
+    "Thinktank claims club’s £10m-a-year payments to players for ‘image rights’ were largely disguised wages Manchester City may have avoided paying as much as £58m of tax in just eight seasons, according to expert analysis. The club is facing investigations into its finances, and Andy Burnham has faced questions for the number of meetings he had with officials while he was the mayor of Greater Manchester. Continue reading...",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Petrovskiy_football_stadium_in_SPB.jpg/960px-Petrovskiy_football_stadium_in_SPB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Florstein (Telegram:WikiPhoto.Space) — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-chelsea-deliver-wsl-statement-thrashing-shell-sh",
+   "slug": "chelsea-deliver-wsl-statement-by-thrashing-shell-shocked-lon-ll-sh",
+   "title": "Chelsea deliver WSL statement by thrashing shell-shocked London City Lionesses",
+   "dek": "Alyssa Thompson, Wieke Kaptein, Ellie Carpenter and Aggier Beever-Jones were on target for the hosts",
+   "description": "Alyssa Thompson, Wieke Kaptein, Ellie Carpenter and Aggier Beever-Jones were on target for the hosts",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T15:31:42.000Z",
+   "fetched_at": "2026-12-12T20:57:38.299Z",
+   "body": [
+    "Our briefing: Alyssa Thompson, Wieke Kaptein, Ellie Carpenter and Aggier Beever-Jones were on target for the hosts",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Racing_vs_chelsea_laprensa_1929.jpg/960px-Racing_vs_chelsea_laprensa_1929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "independent-harry-kane-interview-follow-footsteps-david-beck",
+   "slug": "harry-kane-interview-to-follow-in-the-footsteps-of-david-bec--beck",
+   "title": "Harry Kane interview: ‘To follow in the footsteps of David Beckham and win SPOTY would be an honour’",
+   "dek": "From breaking England records to winning the Ballon d’Or, Harry Kane has enjoyed the finest year of his career, writes Lawrence Ostlere . Now the Bayern Munich striker is…",
+   "description": "From breaking England records to winning the Ballon d’Or, Harry Kane has enjoyed the finest year of his career, writes Lawrence Ostlere . Now the Bayern Munich striker is poised to become only the fifth male footballer to win Sports Personality of the Year",
+   "category": "News",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T14:58:26.000Z",
+   "fetched_at": "2026-12-12T20:57:38.299Z",
+   "body": [
+    "Our briefing: From breaking England records to winning the Ballon d’Or, Harry Kane has enjoyed the finest year of his career, writes Lawrence Ostlere . Now the Bayern Munich striker is…",
+    "From breaking England records to winning the Ballon d’Or, Harry Kane has enjoyed the finest year of his career, writes Lawrence Ostlere .",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "guardian-ruthless-chelsea-thrash-london-city-5-1-pull-cle",
+   "slug": "ruthless-chelsea-thrash-london-city-5-1-and-pull-clear-at-to-l-cle",
+   "title": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
+   "dek": "Rivalry? What rivalry? There had been a huge buildup to the meeting of the league leaders, Chelsea, the WSL old guard, and the new pretenders to the throne, third-placed…",
+   "description": "Rivalry? What rivalry? There had been a huge buildup to the meeting of the league leaders, Chelsea, the WSL old guard, and the new pretenders to the throne, third-placed London City Lionesses. It had been heavily marketed as the big new London rivalry; we were told that the capital isn’t big enough for the both of them. That was perhaps premature. London City Lionesses have had a hugely impressive start to their second season in the top flight and their squad boasts some of the world’s best talent, not least the three-time Ballon d’Or winner Alexia Putellas, who was this week named as No 1 on the Guardian’s top 100 female footballers list , but they were blown away here. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T14:55:38.000Z",
+   "fetched_at": "2026-12-12T20:57:38.219Z",
+   "body": [
+    "Our briefing: Rivalry? What rivalry? There had been a huge buildup to the meeting of the league leaders, Chelsea, the WSL old guard, and the new pretenders to the throne, third-placed…",
+    "Rivalry? What rivalry? There had been a huge buildup to the meeting of the league leaders, Chelsea, the WSL old guard, and the new pretenders to the throne, third-placed London City Lionesses.",
+    "It had been heavily marketed as the big new London rivalry; we were told that the capital isn’t big enough for the both of them. That was perhaps premature. London City Lionesses have had a hugely impressive start to their second season in the top flight and their squad boasts some of the world’s best talent, not least the three-time Ballon d’Or winner Alexia Putellas, who was this week named as No 1 on the Guardian’s top 100 female footballers list , but they were blown away here.",
+    "Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_06.jpg/960px-Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank kumar — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-england-learn-route-final-full-women-s-world-cup",
+   "slug": "england-learn-route-to-the-final-as-full-women-s-world-cup-s-d-cup",
+   "title": "England learn route to the final as full Women’s World Cup schedule revealed",
+   "dek": "The Lionesses will face Denmark, Colombia and Morocco in Group B and do not face a later kick-off than 10pm UK time",
+   "description": "The Lionesses will face Denmark, Colombia and Morocco in Group B and do not face a later kick-off than 10pm UK time",
+   "category": "News",
+   "league": "International",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T14:05:23.000Z",
+   "fetched_at": "2026-12-12T20:57:38.299Z",
+   "body": [
+    "Our briefing: The Lionesses will face Denmark, Colombia and Morocco in Group B and do not face a later kick-off than 10pm UK time",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-virgil-van-dijk-ruled-out-liverpool-v-leeds-end-",
+   "slug": "virgil-van-dijk-ruled-out-of-liverpool-v-leeds-to-end-premie--end-",
+   "title": "Virgil van Dijk ruled out of Liverpool v Leeds to end Premier League streak",
+   "dek": "Van Dijk had made 53 consecutive appearances in the Premier League but misses out against Leeds due to a knee injury",
+   "description": "Van Dijk had made 53 consecutive appearances in the Premier League but misses out against Leeds due to a knee injury",
+   "category": "Injuries",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T13:58:54.000Z",
+   "fetched_at": "2026-12-12T20:57:38.300Z",
+   "body": [
+    "Our briefing: Van Dijk had made 53 consecutive appearances in the Premier League but misses out against Leeds due to a knee injury",
+    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ball_%26_Higgins_plaque%2C_Liverpool_Lime_street_station.jpg/960px-Ball_%26_Higgins_plaque%2C_Liverpool_Lime_street_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Rodhullandemu — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-mauricio-pochettino-reveals-stance-man-united-s-",
+   "slug": "mauricio-pochettino-reveals-stance-on-man-united-s-sporting--ed-s-",
+   "title": "Mauricio Pochettino reveals stance on Man United’s sporting director search",
+   "dek": "Possible candidates for the role include Paul Mitchell, who worked with Pochettino at Southampton and Tottenham",
+   "description": "Possible candidates for the role include Paul Mitchell, who worked with Pochettino at Southampton and Tottenham",
+   "category": "News",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T12:18:59.000Z",
+   "fetched_at": "2026-12-12T20:57:38.300Z",
+   "body": [
+    "Our briefing: Possible candidates for the role include Paul Mitchell, who worked with Pochettino at Southampton and Tottenham",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/CPSL_2005_semifinals_-_Esther_Shiner_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": "Robin Glover — CC BY 4.0"
+  },
+  {
+   "id": "bbc-teenage-superstar-lamine-yamal-risk-burnout",
+   "slug": "is-teenage-superstar-lamine-yamal-at-risk-of-burnout-rnout",
+   "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+   "dek": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his…",
+   "description": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+   "category": "Injuries",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T08:31:45.000Z",
+   "fetched_at": "2026-12-12T20:57:38.092Z",
+   "body": [
+    "Our briefing: Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his…",
+    "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Health_Report-_Soccer_Concussions.webm/500px-Health_Report-_Soccer_Concussions.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "imageCredit": null
+  },
+  {
    "id": "bbc-burnham-releases-list-54-events-showing-dealings",
    "slug": "burnham-releases-list-of-54-events-showing-dealings-with-man-lings",
    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
@@ -52,16 +725,80 @@
    "league": "Premier League",
    "source": "bbc",
    "sourceName": "BBC Sport",
-   "published": "2026-12-12T03:07:50.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
+   "published": "2026-12-12T08:06:20.000Z",
+   "fetched_at": "2026-12-12T20:57:38.092Z",
    "body": [
     "Our briefing: The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
     "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
     "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Petrovskiy_football_stadium_in_SPB.jpg/960px-Petrovskiy_football_stadium_in_SPB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Florstein (Telegram:WikiPhoto.Space) — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Kiran891 — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-messy-divorce-leaves-enzo-maresca-unanswered-che",
+   "slug": "messy-divorce-leaves-enzo-maresca-with-unanswered-chelsea-qu-d-che",
+   "title": "Messy divorce leaves Enzo Maresca with unanswered Chelsea questions",
+   "dek": "Maresca’s acrimonious exit a year ago remains clouded in intrigue as he prepares to host his former club, while Manchester City’s situation means there is uncertainty…",
+   "description": "Maresca’s acrimonious exit a year ago remains clouded in intrigue as he prepares to host his former club, while Manchester City’s situation means there is uncertainty over his future, as well",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-12T07:54:08.000Z",
+   "fetched_at": "2026-12-12T20:57:38.300Z",
+   "body": [
+    "Our briefing: Maresca’s acrimonious exit a year ago remains clouded in intrigue as he prepares to host his former club, while Manchester City’s situation means there is uncertainty…",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg/960px-Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Richard Humphrey — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-who-am-i-plus-today-s-other-quizzes",
+   "slug": "who-am-i-plus-today-s-other-quizzes-izzes",
+   "title": "Who am I? Plus today's other quizzes",
+   "dek": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-12T07:01:02.000Z",
+   "fetched_at": "2026-12-12T20:57:38.092Z",
+   "body": [
+    "Our briefing: Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "Test your ball knowledge against today's Who Am I? , Five in Five and Brainteaser.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "guardian-saudi-arabia-2034-will-be-climate-world-cup-heat",
+   "slug": "saudi-arabia-2034-will-be-the-climate-world-cup-and-the-heat--heat",
+   "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+   "dek": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more…",
+   "description": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube. You might be in a hospital bed and suddenly a strangely formal language is being used. The doctor is explaining in a soft voice that you’re getting tired now, and you think, yeah, fine, I can just have a nap and watch Super Sunday, until slowly you start to realise he’s just told you you’re going to die, that the figure at the back of the room isn’t here to give you a blancmange, he’s holding a scythe and doing the “cut” gesture with his horrible bony hand. You know those times? Great times. Continue reading...",
+   "category": "Tactics & Analysis",
+   "league": "International",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-12T06:00:33.000Z",
+   "fetched_at": "2026-12-12T20:57:38.219Z",
+   "body": [
+    "Our briefing: The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more…",
+    "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube.",
+    "You might be in a hospital bed and suddenly a strangely formal language is being used. The doctor is explaining in a soft voice that you’re getting tired now, and you think, yeah, fine, I can just have a nap and watch Super Sunday, until slowly you start to realise he’s just told you you’re going to die, that the figure at the back of the room isn’t here to give you a blancmange, he’s holding a scythe and doing the “cut” gesture with his horrible bony hand. You know those times?",
+    "Great times. Continue reading...",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
   },
   {
    "id": "guardian-key-questions-about-andy-burnham-s-meetings-manc",
@@ -95,14 +832,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-11T23:53:54.000Z",
-   "fetched_at": "2026-12-12T05:18:38.726Z",
+   "fetched_at": "2026-12-12T20:57:38.300Z",
    "body": [
     "Our briefing: Fernandez faces former club Chelsea for the first time on Saturday after leaving Stamford Bridge under a cloud",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Stadium_Street%2C_Chelsea_-_geograph.org.uk_-_4585241.jpg/960px-Stadium_Street%2C_Chelsea_-_geograph.org.uk_-_4585241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Chris Whippet — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chelsea_Stadium_-_panoramio.jpg/960px-Chelsea_Stadium_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Carlos Cunha — CC BY-SA 3.0"
   },
   {
    "id": "espn-u-s-score-settle-sweden-awaits-again-women-s-wor",
@@ -124,726 +861,6 @@
    ],
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Gates of Ale — CC BY-SA 3.0"
-  },
-  {
-   "id": "espn-ap-sources-netflix-wins-u-s-world-cup-broadcast-",
-   "slug": "ap-sources-netflix-wins-u-s-world-cup-broadcast-rights-for-2-cast-",
-   "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
-   "dek": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
-   "description": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:52:15.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
-    "Netflix has won the U. S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Duke_goalkeeper_v_maryland_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": null
-  },
-  {
-   "id": "espn-u-s-prodigy-sullivan-blown-away-man-city-star-ch",
-   "slug": "u-s-prodigy-sullivan-blown-away-by-man-city-star-cherki-s-en-ar-ch",
-   "title": "U.S. prodigy Sullivan 'blown away' by Man City star Cherki's endorsement",
-   "dek": "U.S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.\"",
-   "description": "U.S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.\"",
-   "category": "Injuries",
-   "league": "Premier League",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:52:15.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: U.S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.\"",
-    "U. S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.",
-    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Manchester_United_v_Manchester_City%2C_10_December_2017_%2812%29.jpg/960px-Manchester_United_v_Manchester_City%2C_10_December_2017_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ardfern — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-wrexham-boss-almost-lost-words-referee-unbeaten-",
-   "slug": "wrexham-boss-almost-lost-for-words-with-referee-as-unbeaten--aten-",
-   "title": "Wrexham boss 'almost lost for words' with referee as unbeaten run ends",
-   "dek": "Wrexham manager Phil Parkinson criticized referee Gavin Ward's performance after his side's seven-game unbeaten run came to an end with a 1-0 loss at Bolton.",
-   "description": "Wrexham manager Phil Parkinson criticized referee Gavin Ward's performance after his side's seven-game unbeaten run came to an end with a 1-0 loss at Bolton.",
-   "category": "News",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:52:15.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: Wrexham manager Phil Parkinson criticized referee Gavin Ward's performance after his side's seven-game unbeaten run came to an end with a 1-0 loss at Bolton.",
-    "Wrexham manager Phil Parkinson criticized referee Gavin Ward's performance after his side's seven-game unbeaten run came to an end with a 1-0 loss at Bolton.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "espn-usmnt-s-brenden-aaronson-out-3-months-after-foot",
-   "slug": "usmnt-s-brenden-aaronson-out-for-3-months-after-foot-surgery--foot",
-   "title": "USMNT's Brenden Aaronson out for 3 months after foot surgery",
-   "dek": "United States midfielder Brenden Aaronson has had foot surgery, Leeds coach Daniel Farke said Friday, and will miss three months of Premier League games.",
-   "description": "United States midfielder Brenden Aaronson has had foot surgery, Leeds coach Daniel Farke said Friday, and will miss three months of Premier League games.",
-   "category": "Injuries",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:52:15.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: United States midfielder Brenden Aaronson has had foot surgery, Leeds coach Daniel Farke said Friday, and will miss three months of Premier League games.",
-    "United States midfielder Brenden Aaronson has had foot surgery, Leeds coach Daniel Farke said Friday, and will miss three months of Premier League games.",
-    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Starting_XI_USMNT_v_Belgium_Mar_28_2026-10.jpg/960px-Starting_XI_USMNT_v_Belgium_Mar_28_2026-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Bryan Berlin — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-fern-ndez-didn-t-hesitate-second-leave-chelsea-m",
-   "slug": "fern-ndez-didn-t-hesitate-for-a-second-to-leave-chelsea-for--sea-m",
-   "title": "Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
-   "dek": "Enzo Fernández said the opportunity to work again with Enzo Maresca was key to his record-breaking move from Chelsea to Manchester City.",
-   "description": "Enzo Fernández said the opportunity to work again with Enzo Maresca was key to his record-breaking move from Chelsea to Manchester City.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:52:15.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: Enzo Fernández said the opportunity to work again with Enzo Maresca was key to his record-breaking move from Chelsea to Manchester City.",
-    "Enzo Fernández said the opportunity to work again with Enzo Maresca was key to his record-breaking move from Chelsea to Manchester City.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg/960px-Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Richard Humphrey — CC BY-SA 2.0"
-  },
-  {
-   "id": "espn-poch-warns-injured-united-player-miss-meeting-bu",
-   "slug": "poch-warns-injured-united-player-miss-a-meeting-buy-me-dinne-ng-bu",
-   "title": "Poch warns injured United player: Miss a meeting, buy me dinner",
-   "dek": "Mauricio Pochettino has playfully warned one of his injured Manchester United players that he will have to buy him dinner if he misses another team meeting.",
-   "description": "Mauricio Pochettino has playfully warned one of his injured Manchester United players that he will have to buy him dinner if he misses another team meeting.",
-   "category": "Injuries",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:52:15.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: Mauricio Pochettino has playfully warned one of his injured Manchester United players that he will have to buy him dinner if he misses another team meeting.",
-    "Mauricio Pochettino has playfully warned one of his injured Manchester United players that he will have to buy him dinner if he misses another team meeting.",
-    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Health_Report-_Soccer_Concussions.webm/500px-Health_Report-_Soccer_Concussions.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "imageCredit": null
-  },
-  {
-   "id": "espn-world-cup-winner-hugo-lloris-retires-soccer-afte",
-   "slug": "world-cup-winner-hugo-lloris-retires-from-soccer-after-3-sea--afte",
-   "title": "World Cup winner Hugo Lloris retires from soccer after 3 seasons with LAFC",
-   "dek": "Goalkeeper Hugo Lloris has announced his retirement from football at age 39 after a 21-year career.",
-   "description": "Goalkeeper Hugo Lloris has announced his retirement from football at age 39 after a 21-year career.",
-   "category": "News",
-   "league": "International",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:52:15.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: Goalkeeper Hugo Lloris has announced his retirement from football at age 39 after a 21-year career.",
-    "Goalkeeper Hugo Lloris has announced his retirement from football at age 39 after a 21-year career.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "espn-ranking-every-women-s-world-cup-mascot",
-   "slug": "ranking-every-women-s-world-cup-mascot-ascot",
-   "title": "🦖 Ranking every Women's World Cup mascot",
-   "dek": "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first.",
-   "description": "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first.",
-   "category": "News",
-   "league": "International",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:52:15.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first.",
-    "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "independent-xabi-alonso-says-chelsea-not-fuelled-wanting-bea",
-   "slug": "xabi-alonso-says-chelsea-not-fuelled-by-wanting-to-beat-man--g-bea",
-   "title": "Xabi Alonso says Chelsea not fuelled by wanting to beat Man City’s two Enzos",
-   "dek": "Both Maresca and Fernandez left Stamford Bridge under something of a cloud",
-   "description": "Both Maresca and Fernandez left Stamford Bridge under something of a cloud",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T23:48:57.000Z",
-   "fetched_at": "2026-12-12T05:18:38.726Z",
-   "body": [
-    "Our briefing: Both Maresca and Fernandez left Stamford Bridge under something of a cloud",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Chelsea_Randall_at_Adelaide%E2%80%93Sydney_AFLW_Round_1_match_%28028A9959%29.jpg/960px-Chelsea_Randall_at_Adelaide%E2%80%93Sydney_AFLW_Round_1_match_%28028A9959%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Yu Chu Chin — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-2027-women-s-world-cup-draw-how-uswnt-stacks-up-",
-   "slug": "2027-women-s-world-cup-draw-how-the-uswnt-stacks-up-against--s-up-",
-   "title": "2027 Women's World Cup draw: How the USWNT stacks up against group stage opponents",
-   "dek": "The USWNT's group for the Women's World Cup is set. If the U.S. wants to win, here are the opponents they need to beat.",
-   "description": "The USWNT's group for the Women's World Cup is set. If the U.S. wants to win, here are the opponents they need to beat.",
-   "category": "Tactics & Analysis",
-   "league": "International",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:23:34.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: The USWNT's group for the Women's World Cup is set. If the U.S. wants to win, here are the opponents they need to beat.",
-    "The USWNT's group for the Women's World Cup is set. If the U. S.",
-    "wants to win, here are the opponents they need to beat.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-predictions-breaking-down-every-group-must-see-g",
-   "slug": "predictions-breaking-down-every-group-must-see-games-see-g",
-   "title": "Predictions: Breaking down every group, must-see games",
-   "dek": "What are the top matches, and how will it all go down? Our experts look at each group and make predictions.",
-   "description": "What are the top matches, and how will it all go down? Our experts look at each group and make predictions.",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T23:23:34.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: What are the top matches, and how will it all go down? Our experts look at each group and make predictions.",
-    "What are the top matches, and how will it all go down? Our experts look at each group and make predictions.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
-  },
-  {
-   "id": "guardian-andy-burnham-had-54-meetings-manchester-city-off",
-   "slug": "andy-burnham-had-54-meetings-with-manchester-city-officials--y-off",
-   "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-   "dek": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked…",
-   "description": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his nine years as mayor of the region, newly released documents reveal. The long-awaited disclosure leaves questions over who attended some of the meetings and what was discussed, despite Burnham promising full transparency. Continue reading...",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-11T23:13:16.000Z",
-   "fetched_at": "2026-12-12T05:18:38.566Z",
-   "body": [
-    "Our briefing: Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked…",
-    "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his nine years as mayor of the region, newly released documents reveal. The long-awaited disclosure leaves questions over who attended some of the meetings and what was discussed, despite Burnham promising full transparency. Continue reading...",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg/960px-Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-parkinson-criticises-referee-wrexham-loss-bolton",
-   "slug": "parkinson-criticises-referee-in-wrexham-loss-by-bolton-olton",
-   "title": "Parkinson criticises referee in Wrexham loss by Bolton",
-   "dek": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
-   "description": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T23:08:22.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
-   "body": [
-    "Our briefing: Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
-    "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "espn-bayern-munich-s-season-falling-apart",
-   "slug": "is-bayern-munich-s-season-falling-apart-apart",
-   "title": "Is Bayern Munich's season falling apart?",
-   "dek": "Bayern's shocking loss to Slavia Prague, plus all the other moments that mattered from Matchday 6.",
-   "description": "Bayern's shocking loss to Slavia Prague, plus all the other moments that mattered from Matchday 6.",
-   "category": "News",
-   "league": "Bundesliga",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T22:24:49.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: Bayern's shocking loss to Slavia Prague, plus all the other moments that mattered from Matchday 6.",
-    "Bayern's shocking loss to Slavia Prague, plus all the other moments that mattered from Matchday 6.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Allianz_Arena_Bayern_Munich_soccer-stadion_%28450603187%29.jpg/960px-Allianz_Arena_Bayern_Munich_soccer-stadion_%28450603187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Depeche Mode *wrong* — CC BY 2.0"
-  },
-  {
-   "id": "espn-soccer-s-main-characters-this-week-arsenal-bayer",
-   "slug": "soccer-s-main-characters-this-week-arsenal-bayern-munich-are-bayer",
-   "title": "Soccer's main characters this week: Arsenal, Bayern Munich are in real trouble",
-   "dek": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a…",
-   "description": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-11T22:24:48.000Z",
-   "fetched_at": "2026-12-12T05:18:38.758Z",
-   "body": [
-    "Our briefing: Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a…",
-    "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Arsenal_Stadium_Highbury_east_facade.jpg/960px-Arsenal_Stadium_Highbury_east_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "No machine-readable author provided. Qwghlm~commonswiki assumed (based on copyright claims). — CC BY-SA 3.0"
-  },
-  {
-   "id": "independent-arsenal-finally-turn-corner-first-match-since-re",
-   "slug": "arsenal-finally-turn-corner-in-first-match-since-renee-slege-ce-re",
-   "title": "Arsenal finally turn corner in first match since Renee Slegers sacking",
-   "dek": "Everton 1-4 Arsenal: Melissa Clarke-Reed could not have had a better beginning to life as interim boss as the Gunners romped to victory",
-   "description": "Everton 1-4 Arsenal: Melissa Clarke-Reed could not have had a better beginning to life as interim boss as the Gunners romped to victory",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T22:13:54.000Z",
-   "fetched_at": "2026-12-12T05:18:38.726Z",
-   "body": [
-    "Our briefing: Everton 1-4 Arsenal: Melissa Clarke-Reed could not have had a better beginning to life as interim boss as the Gunners romped to victory",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Manchester_City_v_Arsenal%2C_League_Cup_2004-5_-_geograph.org.uk_-_3841596.jpg/960px-Manchester_City_v_Arsenal%2C_League_Cup_2004-5_-_geograph.org.uk_-_3841596.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Richard Cooke — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-man-city-liverpool-eye-kayode-saturday-s-gossip",
-   "slug": "man-city-liverpool-eye-kayode-saturday-s-gossip-ossip",
-   "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
-   "dek": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready…",
-   "description": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T22:11:22.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
-   "body": [
-    "Our briefing: Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready…",
-    "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/960px-Liverpool_anfield_road_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
-  },
-  {
-   "id": "bbc-bbc-women-s-football-weekly",
-   "slug": "bbc-women-s-football-weekly-eekly",
-   "title": "BBC Women's Football Weekly",
-   "dek": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-   "description": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T22:08:00.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
-   "body": [
-    "Our briefing: Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-    "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duke_soccer_match_1963.jpg/960px-Duke_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "bbc-former-france-spurs-keeper-lloris-retires-39",
-   "slug": "former-france-and-spurs-keeper-lloris-retires-at-39-es-39",
-   "title": "Former France and Spurs keeper Lloris retires at 39",
-   "dek": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
-   "description": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T22:03:32.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
-   "body": [
-    "Our briefing: Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
-    "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "bbc-fox-loses-world-cup-rights-amid-netflix-deal-rep",
-   "slug": "fox-loses-world-cup-rights-amid-netflix-deal-reports-l-rep",
-   "title": "Fox loses World Cup rights amid Netflix deal reports",
-   "dek": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
-   "description": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T21:20:47.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
-   "body": [
-    "Our briefing: US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
-    "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kashima_Soccer_Stadium_6.jpg/960px-Kashima_Soccer_Stadium_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
-  },
-  {
-   "id": "independent-andy-burnham-met-man-city-bosses-54-times-dossie",
-   "slug": "andy-burnham-met-man-city-bosses-54-times-dossier-shows-ossie",
-   "title": "Andy Burnham met Man City bosses 54 times, dossier shows",
-   "dek": "The prime minister had multiple meetings with Man City’s owners during his time as the mayor of Manchester",
-   "description": "The prime minister had multiple meetings with Man City’s owners during his time as the mayor of Manchester",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T20:17:29.000Z",
-   "fetched_at": "2026-12-12T05:18:38.726Z",
-   "body": [
-    "Our briefing: The prime minister had multiple meetings with Man City’s owners during his time as the mayor of Manchester",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Manchester_City_dressing_room_2022.jpg/960px-Manchester_City_dressing_room_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Christian David — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-man-city-auditor-investigated-finance-regulator",
-   "slug": "man-city-auditor-investigated-by-finance-regulator-lator",
-   "title": "Man City auditor investigated by finance regulator",
-   "dek": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial…",
-   "description": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T20:17:01.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
-   "body": [
-    "Our briefing: The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial…",
-    "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg/960px-Etihad_Stadium%2C_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Chris Morgan — CC BY-SA 2.0"
-  },
-  {
-   "id": "guardian-enzo-maresca-relishing-chelsea-reunion-after-div",
-   "slug": "enzo-maresca-relishing-chelsea-reunion-after-divorce-and-hap-r-div",
-   "title": "Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife",
-   "dek": "Manager is content with Manchester City life and the hierarchy as he prepares to face club he left acrimoniously Enzo Maresca would like to talk about his Chelsea exit…",
-   "description": "Manager is content with Manchester City life and the hierarchy as he prepares to face club he left acrimoniously Enzo Maresca would like to talk about his Chelsea exit but, as he explains, he cannot. The Italian’s 18 months at Stamford Bridge earned him a Europa Conference League title and Club World Cup but a year ago the relationship between coach and hierarchy broke down completely, leading to an acrimonious parting of ways or, as Maresca put it, a “divorce”. By that point Maresca’s representatives had already held talks about him replacing Pep Guardiola at Manchester City. Maresca left Chelsea on New Year’s Day, joining City in the summer, having told the Chelsea hierarchy about his discussions over moving back to the Etihad Stadium where he had worked as Guardiola’s assistant in 2022-23. Continue reading...",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-11T20:00:14.000Z",
-   "fetched_at": "2026-12-12T05:18:38.565Z",
-   "body": [
-    "Our briefing: Manager is content with Manchester City life and the hierarchy as he prepares to face club he left acrimoniously Enzo Maresca would like to talk about his Chelsea exit…",
-    "Manager is content with Manchester City life and the hierarchy as he prepares to face club he left acrimoniously Enzo Maresca would like to talk about his Chelsea exit but, as he explains, he cannot. The Italian’s 18 months at Stamford Bridge earned him a Europa Conference League title and Club World Cup but a year ago the relationship between coach and hierarchy broke down completely, leading to an acrimonious parting of ways or, as Maresca put it, a “divorce”. By that point Maresca’s representatives had already held talks about him replacing Pep Guardiola at Manchester City.",
-    "Maresca left Chelsea on New Year’s Day, joining City in the summer, having told the Chelsea hierarchy about his discussions over moving back to the Etihad Stadium where he had worked as Guardiola’s assistant in 2022-23. Continue reading...",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chelsea_Stadium_-_panoramio.jpg/960px-Chelsea_Stadium_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Carlos Cunha — CC BY-SA 3.0"
-  },
-  {
-   "id": "independent-hugo-lloris-announces-retirement-football",
-   "slug": "hugo-lloris-announces-retirement-from-football-tball",
-   "title": "Hugo Lloris announces retirement from football",
-   "dek": "Former Tottenham goalkeeper Lloris bids farewell to the sport at the age of 39",
-   "description": "Former Tottenham goalkeeper Lloris bids farewell to the sport at the age of 39",
-   "category": "News",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T19:43:46.000Z",
-   "fetched_at": "2026-12-12T05:18:38.726Z",
-   "body": [
-    "Our briefing: Former Tottenham goalkeeper Lloris bids farewell to the sport at the age of 39",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "independent-chelsea-boss-xabi-alonso-addresses-cole-palmer-m",
-   "slug": "chelsea-boss-xabi-alonso-addresses-cole-palmer-and-morgan-ro-mer-m",
-   "title": "Chelsea boss Xabi Alonso addresses Cole Palmer and Morgan Rogers hotel incident",
-   "dek": "Palmer and Rogers were part of a group that was turned away from a Mayfair hotel earlier this week",
-   "description": "Palmer and Rogers were part of a group that was turned away from a Mayfair hotel earlier this week",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T19:28:54.000Z",
-   "fetched_at": "2026-12-12T05:18:38.726Z",
-   "body": [
-    "Our briefing: Palmer and Rogers were part of a group that was turned away from a Mayfair hotel earlier this week",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_08.jpg/960px-Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-malta-fail-request-switch-scotland-date",
-   "slug": "malta-fail-in-request-to-switch-scotland-date--date",
-   "title": "Malta fail in request to switch Scotland date",
-   "dek": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
-   "description": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
-   "category": "News",
-   "league": "International",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T19:27:27.000Z",
-   "fetched_at": "2026-12-12T05:18:38.502Z",
-   "body": [
-    "Our briefing: Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
-    "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Soccer_fans_put_town_in_siege_%28FL62505953%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62505953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "bbc-how-quiet-man-morrison-put-boing-back-baggies",
-   "slug": "how-quiet-man-morrison-put-the-boing-back-in-the-baggies-ggies",
-   "title": "How quiet man Morrison put the boing back in the Baggies",
-   "dek": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
-   "description": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T19:03:27.000Z",
-   "fetched_at": "2026-12-12T05:18:38.502Z",
-   "body": [
-    "Our briefing: What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
-    "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "independent-england-learn-women-s-world-cup-draw-republic-ir",
-   "slug": "england-learn-women-s-world-cup-draw-as-republic-of-ireland--ic-ir",
-   "title": "England learn Women’s World Cup draw as Republic of Ireland land group of death",
-   "dek": "The Republic of Ireland will play USA and Sweden in a difficult Group H, while the Lionesses face familiar opponents in Group B",
-   "description": "The Republic of Ireland will play USA and Sweden in a difficult Group H, while the Lionesses face familiar opponents in Group B",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T18:07:02.000Z",
-   "fetched_at": "2026-12-12T05:18:38.726Z",
-   "body": [
-    "Our briefing: The Republic of Ireland will play USA and Sweden in a difficult Group H, while the Lionesses face familiar opponents in Group B",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "independent-women-s-world-cup-draw-live-england-learn-group-",
-   "slug": "women-s-world-cup-draw-live-england-learn-group-opponents-as-roup-",
-   "title": "Women’s World Cup draw LIVE: England learn group opponents as Ireland face USA",
-   "dek": "The Lionesses will play Denmark, Colombia and Morocco in Group B of the 2027 Women’s World Cup",
-   "description": "The Lionesses will play Denmark, Colombia and Morocco in Group B of the 2027 Women’s World Cup",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T18:02:55.000Z",
-   "fetched_at": "2026-12-12T05:18:38.727Z",
-   "body": [
-    "Our briefing: The Lionesses will play Denmark, Colombia and Morocco in Group B of the 2027 Women’s World Cup",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "guardian-premier-league-team-news-predicted-lineups-weeke",
-   "slug": "premier-league-team-news-predicted-lineups-for-the-weekend-a-weeke",
-   "title": "Premier League team news: predicted lineups for the weekend action",
-   "dek": "Arsenal try to end winless run at home to Bournemouth on Sunday after Manchester City host Chelsea on Saturday Saturday 3pm Venue Craven Cottage Continue reading...",
-   "description": "Arsenal try to end winless run at home to Bournemouth on Sunday after Manchester City host Chelsea on Saturday Saturday 3pm Venue Craven Cottage Continue reading...",
-   "category": "Previews",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-11T17:59:13.000Z",
-   "fetched_at": "2026-12-12T05:18:38.565Z",
-   "body": [
-    "Our briefing: Arsenal try to end winless run at home to Bournemouth on Sunday after Manchester City host Chelsea on Saturday Saturday 3pm Venue Craven Cottage Continue reading...",
-    "Arsenal try to end winless run at home to Bournemouth on Sunday after Manchester City host Chelsea on Saturday Saturday 3pm Venue Craven Cottage Continue reading...",
-    "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/20180602_FIFA_Friendly_Match_Austria_vs._Germany_Team_Germany_850_0740.jpg/960px-20180602_FIFA_Friendly_Match_Austria_vs._Germany_Team_Germany_850_0740.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Granada — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-england-face-colombia-denmark-full-world-cup-dra",
-   "slug": "england-to-face-colombia-and-denmark-full-world-cup-draw-lio-p-dra",
-   "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-   "dek": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-   "description": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T17:44:45.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
-   "body": [
-    "Our briefing: England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-    "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "bbc-england-drawn-colombia-2027-women-s-world-cup",
-   "slug": "england-drawn-with-colombia-for-2027-women-s-world-cup-d-cup",
-   "title": "England drawn with Colombia for 2027 Women's World Cup",
-   "dek": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-   "description": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-   "category": "News",
-   "league": "International",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T17:44:45.000Z",
-   "fetched_at": "2026-12-12T05:18:38.502Z",
-   "body": [
-    "Our briefing: England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-    "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "independent-coventry-file-report-premier-league-over-man-uni",
-   "slug": "coventry-to-file-report-to-premier-league-over-man-united-de-n-uni",
-   "title": "Coventry to file report to Premier League over Man United delay",
-   "dek": "Frank Lampard confirmed that Coventry are compiling a dossier after kick-off was delayed by more than 90 minutes due to protesters outside United’s training ground…",
-   "description": "Frank Lampard confirmed that Coventry are compiling a dossier after kick-off was delayed by more than 90 minutes due to protesters outside United’s training ground stopping the bus leaving",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T17:44:29.000Z",
-   "fetched_at": "2026-12-12T05:18:38.727Z",
-   "body": [
-    "Our briefing: Frank Lampard confirmed that Coventry are compiling a dossier after kick-off was delayed by more than 90 minutes due to protesters outside United’s training ground…",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "bbc-clubs-reminded-kicking-spare-balls-will-be-punis",
-   "slug": "clubs-reminded-kicking-spare-balls-will-be-punished-punis",
-   "title": "Clubs reminded kicking spare balls will be punished",
-   "dek": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
-   "description": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-11T17:42:04.000Z",
-   "fetched_at": "2026-12-12T05:18:38.500Z",
-   "body": [
-    "Our briefing: The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
-    "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "independent-netflix-wins-us-broadcast-rights-2030-2034-world",
-   "slug": "netflix-wins-us-broadcast-rights-for-2030-and-2034-world-cup-world",
-   "title": "Netflix wins US broadcast rights for 2030 and 2034 World Cups after $4 billion bid",
-   "dek": "The next two men’s World Cups are set to be streamed on Netflix in the US",
-   "description": "The next two men’s World Cups are set to be streamed on Netflix in the US",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-11T17:38:16.000Z",
-   "fetched_at": "2026-12-12T05:18:38.727Z",
-   "body": [
-    "Our briefing: The next two men’s World Cups are set to be streamed on Netflix in the US",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
   }
  ]
 }
