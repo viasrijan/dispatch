@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T17:28:56.736Z",
- "updated_utc": "2026-12-16T17:28Z",
- "cycle": 29957368,
+ "generated_at": "2026-12-16T23:31:17.248Z",
+ "updated_utc": "2026-12-16T23:31Z",
+ "cycle": 29957731,
  "sources_used": [
   {
    "id": "bbc",
@@ -14,13 +14,9 @@
   {
    "id": "independent",
    "name": "The Independent"
-  },
-  {
-   "id": "espn",
-   "name": "ESPN FC"
   }
  ],
- "hero_id": "espn-cucurella-reveals-what-he-told-messi-world-cup-f",
+ "hero_id": "independent-alessia-russo-grabs-champions-league-hat-trick-b",
  "articles": [
   {
    "id": "bbc-first-look-fairy-tale-comedy-about-troll-ghost-w",
@@ -43,6 +39,408 @@
    "imageCredit": "John Shorten — CC BY 4.0"
   },
   {
+   "id": "independent-alessia-russo-grabs-champions-league-hat-trick-b",
+   "slug": "alessia-russo-grabs-champions-league-hat-trick-but-man-city--ick-b",
+   "title": "Alessia Russo grabs Champions League hat-trick but Man City drop into play-offs",
+   "dek": "Bayern Munich climbed into Second by beating Barcelona, while OL Lyonnes and Chelsea also advanced to the quarter-finals",
+   "description": "Bayern Munich climbed into Second by beating Barcelona, while OL Lyonnes and Chelsea also advanced to the quarter-finals",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T23:24:37.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: Bayern Munich climbed into Second by beating Barcelona, while OL Lyonnes and Chelsea also advanced to the quarter-finals",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Soccer_fans_put_town_in_siege_%28FL62505953%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62505953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "bbc-man-utd-target-schlotterbeck-move-thursday-s-gos",
+   "slug": "man-utd-target-schlotterbeck-move-thursday-s-gossip-s-gos",
+   "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+   "dek": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+   "description": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+   "category": "Transfers & Rumours",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-16T23:24:15.000Z",
+   "fetched_at": "2026-12-16T23:31:08.783Z",
+   "body": [
+    "Our briefing: Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+    "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Manchester_United_1908-09.jpg/960px-Manchester_United_1908-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "independent-scott-mctominay-sent-off-left-bloodied-heated-co",
+   "slug": "scott-mctominay-sent-off-and-left-bloodied-in-heated-coppa-i-ed-co",
+   "title": "Scott McTominay sent off and left bloodied in heated Coppa Italia clash",
+   "dek": "The Scotland international was sent off for the first time, with Fiorentina defender Viery Fernandes also dismissed",
+   "description": "The Scotland international was sent off for the first time, with Fiorentina defender Viery Fernandes also dismissed",
+   "category": "News",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T23:07:42.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: The Scotland international was sent off for the first time, with Fiorentina defender Viery Fernandes also dismissed",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "independent-how-liverpool-s-unlikely-lads-shone-continue-gre",
+   "slug": "how-liverpool-s-unlikely-lads-shone-to-continue-great-caraba-e-gre",
+   "title": "How Liverpool’s unlikely lads shone to continue great Carabao Cup tradition",
+   "dek": "Liverpool 4-2 Bournemouth: James McConnell, a winner in the competition under Jurgen Klopp in 2024, scored his first goal to spark a four-goal blitz as Andoni Iraola’s…",
+   "description": "Liverpool 4-2 Bournemouth: James McConnell, a winner in the competition under Jurgen Klopp in 2024, scored his first goal to spark a four-goal blitz as Andoni Iraola’s changes paid off",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T23:04:35.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: Liverpool 4-2 Bournemouth: James McConnell, a winner in the competition under Jurgen Klopp in 2024, scored his first goal to spark a four-goal blitz as Andoni Iraola’s…",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-carabao-cup-draw-start-time-ball-numbers-how-wat",
+   "slug": "carabao-cup-draw-start-time-ball-numbers-and-how-to-watch-as-w-wat",
+   "title": "Carabao Cup draw: Start time, ball numbers and how to watch as teams learn semi-final fate",
+   "dek": "Man City are looking to retain the trophy at Wembley next year with the semi-finals coming up to start 2027",
+   "description": "Man City are looking to retain the trophy at Wembley next year with the semi-finals coming up to start 2027",
+   "category": "Tactics & Analysis",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T22:14:43.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: Man City are looking to retain the trophy at Wembley next year with the semi-finals coming up to start 2027",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "independent-liverpool-v-bournemouth-live-james-mcconnell-spa",
+   "slug": "liverpool-v-bournemouth-live-james-mcconnell-sparks-four-goa-l-spa",
+   "title": "Liverpool v Bournemouth LIVE: James McConnell sparks four-goal Carabao Cup blitz as Reds into semi-finals",
+   "dek": "Liverpool 4-2 Bournemouth: The Reds are through to the semi-finals for the third time in four seasons after McConnell’s first senior strike sparked a four-goal blitz",
+   "description": "Liverpool 4-2 Bournemouth: The Reds are through to the semi-finals for the third time in four seasons after McConnell’s first senior strike sparked a four-goal blitz",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T22:11:38.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: Liverpool 4-2 Bournemouth: The Reds are through to the semi-finals for the third time in four seasons after McConnell’s first senior strike sparked a four-goal blitz",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/6_UCL_trophies_that_Liverpool_FC_won.jpg/960px-6_UCL_trophies_that_Liverpool_FC_won.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-shaw-helps-see-off-austria-vienna-but-manchester",
+   "slug": "shaw-helps-see-off-austria-vienna-but-manchester-city-must-s-ester",
+   "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+   "dek": "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for…",
+   "description": "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals. Goals from Khadija Shaw and Carlotta Wamser either side of half-time were enough to put Manchester City in control and Mary Fowler’s late third sealed the win and a sixth-placed finish, just one point off the top four, and they will contest a playoff in February against one of the two lowest-ranked qualifiers. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-16T22:02:35.000Z",
+   "fetched_at": "2026-12-16T23:31:08.832Z",
+   "body": [
+    "Our briefing: Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for…",
+    "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals. Goals from Khadija Shaw and Carlotta Wamser either side of half-time were enough to put Manchester City in control and Mary Fowler’s late third sealed the win and a sixth-placed finish, just one point off the top four, and they will contest a playoff in February against one of the two lowest-ranked qualifiers. Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "guardian-mu-oz-double-liverpool-sweep-aside-bournemouth-r",
+   "slug": "mu-oz-at-the-double-as-liverpool-sweep-aside-bournemouth-to--uth-r",
+   "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+   "dek": "The lineup may have changed but Liverpool vented frustrations that have been stored up over several weeks to reach the League Cup semi-finals for a 21st time . Andoni…",
+   "description": "The lineup may have changed but Liverpool vented frustrations that have been stored up over several weeks to reach the League Cup semi-finals for a 21st time . Andoni Iraola’s former club Bournemouth picked a bad night to run into opponents rediscovering their scoring touch. Liverpool plundered as many goals in one vibrant night as in their previous five matches combined to end Marco Rose’s first English cup run at the quarter-final stage. The emerging talents James McConnell and Trey Nyoni both produced excellent finishes to sandwich two goals by Víctor Muñoz and keep Liverpool on course for a record-extending 11th League Cup triumph. Bournemouth’s late rally brought some respectability to the scoreline but the tie was effectively over when Muñoz made it 3-0 five minutes into the second half. Continue reading...",
+   "category": "Previews",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-16T21:58:46.000Z",
+   "fetched_at": "2026-12-16T23:31:08.832Z",
+   "body": [
+    "Our briefing: The lineup may have changed but Liverpool vented frustrations that have been stored up over several weeks to reach the League Cup semi-finals for a 21st time . Andoni…",
+    "The lineup may have changed but Liverpool vented frustrations that have been stored up over several weeks to reach the League Cup semi-finals for a 21st time . Andoni Iraola’s former club Bournemouth picked a bad night to run into opponents rediscovering their scoring touch. Liverpool plundered as many goals in one vibrant night as in their previous five matches combined to end Marco Rose’s first English cup run at the quarter-final stage.",
+    "The emerging talents James McConnell and Trey Nyoni both produced excellent finishes to sandwich two goals by Víctor Muñoz and keep Liverpool on course for a record-extending 11th League Cup triumph. Bournemouth’s late rally brought some respectability to the scoreline but the tie was effectively over when Muñoz made it 3-0 five minutes into the second half. Continue reading...",
+    "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Liverpool_Football_Club_Museum_09.jpg/960px-Liverpool_Football_Club_Museum_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank kumar — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-crystal-palace-s-quinten-timber-fells-sunderland",
+   "slug": "crystal-palace-s-quinten-timber-fells-sunderland-to-book-car-rland",
+   "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+   "dek": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time…",
+   "description": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the last two seasons. But, as Thomas Frank had pointed out beforehand, it also means the Premier League’s bottom side now face what the Palace manager described as the “horrendous” prospect of adding another two games to their already hectic schedule. His counterpart, Régis Le Bris, will not mind that Sunderland failed to reach the semi-finals for the first time since losing to Manchester City in the 2014 final if his side can overcome Palace in Sunday’s relegation six-pointer at the Stadium of Light. Continue reading...",
+   "category": "News",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-16T21:41:46.000Z",
+   "fetched_at": "2026-12-16T23:31:08.833Z",
+   "body": [
+    "Our briefing: This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time…",
+    "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the last two seasons. But, as Thomas Frank had pointed out beforehand, it also means the Premier League’s bottom side now face what the Palace manager described as the “horrendous” prospect of adding another two games to their already hectic schedule.",
+    "His counterpart, Régis Le Bris, will not mind that Sunderland failed to reach the semi-finals for the first time since losing to Manchester City in the 2014 final if his side can overcome Palace in Sunday’s relegation six-pointer at the Stadium of Light. Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Crystal_Palace_FC_league_position_1905_2010.png/960px-Crystal_Palace_FC_league_position_1905_2010.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "independent-crystal-palace-seal-carabao-cup-semi-final-place",
+   "slug": "crystal-palace-seal-carabao-cup-semi-final-place-with-victor-place",
+   "title": "Crystal Palace seal Carabao Cup semi-final place with victory over Sunderland",
+   "dek": "Crystal Palace 1-0 Sunderland: Quinten Timber scored the only goal of the match as the Premier League strugglers advanced to Thursday’s semi-final draw",
+   "description": "Crystal Palace 1-0 Sunderland: Quinten Timber scored the only goal of the match as the Premier League strugglers advanced to Thursday’s semi-final draw",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T21:38:41.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: Crystal Palace 1-0 Sunderland: Quinten Timber scored the only goal of the match as the Premier League strugglers advanced to Thursday’s semi-final draw",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Crystal_Palace_FC_-_Victory_Parade_%28geograph_8060016%29.jpg/960px-Crystal_Palace_FC_-_Victory_Parade_%28geograph_8060016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Peter Trimming — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-fifa-review-folarin-balogun-world-cup-controvers",
+   "slug": "fifa-to-review-folarin-balogun-world-cup-controversy-after-t-overs",
+   "title": "Fifa to review Folarin Balogun World Cup controversy after Trump phone call",
+   "dek": "Folarin Balogun was cleared to play in USA’s last-16 match at the World Cup despite being sent off in the previous round",
+   "description": "Folarin Balogun was cleared to play in USA’s last-16 match at the World Cup despite being sent off in the previous round",
+   "category": "News",
+   "league": "International",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T20:20:12.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: Folarin Balogun was cleared to play in USA’s last-16 match at the World Cup despite being sent off in the previous round",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "guardian-intercontinental-cup-masks-real-game-played-foot",
+   "slug": "intercontinental-cup-masks-real-game-played-by-football-s-po--foot",
+   "title": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha",
+   "dek": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino…",
+   "description": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time there was no Salt Bae to defile the party , no Lionel Messi to crown a lifetime’s work . Instead Marquinhos did a moderate impression of somebody thrilled to lift the Intercontinental Cup and Paris Saint-Germain, snug in their home from home, could add volume to the bulk of evidence that they sit supreme in this curious chapter of football history. They had beaten Mamelodi Sundowns , the African champions, 2-0 thanks to slickly worked goals from Ferran Torres and Quentin Ndjantou. Behind the north end a bank of PSG ultras celebrated going global, just as they had in the same place 12 months ago. Villa Park last week , Qatar’s fifth-largest venue the next. Continue reading...",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-16T20:00:11.000Z",
+   "fetched_at": "2026-12-16T23:31:08.833Z",
+   "body": [
+    "Our briefing: Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino…",
+    "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time there was no Salt Bae to defile the party , no Lionel Messi to crown a lifetime’s work .",
+    "Instead Marquinhos did a moderate impression of somebody thrilled to lift the Intercontinental Cup and Paris Saint-Germain, snug in their home from home, could add volume to the bulk of evidence that they sit supreme in this curious chapter of football history. They had beaten Mamelodi Sundowns , the African champions, 2-0 thanks to slickly worked goals from Ferran Torres and Quentin Ndjantou. Behind the north end a bank of PSG ultras celebrated going global, just as they had in the same place 12 months ago.",
+    "Villa Park last week , Qatar’s fifth-largest venue the next. Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Soccer_fans_in_2021.jpg/960px-Soccer_fans_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Miguel Discart & Kiri Karma — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-vrancken-demands-top-level-hearts-enter-defining",
+   "slug": "vrancken-demands-top-level-as-hearts-enter-defining-four-day-ining",
+   "title": "Vrancken demands 'top level' as Hearts enter defining four days",
+   "dek": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially…",
+   "description": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-16T19:54:15.000Z",
+   "fetched_at": "2026-12-16T23:31:08.784Z",
+   "body": [
+    "Our briefing: Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially…",
+    "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "bbc-nonsense-clubs-frustrated-potential-man-city-jan",
+   "slug": "nonsense-clubs-frustrated-by-potential-man-city-january-tran-y-jan",
+   "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+   "dek": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+   "description": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+   "category": "Transfers & Rumours",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-16T19:05:54.000Z",
+   "fetched_at": "2026-12-16T23:31:08.783Z",
+   "body": [
+    "Our briefing: Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Soccer_Player_Candace_edwards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": "YHC — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-burnham-man-city-chairman-cross-paths-g20-after-",
+   "slug": "burnham-and-man-city-chairman-cross-paths-at-g20-after-detai-fter-",
+   "title": "Burnham and Man City chairman cross paths at G20 after details of meetings published",
+   "dek": "Burnham published details of his meetings with Manchester City officials last week",
+   "description": "Burnham published details of his meetings with Manchester City officials last week",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T18:35:14.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: Burnham published details of his meetings with Manchester City officials last week",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ]
+  },
+  {
+   "id": "independent-fifa-rejects-64-team-proposal-2030-world-cup-ent",
+   "slug": "fifa-rejects-64-team-proposal-for-2030-world-cup-as-entry-qu-p-ent",
+   "title": "Fifa rejects 64-team proposal for 2030 World Cup as entry quotas confirmed",
+   "dek": "The idea to expand the World Cup to 64 teams was put forward by South American confederation Conmebol last year",
+   "description": "The idea to expand the World Cup to 64 teams was put forward by South American confederation Conmebol last year",
+   "category": "News",
+   "league": "International",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-16T18:15:24.000Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
+   "body": [
+    "Our briefing: The idea to expand the World Cup to 64 teams was put forward by South American confederation Conmebol last year",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ]
+  },
+  {
+   "id": "bbc-watford-owner-pozzo-talks-sell-championship-club",
+   "slug": "watford-owner-pozzo-in-talks-to-sell-championship-club--club",
+   "title": "Watford owner Pozzo in talks to sell Championship club",
+   "dek": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+   "description": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-16T17:59:05.000Z",
+   "fetched_at": "2026-12-16T23:31:08.783Z",
+   "body": [
+    "Our briefing: Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+    "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "bbc-injustice-safety-behind-senegal-s-afcon-final-wa",
+   "slug": "injustice-and-safety-behind-senegal-s-afcon-final-walk-off-t-al-wa",
+   "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+   "dek": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+   "description": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-16T17:57:44.000Z",
+   "fetched_at": "2026-12-16T23:31:08.783Z",
+   "body": [
+    "Our briefing: Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+    "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "guardian-some-football-clubs-have-looked-profit-associate",
+   "slug": "some-football-clubs-have-looked-to-profit-from-associated-ch-ciate",
+   "title": "Some football clubs have looked to profit from associated charities, report claims",
+   "dek": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated…",
+   "description": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity sector under its supervision. The vital role that football club charities (FCCs) play in England and Wales is outlined in a report by a team of sports lecturers at Liverpool John Moores University published on Wednesday. It shows how, amid the cost of living crisis and cuts to social care, local communities have become increasingly reliant on FCCs for public services such as dementia care, dental care, homelessness, cancer aftercare, food banks, social isolation and crime reduction programmes. Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-16T17:56:32.000Z",
+   "fetched_at": "2026-12-16T23:31:08.833Z",
+   "body": [
+    "Our briefing: Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated…",
+    "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity sector under its supervision. The vital role that football club charities (FCCs) play in England and Wales is outlined in a report by a team of sports lecturers at Liverpool John Moores University published on Wednesday. It shows how, amid the cost of living crisis and cuts to social care, local communities have become increasingly reliant on FCCs for public services such as dementia care, dental care, homelessness, cancer aftercare, food banks, social isolation and crime reduction programmes.",
+    "Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ]
+  },
+  {
+   "id": "bbc-clubs-set-agree-220m-scottish-premiership-tv-rig",
+   "slug": "clubs-set-to-agree-220m-scottish-premiership-tv-rights-deal-v-rig",
+   "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+   "dek": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
+   "description": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-16T17:52:08.000Z",
+   "fetched_at": "2026-12-16T23:31:08.785Z",
+   "body": [
+    "Our briefing: Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
+    "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
    "id": "bbc-arsenal-agree-deal-appoint-cushing-manager",
    "slug": "arsenal-agree-deal-to-appoint-cushing-as-manager-nager",
    "title": "Arsenal agree deal to appoint Cushing as manager",
@@ -53,15 +451,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-16T17:22:44.000Z",
-   "fetched_at": "2026-12-16T17:28:48.228Z",
+   "fetched_at": "2026-12-16T23:31:08.783Z",
    "body": [
     "Our briefing: Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
     "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Arsenal_Football_Club_%2C_Emirates_stadium_15.jpg/960px-Arsenal_Football_Club_%2C_Emirates_stadium_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Arsenal_Soccer_-_20240407.jpg/960px-Arsenal_Soccer_-_20240407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
   },
   {
    "id": "espn-sources-arsenal-agree-deal-appoint-denver-summit",
@@ -159,8 +557,7 @@
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by ESPN FC."
    ],
-   "image": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-   "imageCredit": null
+   "image": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png"
   },
   {
    "id": "espn-bar-s-balde-premier-league-move-links-whatever-h",
@@ -179,7 +576,9 @@
     "Barcelona defender Alejandro Balde has said \"whatever happens, happens\" amid links with a January move to the Premier League.",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by ESPN FC."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif/lossy-page1-960px-Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Jukka Kuusisto — CC BY 4.0"
   },
   {
    "id": "espn-como-president-paz-s-future-depends-real-madrid",
@@ -243,26 +642,6 @@
    ]
   },
   {
-   "id": "guardian-some-football-clubs-have-looked-profit-associate",
-   "slug": "some-football-clubs-have-looked-to-profit-from-associated-ch-ciate",
-   "title": "Some football clubs have looked to profit from associated charities, report claims",
-   "dek": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated…",
-   "description": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity sector under its supervision. The vital role that football club charities (FCCs) play in England and Wales is outlined in a report by a team of sports lecturers at Liverpool John Moores University published on Wednesday. It shows how, amid the cost of living crisis and cuts to social care, local communities have become increasingly reliant on FCCs for public services such as dementia care, dental care, homelessness, cancer aftercare, food banks, social isolation and crime reduction programmes. Continue reading...",
-   "category": "News",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-16T17:15:43.000Z",
-   "fetched_at": "2026-12-16T17:28:48.252Z",
-   "body": [
-    "Our briefing: Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated…",
-    "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity sector under its supervision. The vital role that football club charities (FCCs) play in England and Wales is outlined in a report by a team of sports lecturers at Liverpool John Moores University published on Wednesday. It shows how, amid the cost of living crisis and cuts to social care, local communities have become increasingly reliant on FCCs for public services such as dementia care, dental care, homelessness, cancer aftercare, food banks, social isolation and crime reduction programmes.",
-    "Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
    "id": "independent-liverpool-v-bournemouth-tv-channel-kick-off-how-",
    "slug": "is-liverpool-v-bournemouth-on-tv-channel-kick-off-and-how-to--how-",
    "title": "Is Liverpool v Bournemouth on TV? Channel, kick-off and how to watch Carabao Cup quarter-final for free",
@@ -293,7 +672,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-16T16:54:13.000Z",
-   "fetched_at": "2026-12-16T17:28:48.322Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
    "body": [
     "Our briefing: Donald Trump was the inaugural winner in 2025 with Fifa outlining that future awards will have ‘clear eligibility criteria’ that rewards impact on football",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
@@ -311,7 +690,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-16T16:40:52.000Z",
-   "fetched_at": "2026-12-16T17:28:48.230Z",
+   "fetched_at": "2026-12-16T23:31:08.785Z",
    "body": [
     "Our briefing: Three quarters of the Scottish Premiership are in the fight for Europe and the one to avoid relegation. But how do they stand as Christmas looms?",
     "Three quarters of the Scottish Premiership are in the fight for Europe and the one to avoid relegation. But how do they stand as Christmas looms?",
@@ -362,25 +741,6 @@
    "imageCredit": "Christian David — CC BY-SA 4.0"
   },
   {
-   "id": "bbc-watford-owner-pozzo-talks-sell-championship-club",
-   "slug": "watford-owner-pozzo-in-talks-to-sell-championship-club--club",
-   "title": "Watford owner Pozzo in talks to sell Championship club",
-   "dek": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-   "description": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-16T16:36:59.000Z",
-   "fetched_at": "2026-12-16T17:28:48.228Z",
-   "body": [
-    "Our briefing: Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-    "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
    "id": "espn-espn-fc-women-s-rank-top-50-soccer-players-world",
    "slug": "espn-fc-women-s-rank-the-top-50-soccer-players-in-the-world-world",
    "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
@@ -410,32 +770,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-16T16:30:17.000Z",
-   "fetched_at": "2026-12-16T17:28:48.322Z",
+   "fetched_at": "2026-12-16T23:31:08.999Z",
    "body": [
     "Our briefing: St James’ Park has been the Premier League club’s home since 1892",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Newcastle_City_Stadium_-_geograph.org.uk_-_4817571.jpg/960px-Newcastle_City_Stadium_-_geograph.org.uk_-_4817571.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Graham Robson — CC BY-SA 2.0"
-  },
-  {
-   "id": "independent-carabao-cup-draw-start-time-ball-numbers-how-wat",
-   "slug": "carabao-cup-draw-start-time-ball-numbers-and-how-to-watch-as-w-wat",
-   "title": "Carabao Cup draw: Start time, ball numbers and how to watch as teams learn semi-final fate",
-   "dek": "Man City are looking to retain the trophy at Wembley next year with the semi-finals coming up to start 2027",
-   "description": "Man City are looking to retain the trophy at Wembley next year with the semi-finals coming up to start 2027",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-16T16:08:04.000Z",
-   "fetched_at": "2026-12-16T17:28:48.322Z",
-   "body": [
-    "Our briefing: Man City are looking to retain the trophy at Wembley next year with the semi-finals coming up to start 2027",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Newcastle_vs_Chelsea_28_Nov_2010_-_1.jpg/960px-Newcastle_vs_Chelsea_28_Nov_2010_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Axel Steenberg from Ripon, United Kingdom — CC BY 2.0"
   },
   {
    "id": "bbc-fifa-revamp-peace-prize-after-trump-controversy",
@@ -448,7 +790,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-16T16:06:39.000Z",
-   "fetched_at": "2026-12-16T17:28:48.228Z",
+   "fetched_at": "2026-12-16T23:31:08.782Z",
    "body": [
     "Our briefing: The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
     "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
@@ -467,344 +809,12 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-16T16:05:17.000Z",
-   "fetched_at": "2026-12-16T17:28:48.228Z",
+   "fetched_at": "2026-12-16T23:31:08.783Z",
    "body": [
     "Our briefing: Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat…",
     "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-dundee-won-t-rush-finding-pressley-s-successor-l",
-   "slug": "dundee-won-t-rush-finding-pressley-s-successor-longwell-sor-l",
-   "title": "Dundee won't rush finding Pressley's successor - Longwell",
-   "dek": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-   "description": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-16T15:54:07.000Z",
-   "fetched_at": "2026-12-16T17:28:48.229Z",
-   "body": [
-    "Our briefing: Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-    "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "independent-fifa-confirms-all-six-2030-world-cup-host-nation",
-   "slug": "fifa-confirms-all-six-2030-world-cup-host-nations-will-quali-ation",
-   "title": "Fifa confirms all six 2030 World Cup host nations will qualify automatically",
-   "dek": "Argentina, Paraguay and Uruguay are among the host nations who will receive automatic qualification for the tournament - despite only hosting one game as part of…",
-   "description": "Argentina, Paraguay and Uruguay are among the host nations who will receive automatic qualification for the tournament - despite only hosting one game as part of centenary celebrations",
-   "category": "News",
-   "league": "International",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-16T15:42:53.000Z",
-   "fetched_at": "2026-12-16T17:28:48.322Z",
-   "body": [
-    "Our briefing: Argentina, Paraguay and Uruguay are among the host nations who will receive automatic qualification for the tournament - despite only hosting one game as part of…",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "guardian-prince-william-gets-royal-it-aston-villa-s-finan",
-   "slug": "prince-william-gets-royal-with-it-as-aston-villa-s-financial-finan",
-   "title": "Prince William gets royal with it as Aston Villa’s financial woes test his patience",
-   "dek": "British monarchs and members of the royal family have long been expected to remain above politics and commercial disputes to preserve constitutional impartiality but they…",
-   "description": "British monarchs and members of the royal family have long been expected to remain above politics and commercial disputes to preserve constitutional impartiality but they have repeatedly stuck their nebs into contentious institutions, policies and public debates. There was that time George IV blew public funds on an extravagant seaside party palace in Brighton, Charles I marched armed soldiers into parliament to arrest five MPs, and King Charles III sent “black spider” memos lobbying government ministers on everything from farming to architecture. More recently, the king’s son got in on the act, sticking his royal boot into the financial rules that are hampering the progress of the storied institution that is his beloved Aston Villa. It was interesting that Tuesday’s Football Daily found space not just for the Celebration Police, but for a statement from a representative of their National Crime Squad equivalent. I don’t have a strong position on “rehearsed” goal celebrations, but Mike Harrison’s proposal to ban them would remove one of the few moments of joy attributable to VAR: specifically, when a player scores and celebrates in an overblown fashion, even sometimes earning a yellow card for their troubles, only to see the goal ruled out for the tiniest of infractions. Irritation is temporary, schadenfreude lasts for ever” – Ed Taylor. There is no Welsh village called LLLLLWWWWWDDDDD ( Monday’s News, Bits and Bobs , full email edition) but llwyd means grey, llwydd means prosperity and llwyddiant means success … not sure if any of these words describe that run of results” – Siôn Shaggy. Continue reading...",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-16T15:19:21.000Z",
-   "fetched_at": "2026-12-16T17:28:48.252Z",
-   "body": [
-    "Our briefing: British monarchs and members of the royal family have long been expected to remain above politics and commercial disputes to preserve constitutional impartiality but they…",
-    "British monarchs and members of the royal family have long been expected to remain above politics and commercial disputes to preserve constitutional impartiality but they have repeatedly stuck their nebs into contentious institutions, policies and public debates. There was that time George IV blew public funds on an extravagant seaside party palace in Brighton, Charles I marched armed soldiers into parliament to arrest five MPs, and King Charles III sent “black spider” memos lobbying government ministers on everything from farming to architecture. More recently, the king’s son got in on the act, sticking his royal boot into the financial rules that are hampering the progress of the storied institution that is his beloved Aston Villa.",
-    "It was interesting that Tuesday’s Football Daily found space not just for the Celebration Police, but for a statement from a representative of their National Crime Squad equivalent. I don’t have a strong position on “rehearsed” goal celebrations, but Mike Harrison’s proposal to ban them would remove one of the few moments of joy attributable to VAR: specifically, when a player scores and celebrates in an overblown fashion, even sometimes earning a yellow card for their troubles, only to see the goal ruled out for the tiniest of infractions. Irritation is temporary, schadenfreude lasts for ever” – Ed Taylor.",
-    "There is no Welsh village called LLLLLWWWWWDDDDD ( Monday’s News, Bits and Bobs , full email edition) but llwyd means grey, llwydd means prosperity and llwyddiant means success … not sure if any of these words describe that run of results” – Siôn Shaggy. Continue reading...",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "guardian-arsenal-won-premier-league-2025-26-despite-headi",
-   "slug": "arsenal-won-premier-league-in-2025-26-despite-heading-top-ti-headi",
-   "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
-   "dek": "Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite…",
-   "description": "Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found. Mikel Arteta’s side had 102 injuries from 1 July 2025 to 30 June 2026 – far ahead of the next-placed team, Chelsea, who had 71 injuries coming off a summer where they won the Club World Cup. Continue reading...",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-16T15:00:42.000Z",
-   "fetched_at": "2026-12-16T17:28:48.252Z",
-   "body": [
-    "Our briefing: Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite…",
-    "Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found. Mikel Arteta’s side had 102 injuries from 1 July 2025 to 30 June 2026 – far ahead of the next-placed team, Chelsea, who had 71 injuries coming off a summer where they won the Club World Cup. Continue reading...",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Arsenal_Football_Club_%2C_Emirates_stadium_13.jpg/960px-Arsenal_Football_Club_%2C_Emirates_stadium_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-arsenal-won-title-despite-most-injuries-europe",
-   "slug": "arsenal-won-title-despite-most-injuries-in-europe-urope",
-   "title": "Arsenal won title despite most injuries in Europe",
-   "dek": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-   "description": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-16T15:00:09.000Z",
-   "fetched_at": "2026-12-16T17:28:48.228Z",
-   "body": [
-    "Our briefing: Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-    "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Martynas_Isajevas_Arsenal_Football_Club.jpg/960px-Martynas_Isajevas_Arsenal_Football_Club.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Lundel — CC BY 4.0"
-  },
-  {
-   "id": "bbc-when-efl-cup-semi-final-draw",
-   "slug": "when-is-the-efl-cup-semi-final-draw--draw",
-   "title": "When is the EFL Cup semi-final draw?",
-   "dek": "The semi-final draw for this season's EFL Cup will take place later this week",
-   "description": "The semi-final draw for this season's EFL Cup will take place later this week",
-   "category": "Match Reports",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-16T14:02:39.000Z",
-   "fetched_at": "2026-12-16T17:28:48.229Z",
-   "body": [
-    "Our briefing: The semi-final draw for this season's EFL Cup will take place later this week",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "independent-fifa-shuts-down-calls-independent-review-into-bo",
-   "slug": "fifa-shuts-down-calls-for-independent-review-into-botched-wo-to-bo",
-   "title": "Fifa shuts down calls for independent review into botched World Cup sell-off plans",
-   "dek": "The 16-page document sent to Fifa Council members defended the commercial merits of the Fifa Forward Enterprise (FFE) project and the decision-making process that…",
-   "description": "The 16-page document sent to Fifa Council members defended the commercial merits of the Fifa Forward Enterprise (FFE) project and the decision-making process that preceded its abandonment",
-   "category": "News",
-   "league": "International",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-16T13:36:42.000Z",
-   "fetched_at": "2026-12-16T17:28:48.322Z",
-   "body": [
-    "Our briefing: The 16-page document sent to Fifa Council members defended the commercial merits of the Fifa Forward Enterprise (FFE) project and the decision-making process that…",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "independent-man-united-target-borussia-dortmund-star-solve-c",
-   "slug": "man-united-target-borussia-dortmund-star-to-solve-centre-bac-lve-c",
-   "title": "Man United target Borussia Dortmund star to solve centre-back issue",
-   "dek": "Nico Schlotterbeck is a January target for United as they try to avoid relegation from the Premier League",
-   "description": "Nico Schlotterbeck is a January target for United as they try to avoid relegation from the Premier League",
-   "category": "News",
-   "league": "Bundesliga",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-16T13:35:19.000Z",
-   "fetched_at": "2026-12-16T17:28:48.322Z",
-   "body": [
-    "Our briefing: Nico Schlotterbeck is a January target for United as they try to avoid relegation from the Premier League",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Borussia_dortmund_celebration_2011.jpg/960px-Borussia_dortmund_celebration_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Martin Davidsen — CC BY 2.0"
-  },
-  {
-   "id": "espn-has-women-s-champions-league-become-predictable-",
-   "slug": "has-women-s-champions-league-become-predictable-can-it-be-fi-able-",
-   "title": "Has Women's Champions League become predictable? Can it be fixed?",
-   "dek": "The top of the Women's Champions League table has largely been a repeat of last leason's league phase of last season's table, but is that a bad thing?",
-   "description": "The top of the Women's Champions League table has largely been a repeat of last leason's league phase of last season's table, but is that a bad thing?",
-   "category": "News",
-   "league": "Champions League",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-16T13:27:26.000Z",
-   "fetched_at": "2026-12-16T17:28:48.338Z",
-   "body": [
-    "Our briefing: The top of the Women's Champions League table has largely been a repeat of last leason's league phase of last season's table, but is that a bad thing?",
-    "The top of the Women's Champions League table has largely been a repeat of last leason's league phase of last season's table, but is that a bad thing?",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ]
-  },
-  {
-   "id": "espn-women-s-champions-league-permutations-who-has-qu",
-   "slug": "women-s-champions-league-permutations-who-has-qualified-ahea-as-qu",
-   "title": "Women's Champions League permutations: Who has qualified ahead of final round?",
-   "dek": "The UEFA Women's Champions League group stage has one matchday left, so who has qualified and how does the knockout draw work?",
-   "description": "The UEFA Women's Champions League group stage has one matchday left, so who has qualified and how does the knockout draw work?",
-   "category": "Match Reports",
-   "league": "Champions League",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-16T13:27:26.000Z",
-   "fetched_at": "2026-12-16T17:28:48.338Z",
-   "body": [
-    "Our briefing: The UEFA Women's Champions League group stage has one matchday left, so who has qualified and how does the knockout draw work?",
-    "The UEFA Women's Champions League group stage has one matchday left, so who has qualified and how does the knockout draw work?",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ]
-  },
-  {
-   "id": "bbc-man-city-will-still-qualify-europe-if-they-win-e",
-   "slug": "man-city-will-still-qualify-for-europe-if-they-win-efl-cup-win-e",
-   "title": "Man City will still qualify for Europe if they win EFL Cup",
-   "dek": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-   "description": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-16T13:25:47.000Z",
-   "fetched_at": "2026-12-16T17:28:48.228Z",
-   "body": [
-    "Our briefing: Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-    "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/960px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-sorrow-joy-why-notts-new-badge-ideas-are-causing",
-   "slug": "sorrow-joy-why-notts-new-badge-ideas-are-causing-a-stir-using",
-   "title": "Sorrow & joy - why Notts' new badge ideas are causing a stir",
-   "dek": "Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.",
-   "description": "Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-16T13:23:56.000Z",
-   "fetched_at": "2026-12-16T17:28:48.229Z",
-   "body": [
-    "Our briefing: Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.",
-    "Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-newcastle-united-announce-plan-build-new-stadium",
-   "slug": "newcastle-united-announce-plan-to-build-new-stadium-adium",
-   "title": "Newcastle United announce plan to build new stadium",
-   "dek": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-   "description": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-16T13:03:29.000Z",
-   "fetched_at": "2026-12-16T17:28:48.228Z",
-   "body": [
-    "Our briefing: Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-    "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sunderland_v_Newcastle_United%2C_FA_Cup_Tie_at_the_Stadium_of_Light_-_geograph.org.uk_-_7688871.jpg/960px-Sunderland_v_Newcastle_United%2C_FA_Cup_Tie_at_the_Stadium_of_Light_-_geograph.org.uk_-_7688871.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Les Hull — CC BY-SA 2.0"
-  },
-  {
-   "id": "independent-prince-william-admits-aston-villa-distracts-him-",
-   "slug": "prince-william-admits-aston-villa-distracts-him-while-watchi--him-",
-   "title": "Prince William admits Aston Villa distracts him while watching George play football",
-   "dek": "Prince William often takes George to watch Aston Villa",
-   "description": "Prince William often takes George to watch Aston Villa",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-16T12:23:30.000Z",
-   "fetched_at": "2026-12-16T17:28:48.322Z",
-   "body": [
-    "Our briefing: Prince William often takes George to watch Aston Villa",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "bbc-it-still-feels-like-beginning-timber-extends-ars",
-   "slug": "it-still-feels-like-the-beginning-timber-extends-arsenal-dea-s-ars",
-   "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
-   "dek": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
-   "description": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
-   "category": "Transfers & Rumours",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-16T12:18:16.000Z",
-   "fetched_at": "2026-12-16T17:28:48.229Z",
-   "body": [
-    "Our briefing: Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
-    "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Arsenal_Football_Club_%2C_Emirates_stadium_11.jpg/960px-Arsenal_Football_Club_%2C_Emirates_stadium_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "guardian-newcastle-confirm-plan-leave-st-james-park-new-1",
-   "slug": "newcastle-confirm-plan-to-leave-st-james-park-for-new-1-3bn--new-1",
-   "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
-   "dek": "Project rests on planning permission and finance PIF prepared to sell up to a 25% stake to new investors Newcastle United have announced that moving to a new…",
-   "description": "Project rests on planning permission and finance PIF prepared to sell up to a 25% stake to new investors Newcastle United have announced that moving to a new purpose-built stadium just north of St James’ Park is their “preferred direction of travel”. The club believe this minimum 66,000-capacity ground, projected to cost about £1.3bn, could help regenerate Newcastle and the wider region and inject £2bn into the economy. Club directors believe it represents a “once-in-a-generation opportunity” but stress a project they claim can create 26,000 jobs will proceed only if the necessary outside investment and planning permission are secured. Continue reading...",
-   "category": "News",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-16T12:16:01.000Z",
-   "fetched_at": "2026-12-16T17:28:48.252Z",
-   "body": [
-    "Our briefing: Project rests on planning permission and finance PIF prepared to sell up to a 25% stake to new investors Newcastle United have announced that moving to a new…",
-    "Project rests on planning permission and finance PIF prepared to sell up to a 25% stake to new investors Newcastle United have announced that moving to a new purpose-built stadium just north of St James’ Park is their “preferred direction of travel”. The club believe this minimum 66,000-capacity ground, projected to cost about £1. 3bn, could help regenerate Newcastle and the wider region and inject £2bn into the economy.",
-    "Club directors believe it represents a “once-in-a-generation opportunity” but stress a project they claim can create 26,000 jobs will proceed only if the necessary outside investment and planning permission are secured. Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "independent-consequence-premier-league-s-latest-revolution",
-   "slug": "the-consequence-of-the-premier-league-s-latest-revolution-ution",
-   "title": "The consequence of the Premier League’s latest revolution",
-   "dek": "The Premier League’s significant shift brings even greater competition but, as Miguel Delaney explains, there is a downside, with English sides in Europe more fatigued…",
-   "description": "The Premier League’s significant shift brings even greater competition but, as Miguel Delaney explains, there is a downside, with English sides in Europe more fatigued than rivals in other leagues",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-16T12:15:47.000Z",
-   "fetched_at": "2026-12-16T17:28:48.323Z",
-   "body": [
-    "Our briefing: The Premier League’s significant shift brings even greater competition but, as Miguel Delaney explains, there is a downside, with English sides in Europe more fatigued…",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Independent."
    ]
   }
  ]
