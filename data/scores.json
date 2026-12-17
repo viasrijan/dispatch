@@ -1,45 +1,6 @@
 {
- "generated_at": "2026-12-17T17:18:41.331Z",
+ "generated_at": "2026-12-17T21:26:21.792Z",
  "matches": [
-  {
-   "league": "Ligue 1",
-   "home": "Lorient",
-   "away": "Lille",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-   "homeScore": 2,
-   "awayScore": 0,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-13T14:00Z"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Stade Rennais",
-   "away": "AS Monaco",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-   "homeScore": 4,
-   "awayScore": 2,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-13T16:15Z"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Lyon",
-   "away": "Marseille",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-   "homeScore": 1,
-   "awayScore": 2,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-13T19:45Z"
-  },
   {
    "league": "La Liga",
    "home": "Sevilla",
@@ -93,19 +54,6 @@
    "date": "2026-12-19T20:00Z"
   },
   {
-   "league": "Bundesliga",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
-   "clock": "",
-   "time": "Fri, December 18th at 2:30 PM EST",
-   "date": "2026-12-18T19:30Z"
-  },
-  {
    "league": "Serie A",
    "home": "Frosinone",
    "away": "Lazio",
@@ -130,6 +78,58 @@
    "clock": "",
    "time": "Fri, December 18th at 2:45 PM EST",
    "date": "2026-12-18T19:45Z"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Bayern Munich",
+   "away": "Werder Bremen",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Fri, December 18th at 2:30 PM EST",
+   "date": "2026-12-18T19:30Z"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Lorient",
+   "away": "Lille",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+   "homeScore": 2,
+   "awayScore": 0,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-13T14:00Z"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Stade Rennais",
+   "away": "AS Monaco",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+   "homeScore": 4,
+   "awayScore": 2,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-13T16:15Z"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Lyon",
+   "away": "Marseille",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "homeScore": 1,
+   "awayScore": 2,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-13T19:45Z"
   },
   {
    "league": "Premier League",
