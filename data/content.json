@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T12:58:44.292Z",
- "updated_utc": "2026-12-19T12:58Z",
- "cycle": 29961418,
+ "generated_at": "2026-12-19T17:31:42.895Z",
+ "updated_utc": "2026-12-19T17:31Z",
+ "cycle": 29961691,
  "sources_used": [
   {
    "id": "bbc",
@@ -14,9 +14,13 @@
   {
    "id": "independent",
    "name": "The Independent"
+  },
+  {
+   "id": "espn",
+   "name": "ESPN FC"
   }
  ],
- "hero_id": "bbc-door-even-more-closed-endrick-exit-mourinho",
+ "hero_id": "bbc-watch-open-all-mics",
  "articles": [
   {
    "id": "bbc-first-look-fairy-tale-comedy-about-troll-ghost-w",
@@ -39,6 +43,553 @@
    "imageCredit": "John Shorten — CC BY 4.0"
   },
   {
+   "id": "bbc-watch-open-all-mics",
+   "slug": "watch-open-all-mics--mics",
+   "title": "Watch Open All Mics",
+   "dek": "Join the Sportsound team for all the latest Scottish football scores.",
+   "description": "Join the Sportsound team for all the latest Scottish football scores.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-19T17:40:00.000Z",
+   "fetched_at": "2026-12-19T17:31:22.799Z",
+   "body": [
+    "Our briefing: Join the Sportsound team for all the latest Scottish football scores.",
+    "Join the Sportsound team for all the latest Scottish football scores.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "John Shorten — CC BY 4.0"
+  },
+  {
+   "id": "independent-tatsuhiro-sakamoto-comes-off-bench-snatch-covent",
+   "slug": "tatsuhiro-sakamoto-comes-off-the-bench-to-snatch-coventry-a--ovent",
+   "title": "Tatsuhiro Sakamoto comes off the bench to snatch Coventry a point at Bournemouth",
+   "dek": "Bournemouth 1-1 Coventry: The Cherries are now without a victory in five after their 11-match win streak",
+   "description": "Bournemouth 1-1 Coventry: The Cherries are now without a victory in five after their 11-match win streak",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-19T17:25:17.000Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
+   "body": [
+    "Our briefing: Bournemouth 1-1 Coventry: The Cherries are now without a victory in five after their 11-match win streak",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Kiran891 — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-dominic-calvert-lewin-s-brace-secures-victory-le",
+   "slug": "dominic-calvert-lewin-s-brace-secures-victory-for-leeds-over-ry-le",
+   "title": "Dominic Calvert-Lewin’s brace secures victory for Leeds over 10-man Fulham",
+   "dek": "Leeds 3-0 Fulham: Dan James also scored late on for the Whites",
+   "description": "Leeds 3-0 Fulham: Dan James also scored late on for the Whites",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-19T17:22:16.000Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
+   "body": [
+    "Our briefing: Leeds 3-0 Fulham: Dan James also scored late on for the Whites",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fulham_FC_1958.jpg/960px-Fulham_FC_1958.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "espn-haaland-scores-twice-beat-hull-man-city-pressuri",
+   "slug": "haaland-scores-twice-to-beat-hull-man-city-pressurise-leader-ssuri",
+   "title": "Haaland scores twice to beat Hull, Man City pressurise leaders Arsenal",
+   "dek": "Erling Haaland scored twice to help Manchester City to a 2-1 win against Hull City on Saturday.",
+   "description": "Erling Haaland scored twice to help Manchester City to a 2-1 win against Hull City on Saturday.",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: Erling Haaland scored twice to help Manchester City to a 2-1 win against Hull City on Saturday.",
+    "Erling Haaland scored twice to help Manchester City to a 2-1 win against Hull City on Saturday.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Manchester_City_v_Arsenal%2C_League_Cup_2004-5_-_geograph.org.uk_-_3841596.jpg/960px-Manchester_City_v_Arsenal%2C_League_Cup_2004-5_-_geograph.org.uk_-_3841596.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Richard Cooke — CC BY-SA 2.0"
+  },
+  {
+   "id": "espn-vancouver-wins-1st-mls-cup-title-new-england-los",
+   "slug": "vancouver-wins-1st-mls-cup-title-as-new-england-loses-6th-st-d-los",
+   "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
+   "dek": "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final.",
+   "description": "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final.",
+   "category": "Match Reports",
+   "league": "International",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final.",
+    "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
+  },
+  {
+   "id": "espn-kabor-moore-strikes-see-wrexham-past-qpr-playoff",
+   "slug": "kabor-moore-strikes-see-wrexham-past-qpr-playoff-spots-back--ayoff",
+   "title": "Kaboré, Moore strikes see Wrexham past QPR; playoff spots back in sight",
+   "dek": "Wrexham put their Bolton setback behind them with a 2-1 home win over QPR.",
+   "description": "Wrexham put their Bolton setback behind them with a 2-1 home win over QPR.",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: Wrexham put their Bolton setback behind them with a 2-1 home win over QPR.",
+    "Wrexham put their Bolton setback behind them with a 2-1 home win over QPR.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg/960px-Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Kiran891 — CC BY-SA 4.0"
+  },
+  {
+   "id": "espn-vancouver-s-mls-cup-brings-m-ller-title-no-36-fi",
+   "slug": "vancouver-s-mls-cup-brings-m-ller-title-no-36-first-for-a-wh-36-fi",
+   "title": "Vancouver's MLS Cup brings Müller title No. 36, first 'for a whole city'",
+   "dek": "Vancouver Whitecaps star Thomas Müller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the…",
+   "description": "Vancouver Whitecaps star Thomas Müller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the 'first one for a whole city.",
+   "category": "News",
+   "league": "Football",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: Vancouver Whitecaps star Thomas Müller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the…",
+    "Vancouver Whitecaps star Thomas Müller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the 'first one for a whole city.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+  },
+  {
+   "id": "espn-amazing-turner-can-t-save-new-england-latest-mls",
+   "slug": "amazing-turner-can-t-save-new-england-from-latest-mls-cup-he-t-mls",
+   "title": "'Amazing' Turner can't save New England from latest MLS Cup heartbreak",
+   "dek": "New England Revolution coach Marko Mitrovic hailed goalkeeper Matt Turner for keeping his team in the game despite a 1-0 loss to Vancouver in the MLS Cup final.",
+   "description": "New England Revolution coach Marko Mitrovic hailed goalkeeper Matt Turner for keeping his team in the game despite a 1-0 loss to Vancouver in the MLS Cup final.",
+   "category": "News",
+   "league": "International",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: New England Revolution coach Marko Mitrovic hailed goalkeeper Matt Turner for keeping his team in the game despite a 1-0 loss to Vancouver in the MLS Cup final.",
+    "New England Revolution coach Marko Mitrovic hailed goalkeeper Matt Turner for keeping his team in the game despite a 1-0 loss to Vancouver in the MLS Cup final.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "espn-usmnt-s-antonee-robinson-sent-off-fulham-defeat-",
+   "slug": "usmnt-s-antonee-robinson-sent-off-in-fulham-defeat-to-leeds-feat-",
+   "title": "USMNT's Antonee Robinson sent off in Fulham defeat to Leeds",
+   "dek": "Antonee Robinson was sent off for two bookings inside the first half of Fulham's Premier League defeat against Leeds United.",
+   "description": "Antonee Robinson was sent off for two bookings inside the first half of Fulham's Premier League defeat against Leeds United.",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: Antonee Robinson was sent off for two bookings inside the first half of Fulham's Premier League defeat against Leeds United.",
+    "Antonee Robinson was sent off for two bookings inside the first half of Fulham's Premier League defeat against Leeds United.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Fulham_Football_Club_Signed_Football_%283535070925%29.jpg/960px-Fulham_Football_Club_Signed_Football_%283535070925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "THOR — CC BY 2.0"
+  },
+  {
+   "id": "espn-sources-mart-nez-nears-deal-replace-pochettino-u",
+   "slug": "sources-mart-nez-nears-deal-to-replace-pochettino-as-usmnt-c-ino-u",
+   "title": "Sources: Martínez nears deal to replace Pochettino as USMNT coach",
+   "dek": "The U.S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next USMNT coach.",
+   "description": "The U.S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next USMNT coach.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: The U.S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next USMNT coach.",
+    "The U. S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next USMNT coach.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "espn-pochettino-won-t-punish-man-united-players-like-",
+   "slug": "pochettino-won-t-punish-man-united-players-like-schoolchildr-like-",
+   "title": "Pochettino won't punish Man United players like schoolchildren",
+   "dek": "Mauricio Pochettino believes hard truths can be \"priceless\" as the bloody-minded Manchester United boss looks to kickstart a wretched campaign.",
+   "description": "Mauricio Pochettino believes hard truths can be \"priceless\" as the bloody-minded Manchester United boss looks to kickstart a wretched campaign.",
+   "category": "News",
+   "league": "Football",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: Mauricio Pochettino believes hard truths can be \"priceless\" as the bloody-minded Manchester United boss looks to kickstart a wretched campaign.",
+    "Mauricio Pochettino believes hard truths can be \"priceless\" as the bloody-minded Manchester United boss looks to kickstart a wretched campaign.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "espn-rating-2026-s-ugliest-christmas-sweaters-top-soc",
+   "slug": "rating-2026-s-ugliest-christmas-sweaters-from-top-soccer-tea-p-soc",
+   "title": "🎅 Rating 2026's ugliest Christmas sweaters from top soccer teams",
+   "dek": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+   "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+   "category": "News",
+   "league": "Football",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:44.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+    "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "espn-premier-league-live-updates-two-haaland-man-city",
+   "slug": "premier-league-live-updates-two-for-haaland-in-man-city-win---city",
+   "title": "Premier League live updates: Two for Haaland in Man City win; USMNT's Robinson sent off for Fulham",
+   "dek": "null",
+   "description": "null",
+   "category": "News",
+   "league": "Premier League",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T17:11:35.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: null",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/960px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank kumar — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-liverpool-v-tottenham-premier-league-live",
+   "slug": "liverpool-v-tottenham-premier-league-live--live",
+   "title": "Liverpool v Tottenham: Premier League – live",
+   "dek": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Andoni Iraola speaks to Sky Sports. “[Virgil van Dijk]…",
+   "description": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Andoni Iraola speaks to Sky Sports. “[Virgil van Dijk] is close … he is improving … looking better … it was too early … let us see if we can have him for the next one against Hull … [Dominik Szoboszlai] has versatility … [Trey Nyoni] has had some good performances … [as well as] the goal he played really well [against Bournemouth] … he has more stamina … he can play more minutes.” Leeds United have just beaten Fulham 3-0, which means Liverpool drop to fifth, for a couple of hours at least. Brentford passed up their chance to leapfrog the Reds as well on a bad day at the office for former Anfield keeper Caoimhín Kelleher . Liverpool can spring back up to third with victory tonight, with Brighton hosting Ipswich Town tomorrow. Tottenham would bust into the top half of the table with a win here, at the expense of Bournemouth (who drew with Coventry earlier) and Aston Villa (who go to Chelsea on Monday). Rob Smyth has all the details of the 3pms in Clockwatch. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-19T17:11:17.000Z",
+   "fetched_at": "2026-12-19T17:31:22.861Z",
+   "body": [
+    "Our briefing: ⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Andoni Iraola speaks to Sky Sports. “[Virgil van Dijk]…",
+    "⚽ Premier League updates from the 5. 30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Andoni Iraola speaks to Sky Sports. “[Virgil van Dijk] is close … he is improving … looking better … it was too early … let us see if we can have him for the next one against Hull … [Dominik Szoboszlai] has versatility … [Trey Nyoni] has had some good performances … [as well as] the goal he played really well [against Bournemouth] … he has more stamina … he can play more minutes.",
+    "” Leeds United have just beaten Fulham 3-0, which means Liverpool drop to fifth, for a couple of hours at least. Brentford passed up their chance to leapfrog the Reds as well on a bad day at the office for former Anfield keeper Caoimhín Kelleher . Liverpool can spring back up to third with victory tonight, with Brighton hosting Ipswich Town tomorrow.",
+    "Tottenham would bust into the top half of the table with a win here, at the expense of Bournemouth (who drew with Coventry earlier) and Aston Villa (who go to Chelsea on Monday). Rob Smyth has all the details of the 3pms in Clockwatch. Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Liverpool_Football_Club_Museum_09.jpg/960px-Liverpool_Football_Club_Museum_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank kumar — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-manchester-city-2-1-hull-leeds-3-0-fulham-premie",
+   "slug": "manchester-city-2-1-hull-leeds-3-0-fulham-premier-league-efl-remie",
+   "title": "Manchester City 2-1 Hull, Leeds 3-0 Fulham: Premier League, EFL and more – live",
+   "dek": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s…",
+   "description": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s defeat at Nottingham Forest on 7 November. Hull bring in Mohamed Belloumi for the injured Oli McBurnie. Man City (4-2-3-1) Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Fernandez, Anderson; Ndiaye, Cherki, Doku; Haaland. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-19T17:10:51.000Z",
+   "fetched_at": "2026-12-19T17:31:22.861Z",
+   "body": [
+    "Our briefing: ⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s…",
+    "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s defeat at Nottingham Forest on 7 November. Hull bring in Mohamed Belloumi for the injured Oli McBurnie. Man City (4-2-3-1) Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Fernandez, Anderson; Ndiaye, Cherki, Doku; Haaland.",
+    "Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-european-football-afonso-moreira-double-sends-le",
+   "slug": "european-football-afonso-moreira-double-sends-leverkusen-top-ds-le",
+   "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
+   "dek": "Borussia Dortmund can reclaim two-point lead later at Leipzig Barcelona seeking to go 11pts clear at Deportivo Afonso Moreira scored twice to help lift Bayer Leverkusen…",
+   "description": "Borussia Dortmund can reclaim two-point lead later at Leipzig Barcelona seeking to go 11pts clear at Deportivo Afonso Moreira scored twice to help lift Bayer Leverkusen to the top of the Bundesliga by beating Eintracht Frankfurt 4-1. Borussia Dortmund can reclaim their two-point lead at the top with a win at Leipzig later, although they have not won there since 2021. Leverkusen moved a point ahead of Dortmund and two points ahead of Bayern Munich in what is the final round before the German league’s two-week winter break. Freiburg could drop Bayern Munich – who won 2-0 at home to Werder Bremen on Friday – back to fourth on Sunday if they beat Stuttgart. This roundup will be updated Continue reading...",
+   "category": "Match Reports",
+   "league": "Bundesliga",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-19T16:57:03.000Z",
+   "fetched_at": "2026-12-19T17:31:22.861Z",
+   "body": [
+    "Our briefing: Borussia Dortmund can reclaim two-point lead later at Leipzig Barcelona seeking to go 11pts clear at Deportivo Afonso Moreira scored twice to help lift Bayer Leverkusen…",
+    "Borussia Dortmund can reclaim two-point lead later at Leipzig Barcelona seeking to go 11pts clear at Deportivo Afonso Moreira scored twice to help lift Bayer Leverkusen to the top of the Bundesliga by beating Eintracht Frankfurt 4-1. Borussia Dortmund can reclaim their two-point lead at the top with a win at Leipzig later, although they have not won there since 2021. Leverkusen moved a point ahead of Dortmund and two points ahead of Bayern Munich in what is the final round before the German league’s two-week winter break.",
+    "Freiburg could drop Bayern Munich – who won 2-0 at home to Werder Bremen on Friday – back to fourth on Sunday if they beat Stuttgart. This roundup will be updated Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro.jpg/960px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
+  },
+  {
+   "id": "espn-amid-relocation-threat-whitecaps-win-vancouver-e",
+   "slug": "amid-relocation-threat-whitecaps-win-vancouver-an-emotional--ver-e",
+   "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
+   "dek": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter.",
+   "description": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter.",
+   "category": "News",
+   "league": "Football",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T16:56:09.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter.",
+    "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kashima_Soccer_Stadium_6.jpg/960px-Kashima_Soccer_Stadium_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-chelsea-extend-lead-top-wsl-table-win-over-brigh",
+   "slug": "chelsea-extend-lead-at-top-of-wsl-table-with-win-over-bright-brigh",
+   "title": "Chelsea extend lead at top of WSL table with win over Brighton",
+   "dek": "London City Lionesses also secured a 1-0 victory over Aston Villa",
+   "description": "London City Lionesses also secured a 1-0 victory over Aston Villa",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-19T15:48:41.000Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
+   "body": [
+    "Our briefing: London City Lionesses also secured a 1-0 victory over Aston Villa",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Chelsea_Randall_at_Adelaide%E2%80%93Sydney_AFLW_Round_1_match_%28028A9959%29.jpg/960px-Chelsea_Randall_at_Adelaide%E2%80%93Sydney_AFLW_Round_1_match_%28028A9959%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Yu Chu Chin — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-mary-earps-saves-another-penalty-london-city-lio",
+   "slug": "mary-earps-saves-another-penalty-as-london-city-lionesses-be-y-lio",
+   "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+   "dek": "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as…",
+   "description": "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa . Earps recorded an extraordinary five spot-kick saves in the Players Cup shootout win against Bristol City on Wednesday and on Saturday she denied Lynn Wilms five minutes before half-time. Jana Fernández broke the deadlock for the visitors with a six-yard header in the 72nd minute. London City were dealt a thumping 5-1 defeat in their last WSL outing with Earps starting that fixture on the bench. But she was restored to the lineup for the Players Cup win and her penalty save – after Alanna Kennedy fouled Lucia Kendall – and subsequent clean sheet, propelled her side above Manchester City and into second in the table. Wilms fired her penalty straight at Earps and missed a golden opportunity with the rebound. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-19T15:36:58.000Z",
+   "fetched_at": "2026-12-19T17:31:22.861Z",
+   "body": [
+    "Our briefing: Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as…",
+    "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa . Earps recorded an extraordinary five spot-kick saves in the Players Cup shootout win against Bristol City on Wednesday and on Saturday she denied Lynn Wilms five minutes before half-time. Jana Fernández broke the deadlock for the visitors with a six-yard header in the 72nd minute.",
+    "London City were dealt a thumping 5-1 defeat in their last WSL outing with Earps starting that fixture on the bench. But she was restored to the lineup for the Players Cup win and her penalty save – after Alanna Kennedy fouled Lucia Kendall – and subsequent clean sheet, propelled her side above Manchester City and into second in the table. Wilms fired her penalty straight at Earps and missed a golden opportunity with the rebound.",
+    "Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Aston_Villa_v_Hibs_-_April_1887.jpg/960px-Aston_Villa_v_Hibs_-_April_1887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "guardian-mls-champions-vancouver-whitecaps-proved-be-jugg",
+   "slug": "as-mls-champions-the-vancouver-whitecaps-proved-to-be-a-jugg--jugg",
+   "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+   "dek": "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused…",
+   "description": "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any ferocity – locals would rightly bristle at accusations of this varying from the region’s seasonal custom. Instead, the clouds have focused their efforts for a marathon rather than a sprint. That’s just how it goes in Vancouver; either grab your umbrella to weather it, or the city will go about its merry way without you. In Friday’s 1-0 win in MLS Cup, their beloved Whitecaps operated with a similar blend of discipline and inevitability – though the figures that delivered the club’s first MLS title were far from inevitable. Continue reading...",
+   "category": "Tactics & Analysis",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-19T15:32:04.000Z",
+   "fetched_at": "2026-12-19T17:31:22.861Z",
+   "body": [
+    "Our briefing: To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused…",
+    "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any ferocity – locals would rightly bristle at accusations of this varying from the region’s seasonal custom. Instead, the clouds have focused their efforts for a marathon rather than a sprint.",
+    "That’s just how it goes in Vancouver; either grab your umbrella to weather it, or the city will go about its merry way without you. In Friday’s 1-0 win in MLS Cup, their beloved Whitecaps operated with a similar blend of discipline and inevitability – though the figures that delivered the club’s first MLS title were far from inevitable. Continue reading...",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kashima_Soccer_Stadium_5.jpg/960px-Kashima_Soccer_Stadium_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-newcastle-run-riot-against-brentford-after-caoim",
+   "slug": "newcastle-run-riot-against-brentford-after-caoimhin-kelleher-caoim",
+   "title": "Newcastle run riot against Brentford after Caoimhin Kelleher red card",
+   "dek": "Brentford 1-4 Newcastle: Goalkeeper Kelleher was sent off in the first half with the home side 1-0 up",
+   "description": "Brentford 1-4 Newcastle: Goalkeeper Kelleher was sent off in the first half with the home side 1-0 up",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-19T14:50:49.000Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
+   "body": [
+    "Our briefing: Brentford 1-4 Newcastle: Goalkeeper Kelleher was sent off in the first half with the home side 1-0 up",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Newcastle_United_vs_West_Bromwich_Albion%2C_26_August_2026_%2805%29.jpg/960px-Newcastle_United_vs_West_Bromwich_Albion%2C_26_August_2026_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ardfern — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-championship-roundup-ajala-banishes-west-ham-s-a",
+   "slug": "championship-roundup-ajala-banishes-west-ham-s-away-day-blue-m-s-a",
+   "title": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
+   "dek": "Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to…",
+   "description": "Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to beat Birmingham 2-0 at St Andrew’s. Konstantinos Mavropanos’s eighth league goal of the season and a first from full debutant Josh Ajala sealed their first away win in five games. The visitors, who have now won two in a row, took their chances while Birmingham wasted theirs, having 15 efforts to West Ham’s eight. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-19T14:50:40.000Z",
+   "fetched_at": "2026-12-19T17:31:22.861Z",
+   "body": [
+    "Our briefing: Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to…",
+    "Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to beat Birmingham 2-0 at St Andrew’s. Konstantinos Mavropanos’s eighth league goal of the season and a first from full debutant Josh Ajala sealed their first away win in five games. The visitors, who have now won two in a row, took their chances while Birmingham wasted theirs, having 15 efforts to West Ham’s eight.",
+    "Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/West_Ham_Stadium_Store_in_2021.jpg/960px-West_Ham_Stadium_Store_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "CybJubal — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-brentford-dealt-double-blow-after-caoimhin-kelle",
+   "slug": "brentford-dealt-double-blow-after-caoimhin-kelleher-red-card-kelle",
+   "title": "Brentford dealt double blow after Caoimhin Kelleher red card",
+   "dek": "The Brentford goalkeeper was sent off less than half an hour into the Premier League clash with Newcastle",
+   "description": "The Brentford goalkeeper was sent off less than half an hour into the Premier League clash with Newcastle",
+   "category": "Injuries",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-19T14:46:10.000Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
+   "body": [
+    "Our briefing: The Brentford goalkeeper was sent off less than half an hour into the Premier League clash with Newcastle",
+    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/An_appeal_to_the_public%2C_touching_the_death_of_Mr._George_Clarke%2C_who_received_a_blow_at_Brentford_%28IA_b30356301%29.pdf/page1-960px-An_appeal_to_the_public%2C_touching_the_death_of_Mr._George_Clarke%2C_who_received_a_blow_at_Brentford_%28IA_b30356301%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
+  },
+  {
+   "id": "independent-former-man-united-player-antony-charged-assaulti",
+   "slug": "former-man-united-player-antony-charged-with-assaulting-girl-aulti",
+   "title": "Former Man United player Antony charged with assaulting girlfriend while in UK",
+   "dek": "Antony is accused of two incidents of causing bodily injury against his ex-girlfriend along with subjecting her to psychological abuse",
+   "description": "Antony is accused of two incidents of causing bodily injury against his ex-girlfriend along with subjecting her to psychological abuse",
+   "category": "Injuries",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-19T14:42:09.000Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
+   "body": [
+    "Our briefing: Antony is accused of two incidents of causing bodily injury against his ex-girlfriend along with subjecting her to psychological abuse",
+    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Health_Report-_Soccer_Concussions.webm/500px-Health_Report-_Soccer_Concussions.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "imageCredit": null
+  },
+  {
+   "id": "espn-usmnt-wanted-another-big-name-coach-roberto-mart",
+   "slug": "the-usmnt-wanted-another-big-name-coach-is-roberto-martinez---mart",
+   "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
+   "dek": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to…",
+   "description": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
+   "category": "News",
+   "league": "Football",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T14:32:11.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to…",
+    "After Mauricio Pochettino left for Man United, the sense inside the U. S. Soccer Federation was that they would go for another big name.",
+    "But will Roberto Martinez prove to be the right choice?",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "independent-mikel-arteta-premier-league-best-standard-two-de",
+   "slug": "mikel-arteta-premier-league-is-best-standard-in-two-decades-wo-de",
+   "title": "Mikel Arteta: Premier League is ‘best standard’ in two decades",
+   "dek": "The Arsenal manager has rubbished accusations that the English top-flight is in decline",
+   "description": "The Arsenal manager has rubbished accusations that the English top-flight is in decline",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-19T14:27:12.000Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
+   "body": [
+    "Our briefing: The Arsenal manager has rubbished accusations that the English top-flight is in decline",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
    "id": "guardian-brentford-v-newcastle-united-premier-league-live",
    "slug": "brentford-v-newcastle-united-premier-league-live--live",
    "title": "Brentford v Newcastle United: Premier League – live",
@@ -56,28 +607,7 @@
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Guardian."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Newcastle_United_F.C._1960.jpg/960px-Newcastle_United_F.C._1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "independent-former-man-united-player-antony-charged-assaulti",
-   "slug": "former-man-united-player-antony-charged-with-assaulting-girl-aulti",
-   "title": "Former Man United player Antony charged with assaulting girlfriend while in UK",
-   "dek": "Antony is accused of two incidents of causing bodily injury against his ex-girlfriend along with subjecting her to psychological abuse",
-   "description": "Antony is accused of two incidents of causing bodily injury against his ex-girlfriend along with subjecting her to psychological abuse",
-   "category": "Injuries",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-19T12:38:03.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Antony is accused of two incidents of causing bodily injury against his ex-girlfriend along with subjecting her to psychological abuse",
-    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Newcastle_United_F.C._1960.jpg/960px-Newcastle_United_F.C._1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
    "id": "independent-tom-cleverley-misses-plymouth-match-ahead-rosenb",
@@ -90,14 +620,35 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-19T12:27:06.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
    "body": [
     "Our briefing: Plymouth manager Cleverley has been given permission to finalise a move away from Home Park",
     "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/20180602_FIFA_Friendly_Match_Austria_vs._Germany_Team_Germany_850_0740.jpg/960px-20180602_FIFA_Friendly_Match_Austria_vs._Germany_Team_Germany_850_0740.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Granada — CC BY-SA 4.0"
+  },
+  {
+   "id": "espn-transfer-rumors-news-arsenal-man-united-eye-watk",
+   "slug": "rumors-news-arsenal-man-united-eye-watkins-after-striker-s-r--watk",
+   "title": "rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
+   "dek": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+   "description": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+   "category": "Transfers & Rumours",
+   "league": "Premier League",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T12:15:01.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+    "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Arsenal_Soccer_-_20240407.jpg/960px-Arsenal_Soccer_-_20240407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
   },
   {
    "id": "bbc-door-even-more-closed-endrick-exit-mourinho",
@@ -110,15 +661,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-19T11:42:40.000Z",
-   "fetched_at": "2026-12-19T12:58:32.464Z",
+   "fetched_at": "2026-12-19T17:31:22.797Z",
    "body": [
     "Our briefing: Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
     "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "John Shorten — CC BY 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
   },
   {
    "id": "bbc-muller-gauld-help-vancouver-win-first-mls-cup",
@@ -131,15 +682,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-19T10:38:08.000Z",
-   "fetched_at": "2026-12-19T12:58:32.464Z",
+   "fetched_at": "2026-12-19T17:31:22.798Z",
    "body": [
     "Our briefing: Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
     "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
   },
   {
    "id": "bbc-gauld-captains-whitecaps-first-mls-cup-victory",
@@ -173,15 +724,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-19T10:29:06.000Z",
-   "fetched_at": "2026-12-19T12:58:32.465Z",
+   "fetched_at": "2026-12-19T17:31:22.798Z",
    "body": [
     "Our briefing: Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory…",
     "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Rangers_FC_team_1877.jpg/960px-Rangers_FC_team_1877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg/960px-Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Vincenzo.togni — CC BY-SA 4.0"
   },
   {
    "id": "independent-jose-mourinho-slams-door-endrick-s-desired-real-",
@@ -194,7 +745,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-19T10:25:37.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
    "body": [
     "Our briefing: Mourinho said that Endrick’s plea has only strengthened his resolve to keep him",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
@@ -202,6 +753,27 @@
    ],
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Real_Madrid%27s_Santiago_Bernab%C3%A9u_Stadium%2C_Madrid%2C_Spain_%28Ank_Kumar%29_05.jpg/960px-Real_Madrid%27s_Santiago_Bernab%C3%A9u_Stadium%2C_Madrid%2C_Spain_%28Ank_Kumar%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Ank Kumar — CC BY-SA 4.0"
+  },
+  {
+   "id": "espn-espn-scoutcenter-who-could-bayern-sign-replace-i",
+   "slug": "espn-scoutcenter-who-could-bayern-sign-to-replace-the-injure-ace-i",
+   "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
+   "dek": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+   "description": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+   "category": "Injuries",
+   "league": "Premier League",
+   "source": "espn",
+   "sourceName": "ESPN FC",
+   "published": "2026-12-19T10:05:34.000Z",
+   "fetched_at": "2026-12-19T17:31:23.560Z",
+   "body": [
+    "Our briefing: Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+    "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
+    "This summary was compiled from reporting published by ESPN FC."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/FC_Bayern_Munich%2C_Allianz_Arena_Stadium_10.jpg/960px-FC_Bayern_Munich%2C_Allianz_Arena_Stadium_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank kumar — CC BY-SA 4.0"
   },
   {
    "id": "bbc-football-daily",
@@ -214,15 +786,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-19T10:00:00.000Z",
-   "fetched_at": "2026-12-19T12:58:32.465Z",
+   "fetched_at": "2026-12-19T17:31:22.798Z",
    "body": [
     "Our briefing: Does the Bournemouth squad believe that they can win the Europa League?",
     "Does the Bournemouth squad believe that they can win the Europa League?",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Soccer_fans_in_2021.jpg/960px-Soccer_fans_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Miguel Discart & Kiri Karma — CC BY-SA 4.0"
   },
   {
    "id": "independent-hull-city-under-investigation-regulator-over-pos",
@@ -235,14 +807,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-19T09:43:10.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
    "body": [
     "Our briefing: The investigation relates to a ‘potential infringement in relation to the Football Governance Act 2025’",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
   },
   {
    "id": "bbc-do-celtic-face-goalkeeping-conundrum-critical-sp",
@@ -255,15 +827,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-19T09:40:07.000Z",
-   "fetched_at": "2026-12-19T12:58:32.464Z",
+   "fetched_at": "2026-12-19T17:31:22.797Z",
    "body": [
     "Our briefing: With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
     "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Celtic_Park_stadium_on_match_day_%28geograph_7857061%29.jpg/960px-Celtic_Park_stadium_on_match_day_%28geograph_7857061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Thomas Nugent — CC BY-SA 2.0"
   },
   {
    "id": "independent-thomas-muller-helps-vancouver-whitecaps-first-ev",
@@ -276,566 +848,11 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-19T09:04:40.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
+   "fetched_at": "2026-12-19T17:31:23.521Z",
    "body": [
     "Our briefing: Vancouver Whitecaps 1-0 New England Revolution: Mathias Laborda’s second-half goal proved the difference as the Whitecaps finally reached the mountain top",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "independent-liverpool-vs-spurs-prediction-betting-tips-lineu",
-   "slug": "liverpool-vs-spurs-prediction-betting-tips-and-lineups-lineu",
-   "title": "Liverpool vs Spurs: Prediction, betting tips and lineups",
-   "dek": "Follow our football betting tips as Liverpool host Spurs in the Premier League",
-   "description": "Follow our football betting tips as Liverpool host Spurs in the Premier League",
-   "category": "Previews",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-19T09:00:12.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Follow our football betting tips as Liverpool host Spurs in the Premier League",
-    "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
-  },
-  {
-   "id": "independent-oliver-glasner-gives-morgan-gibbs-white-transfer",
-   "slug": "oliver-glasner-gives-morgan-gibbs-white-transfer-stance-amid-nsfer",
-   "title": "Oliver Glasner gives Morgan Gibbs-White transfer stance amid Forest contract talks",
-   "dek": "Glasner says ‘talks are ongoing’ with Gibbs-White over a new deal",
-   "description": "Glasner says ‘talks are ongoing’ with Gibbs-White over a new deal",
-   "category": "Transfers & Rumours",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-19T08:46:27.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Glasner says ‘talks are ongoing’ with Gibbs-White over a new deal",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Badalik_Szabolcs_Hungarian_beach_soccer_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": "Pacsottiti — CC BY 4.0"
-  },
-  {
-   "id": "independent-roberto-de-zerbi-provides-update-tottenham-exile",
-   "slug": "roberto-de-zerbi-provides-update-on-tottenham-exile-richarli-exile",
-   "title": "Roberto De Zerbi provides update on Tottenham exile Richarlison amid Man Utd links",
-   "dek": "Richarlison was left out of the club’s 25-man Premier League squad list after asking to leave",
-   "description": "Richarlison was left out of the club’s 25-man Premier League squad list after asking to leave",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-19T08:34:18.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Richarlison was left out of the club’s 25-man Premier League squad list after asking to leave",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/960px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
-  },
-  {
-   "id": "independent-arsenal-vs-man-united-tv-channel-kick-off-time-h",
-   "slug": "is-arsenal-vs-man-united-on-tv-channel-kick-off-time-and-how-ime-h",
-   "title": "Is Arsenal vs Man United on TV? Channel, kick-off time and how to watch Premier League clash",
-   "dek": "Everything you need to know ahead of the clash",
-   "description": "Everything you need to know ahead of the clash",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-19T08:25:45.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Everything you need to know ahead of the clash",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Arsenal_Stadium_Highbury_east_facade.jpg/960px-Arsenal_Stadium_Highbury_east_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "No machine-readable author provided. Qwghlm~commonswiki assumed (based on copyright claims). — CC BY-SA 3.0"
-  },
-  {
-   "id": "bbc-rangers-danilo-faces-doubt-over-botafogo-future-",
-   "slug": "rangers-danilo-faces-doubt-over-botafogo-future-gossip-ture-",
-   "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
-   "dek": "Rangers striker Danilo's Botafogo loan future is in doubt after relegation, Haissem Hassan is told what he must do to become a Celtic regular, while Dundee United hand a…",
-   "description": "Rangers striker Danilo's Botafogo loan future is in doubt after relegation, Haissem Hassan is told what he must do to become a Celtic regular, while Dundee United hand a trial to left-back Matias Rale.",
-   "category": "Transfers & Rumours",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-19T08:12:45.000Z",
-   "fetched_at": "2026-12-19T12:58:32.466Z",
-   "body": [
-    "Our briefing: Rangers striker Danilo's Botafogo loan future is in doubt after relegation, Haissem Hassan is told what he must do to become a Celtic regular, while Dundee United hand a…",
-    "Rangers striker Danilo's Botafogo loan future is in doubt after relegation, Haissem Hassan is told what he must do to become a Celtic regular, while Dundee United hand a trial to left-back Matias Rale.",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rangers_7%E2%80%933_Northern_%28Greenock%29%2C_Glasgow_Herald_Mon_Mar_8_1886.jpg/960px-Rangers_7%E2%80%933_Northern_%28Greenock%29%2C_Glasgow_Herald_Mon_Mar_8_1886.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "guardian-xaver-schlager-we-train-our-body-every-day-but-w",
-   "slug": "xaver-schlager-we-train-our-body-every-day-but-we-should-als-but-w",
-   "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-   "dek": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on…",
-   "description": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingham Forest training on two wheels. “I live 10 minutes away, so whether I take the bicycle or the car, it’s the same amount of time … sometimes I’m faster with the bicycle,” says the Austria midfielder. “In England the weather means it’s not always easy, but if I’m on my bike I’m doing a good thing for myself and for the environment. I’m not a morning person and it helps me to wake up.” Continue reading...",
-   "category": "Transfers & Rumours",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-19T08:00:32.000Z",
-   "fetched_at": "2026-12-19T12:58:32.560Z",
-   "body": [
-    "Our briefing: Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on…",
-    "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars.",
-    "In fact, sometimes he pitches up to Nottingham Forest training on two wheels. “I live 10 minutes away, so whether I take the bicycle or the car, it’s the same amount of time … sometimes I’m faster with the bicycle,” says the Austria midfielder. “In England the weather means it’s not always easy, but if I’m on my bike I’m doing a good thing for myself and for the environment.",
-    "I’m not a morning person and it helps me to wake up. ” Continue reading...",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif/lossy-page1-960px-Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Jukka Kuusisto — CC BY 4.0"
-  },
-  {
-   "id": "bbc-fernandez-v-cherki-man-city-s-revolving-door-num",
-   "slug": "fernandez-v-cherki-man-city-s-revolving-door-at-number-10-r-num",
-   "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-   "dek": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-   "description": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-19T07:39:44.000Z",
-   "fetched_at": "2026-12-19T12:58:32.464Z",
-   "body": [
-    "Our briefing: BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-    "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "bbc-who-am-i-plus-today-s-other-quizzes",
-   "slug": "who-am-i-plus-today-s-other-quizzes-izzes",
-   "title": "Who am I? Plus today's other quizzes",
-   "dek": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-19T06:30:52.000Z",
-   "fetched_at": "2026-12-19T12:58:32.464Z",
-   "body": [
-    "Our briefing: Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "Test your ball knowledge against today's Who Am I? , Five in Five and Brainteaser.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Soccer_fans_in_2021.jpg/960px-Soccer_fans_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Miguel Discart & Kiri Karma — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-people-football-mission-save-lives",
-   "slug": "the-people-in-football-with-a-mission-to-save-lives-lives",
-   "title": "The people in football with a mission to save lives",
-   "dek": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-   "description": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-19T06:18:18.000Z",
-   "fetched_at": "2026-12-19T12:58:32.464Z",
-   "body": [
-    "Our briefing: This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-    "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "IPPA photographer — CC BY 4.0"
-  },
-  {
-   "id": "guardian-whitecaps-reach-mountaintop-1-0-win-over-revolut",
-   "slug": "whitecaps-reach-the-mountaintop-with-1-0-win-over-revolution-volut",
-   "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
-   "dek": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be…",
-   "description": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,620 fans singing in full voice for a team playing with purpose and passion – and didn’t realize that the Vancouver Whitecaps, as a club, were in any trouble. Yet Vancouver’s triumph, a 1-0 victory over the New England Revolution that earned them their first MLS Cup, was in many ways nothing short of miraculous. Vancouver rode a 65th-minute goal from Uruguayan defender Mathías Laborda to victory at BC Place, crushing the hopes of the Revolution and erasing their own heartbreak at having lost last year’s final . They did so just yards away from banners emblazoned with phrases like “hands off our Whitecaps” and “save our Caps”. The club has been the subject of constant relocation speculation over the last two years as club ownership works with local government to find a solution. The Caps will take part in MLS’ upcoming sprint season but their existence in British Columbia beyond 2027 is not guaranteed. Continue reading...",
-   "category": "Match Reports",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-19T04:21:53.000Z",
-   "fetched_at": "2026-12-19T12:58:32.561Z",
-   "body": [
-    "Our briefing: Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be…",
-    "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,620 fans singing in full voice for a team playing with purpose and passion – and didn’t realize that the Vancouver Whitecaps, as a club, were in any trouble. Yet Vancouver’s triumph, a 1-0 victory over the New England Revolution that earned them their first MLS Cup, was in many ways nothing short of miraculous. Vancouver rode a 65th-minute goal from Uruguayan defender Mathías Laborda to victory at BC Place, crushing the hopes of the Revolution and erasing their own heartbreak at having lost last year’s final .",
-    "They did so just yards away from banners emblazoned with phrases like “hands off our Whitecaps” and “save our Caps”. The club has been the subject of constant relocation speculation over the last two years as club ownership works with local government to find a solution. The Caps will take part in MLS’ upcoming sprint season but their existence in British Columbia beyond 2027 is not guaranteed.",
-    "Continue reading...",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "guardian-mls-cup-vancouver-whitecaps-v-new-england-revolu",
-   "slug": "mls-cup-vancouver-whitecaps-v-new-england-revolution-live-evolu",
-   "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
-   "dek": "How young defenders and wide areas will define MLS Cup In Vancouver, history honored – and hopefully continued Kick off is 9pm ET/2am GMT at BC Place | Mail Beau The edge…",
-   "description": "How young defenders and wide areas will define MLS Cup In Vancouver, history honored – and hopefully continued Kick off is 9pm ET/2am GMT at BC Place | Mail Beau The edge goes to … Call it an irresistible force meeting an object that may not be immovable but is remarkably stubborn. Continue reading...",
-   "category": "Tactics & Analysis",
-   "league": "International",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-19T01:09:55.000Z",
-   "fetched_at": "2026-12-19T01:30:14.128Z",
-   "body": [
-    "Our briefing: How young defenders and wide areas will define MLS Cup In Vancouver, history honored – and hopefully continued Kick off is 9pm ET/2am GMT at BC Place | Mail Beau The edge…",
-    "How young defenders and wide areas will define MLS Cup In Vancouver, history honored – and hopefully continued Kick off is 9pm ET/2am GMT at BC Place | Mail Beau The edge goes to … Call it an irresistible force meeting an object that may not be immovable but is remarkably stubborn. Continue reading...",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
-  },
-  {
-   "id": "guardian-premier-league-news-pochettino-denies-united-mus",
-   "slug": "premier-league-news-pochettino-denies-united-must-spend-big--d-mus",
-   "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-   "dek": "Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’ Continue reading...",
-   "description": "Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’ Continue reading...",
-   "category": "News",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-18T22:42:02.000Z",
-   "fetched_at": "2026-12-19T12:58:32.561Z",
-   "body": [
-    "Our briefing: Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’ Continue reading...",
-    "Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’ Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "guardian-european-football-lazio-tighten-grip-top-spot-se",
-   "slug": "european-football-lazio-tighten-grip-on-top-spot-in-serie-a--ot-se",
-   "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-   "dek": "Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Bayern halt losing run with victory against Werder Bremen Lazio tightened their grip on top spot in Serie A on…",
-   "description": "Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Bayern halt losing run with victory against Werder Bremen Lazio tightened their grip on top spot in Serie A on Friday with a thumping 6-2 win at sixth-placed Frosinone . With the statement victory, Gennaro Gattuso’s side remained the only unbeaten team in Europe’s top five leagues. Despite being expected to struggle this season amid a fan boycott and transfer market restrictions, Lazio have defied expectations, and enter the winter break on 42 points. Continue reading...",
-   "category": "Transfers & Rumours",
-   "league": "Serie A",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-18T22:16:41.000Z",
-   "fetched_at": "2026-12-19T12:58:32.561Z",
-   "body": [
-    "Our briefing: Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Bayern halt losing run with victory against Werder Bremen Lazio tightened their grip on top spot in Serie A on…",
-    "Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Bayern halt losing run with victory against Werder Bremen Lazio tightened their grip on top spot in Serie A on Friday with a thumping 6-2 win at sixth-placed Frosinone . With the statement victory, Gennaro Gattuso’s side remained the only unbeaten team in Europe’s top five leagues. Despite being expected to struggle this season amid a fan boycott and transfer market restrictions, Lazio have defied expectations, and enter the winter break on 42 points.",
-    "Continue reading...",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Monti_lepini_%28Lazio%29.jpg/960px-Monti_lepini_%28Lazio%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "independent-sudan-ask-fifa-grant-them-automatic-place-world-",
-   "slug": "sudan-ask-fifa-to-grant-them-automatic-place-at-world-cup-20-orld-",
-   "title": "Sudan ask Fifa to grant them automatic place at World Cup 2030",
-   "dek": "The request is based on using football to promote peace, national unity and social cohesion, the Sudan Football Association said",
-   "description": "The request is based on using football to promote peace, national unity and social cohesion, the Sudan Football Association said",
-   "category": "News",
-   "league": "International",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-18T22:00:50.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: The request is based on using football to promote peace, national unity and social cohesion, the Sudan Football Association said",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "bbc-diaz-upamecano-earn-bayern-win-over-werder-breme",
-   "slug": "diaz-and-upamecano-earn-bayern-win-over-werder-bremen-breme",
-   "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-   "dek": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
-   "description": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
-   "category": "News",
-   "league": "Bundesliga",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-18T21:46:09.000Z",
-   "fetched_at": "2026-12-19T12:58:32.465Z",
-   "body": [
-    "Our briefing: Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
-    "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Allianz_Arena_Bayern_Munich_soccer-stadion_%28450603187%29.jpg/960px-Allianz_Arena_Bayern_Munich_soccer-stadion_%28450603187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Depeche Mode *wrong* — CC BY 2.0"
-  },
-  {
-   "id": "bbc-plymouth-boss-cleverley-brink-leaving-rosenborg",
-   "slug": "plymouth-boss-cleverley-on-brink-of-leaving-for-rosenborg-nborg",
-   "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-   "dek": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-   "description": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-18T21:17:26.000Z",
-   "fetched_at": "2026-12-19T06:53:23.546Z",
-   "body": [
-    "Our briefing: Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-    "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kashima_Soccer_Stadium_5.jpg/960px-Kashima_Soccer_Stadium_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-chiesa-seeking-liverpool-exit-saturday-s-gossip",
-   "slug": "chiesa-seeking-liverpool-exit-saturday-s-gossip-ossip",
-   "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-   "dek": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-   "description": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-   "category": "Transfers & Rumours",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-18T20:53:24.000Z",
-   "fetched_at": "2026-12-19T12:58:32.464Z",
-   "body": [
-    "Our briefing: Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-    "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/6_UCL_trophies_that_Liverpool_FC_won.jpg/960px-6_UCL_trophies_that_Liverpool_FC_won.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "independent-us-lawmakers-demand-answers-fifa-over-netflix-s-",
-   "slug": "us-lawmakers-demand-answers-from-fifa-over-netflix-s-3-75-bi-ix-s-",
-   "title": "US lawmakers demand answers from Fifa over Netflix’s $3.75 billion World Cup deal",
-   "dek": "Netflix’s World Cup rights deal was officially confirmed Thursday",
-   "description": "Netflix’s World Cup rights deal was officially confirmed Thursday",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-18T20:15:37.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Netflix’s World Cup rights deal was officially confirmed Thursday",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "bbc-future-now-breaking-down-netflix-s-3-1bn-world-c",
-   "slug": "the-future-is-now-breaking-down-netflix-s-3-1bn-world-cup-sw-rld-c",
-   "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-   "dek": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-   "description": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-   "category": "Match Reports",
-   "league": "International",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-18T20:14:31.000Z",
-   "fetched_at": "2026-12-19T12:58:32.464Z",
-   "body": [
-    "Our briefing: BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-    "BBC Sport looks at Netflix's £3. 1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "independent-ex-portugal-belgium-boss-roberto-martinez-talks-",
-   "slug": "ex-portugal-and-belgium-boss-roberto-martinez-in-talks-to-be-alks-",
-   "title": "Ex-Portugal and Belgium boss Roberto Martinez in talks to be next US men’s soccer coach",
-   "dek": "Martinez has previously coached Portugal and Belgium at World Cups",
-   "description": "Martinez has previously coached Portugal and Belgium at World Cups",
-   "category": "News",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-18T19:50:52.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Martinez has previously coached Portugal and Belgium at World Cups",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "guardian-roberto-mart-nez-polite-pleasant-uninspiring-cho",
-   "slug": "roberto-mart-nez-is-polite-pleasant-and-an-uninspiring-choic-g-cho",
-   "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-   "dek": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look,…",
-   "description": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems to like him. He comes across as a guy who would be good to his family. Chances are he makes for a good neighbor who doesn’t rattle his garbage cans out to the street in the middle of the night, and who brings them back in promptly. The lawn? Green and mowed, probably, but not so immaculate as to be obnoxious. A solid citizen. Roberto Martínez the soccer coach, meanwhile, certainly has a résumé with jobs on it. Good jobs. Several of them high-profile. He is, in that sense, quite qualified for the US men’s national team coaching job. Very qualified, even, leading Belgium through two World Cups and Portugal through one. Before that, he got Swansea City promoted to the Championship and a subsequent eighth place there. He moved on to Wigan Athletic in the Premier League, keeping the club up three times before finally getting relegated but winning the FA Cup. Next, at Everton, he came fifth in his first season in 2013-14 – the last time the club placed that high – and mid-table twice. Continue reading...",
-   "category": "News",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-18T19:45:27.000Z",
-   "fetched_at": "2026-12-19T12:58:32.562Z",
-   "body": [
-    "Our briefing: The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look,…",
-    "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems to like him. He comes across as a guy who would be good to his family.",
-    "Chances are he makes for a good neighbor who doesn’t rattle his garbage cans out to the street in the middle of the night, and who brings them back in promptly. The lawn? Green and mowed, probably, but not so immaculate as to be obnoxious.",
-    "A solid citizen. Roberto Martínez the soccer coach, meanwhile, certainly has a résumé with jobs on it. Good jobs.",
-    "Several of them high-profile. He is, in that sense, quite qualified for the US men’s national team coaching job. Very qualified, even, leading Belgium through two World Cups and Portugal through one.",
-    "Before that, he got Swansea City promoted to the Championship and a subsequent eighth place there. He moved on to Wigan Athletic in the Premier League, keeping the club up three times before finally getting relegated but winning the FA Cup. Next, at Everton, he came fifth in his first season in 2013-14 – the last time the club placed that high – and mid-table twice.",
-    "Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Starting_XI_USMNT_v_Belgium_Mar_28_2026-10.jpg/960px-Starting_XI_USMNT_v_Belgium_Mar_28_2026-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Bryan Berlin — CC BY-SA 4.0"
-  },
-  {
-   "id": "independent-thomas-frank-armed-notes-rant-against-fixture-sc",
-   "slug": "thomas-frank-armed-with-notes-in-rant-against-fixture-schedu-re-sc",
-   "title": "Thomas Frank armed with notes in rant against fixture schedule: ‘14 matches in 45 days’",
-   "dek": "Crystal Palace boss Frank turned up for his press conference before Sunday’s Premier League game against Sunderland with four sheets of paper",
-   "description": "Crystal Palace boss Frank turned up for his press conference before Sunday’s Premier League game against Sunderland with four sheets of paper",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-18T18:58:47.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Crystal Palace boss Frank turned up for his press conference before Sunday’s Premier League game against Sunderland with four sheets of paper",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "guardian-frank-rages-14-matches-45-days-endrick-seeks-mad",
-   "slug": "frank-rages-at-14-matches-in-45-days-endrick-seeks-madrid-ex-s-mad",
-   "title": "Frank rages at ‘14 matches in 45 days’; Endrick seeks Madrid exit; WCL draw: football – live",
-   "dek": "⚽ News and previews heading into the weekend’s action ⚽ Premier League: 10 things to look out for | Mail Barry The Manchester City head coach, Enzo Maresca , has been…",
-   "description": "⚽ News and previews heading into the weekend’s action ⚽ Premier League: 10 things to look out for | Mail Barry The Manchester City head coach, Enzo Maresca , has been speaking about the January transfer window. In City’s case, that may be contingent on a few other factors … “More or less, it is the same. Again, we don’t go for players, just because of the moment or situation. We have a plan, at the moment, the plan is not to go for any position or any player in January but as we know many things can happen in January.” Reports in Germany that the Gunners have already agreed personal terms have prompted Leipzig’s managing director, Marcel Schäfer, to confirm that Nusa will remain at the club until at least the end of this season. “We will keep Antonio at RB Leipzig beyond the winter transfer window,” he told Sky Sports in Germany. “He has developed tremendously over the past two years, both in terms of his footballing ability and physically. He is a fit, strong and extremely resilient player who is enormously important to our team. We have ambitious sporting goals and want to enjoy a successful season together with him.” Continue reading...",
-   "category": "Transfers & Rumours",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-18T18:13:07.000Z",
-   "fetched_at": "2026-12-18T18:16:44.353Z",
-   "body": [
-    "Our briefing: ⚽ News and previews heading into the weekend’s action ⚽ Premier League: 10 things to look out for | Mail Barry The Manchester City head coach, Enzo Maresca , has been…",
-    "⚽ News and previews heading into the weekend’s action ⚽ Premier League: 10 things to look out for | Mail Barry The Manchester City head coach, Enzo Maresca , has been speaking about the January transfer window. In City’s case, that may be contingent on a few other factors … “More or less, it is the same. Again, we don’t go for players, just because of the moment or situation.",
-    "We have a plan, at the moment, the plan is not to go for any position or any player in January but as we know many things can happen in January. ” Reports in Germany that the Gunners have already agreed personal terms have prompted Leipzig’s managing director, Marcel Schäfer, to confirm that Nusa will remain at the club until at least the end of this season. “We will keep Antonio at RB Leipzig beyond the winter transfer window,” he told Sky Sports in Germany.",
-    "“He has developed tremendously over the past two years, both in terms of his footballing ability and physically. He is a fit, strong and extremely resilient player who is enormously important to our team. We have ambitious sporting goals and want to enjoy a successful season together with him.",
-    "” Continue reading...",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Badalik_Szabolcs_Hungarian_beach_soccer_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": "Pacsottiti — CC BY 4.0"
-  },
-  {
-   "id": "bbc-montrose-extremely-disappointed-10-match-lyons-b",
-   "slug": "montrose-extremely-disappointed-at-10-match-lyons-ban-ons-b",
-   "title": "Montrose 'extremely disappointed' at 10-match Lyons ban",
-   "dek": "Montrose express \"extreme disappointment\" after Blair Lyons was banned for 10 matches for alleged use of offensive, abusive and insulting language.",
-   "description": "Montrose express \"extreme disappointment\" after Blair Lyons was banned for 10 matches for alleged use of offensive, abusive and insulting language.",
-   "category": "News",
-   "league": "Ligue 1",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-18T17:40:10.000Z",
-   "fetched_at": "2026-12-19T06:53:23.548Z",
-   "body": [
-    "Our briefing: Montrose express \"extreme disappointment\" after Blair Lyons was banned for 10 matches for alleged use of offensive, abusive and insulting language.",
-    "Montrose express \"extreme disappointment\" after Blair Lyons was banned for 10 matches for alleged use of offensive, abusive and insulting language.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Groupama_Stadium_in_2019_during_an_Olympique_Lyonnais_game.jpg/960px-The_Groupama_Stadium_in_2019_during_an_Olympique_Lyonnais_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Vincenzo.togni — CC BY-SA 4.0"
-  },
-  {
-   "id": "guardian-premier-league-team-news-predicted-lineups-weeke",
-   "slug": "premier-league-team-news-predicted-lineups-for-the-weekend-a-weeke",
-   "title": "Premier League team news: predicted lineups for the weekend action",
-   "dek": "Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on Sunday Saturday 12.30pm TNT Sports 1 Venue Gtech Community Stadium…",
-   "description": "Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on Sunday Saturday 12.30pm TNT Sports 1 Venue Gtech Community Stadium Continue reading...",
-   "category": "Previews",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-18T17:24:28.000Z",
-   "fetched_at": "2026-12-19T12:58:32.561Z",
-   "body": [
-    "Our briefing: Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on Sunday Saturday 12.30pm TNT Sports 1 Venue Gtech Community Stadium…",
-    "Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on Sunday Saturday 12. 30pm TNT Sports 1 Venue Gtech Community Stadium Continue reading...",
-    "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "independent-arsenal-appoint-ex-man-city-boss-nick-cushing-ne",
-   "slug": "arsenal-appoint-ex-man-city-boss-nick-cushing-as-new-head-co-ng-ne",
-   "title": "Arsenal appoint ex-Man City boss Nick Cushing as new head coach",
-   "dek": "Cushing replaces Renee Slegers following her sacking last month",
-   "description": "Cushing replaces Renee Slegers following her sacking last month",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-18T17:23:16.000Z",
-   "fetched_at": "2026-12-19T12:58:32.659Z",
-   "body": [
-    "Our briefing: Cushing replaces Renee Slegers following her sacking last month",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Arsenal_Stadium_in_Tula.jpg/960px-Arsenal_Stadium_in_Tula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "UMNICK — CC BY-SA 3.0"
-  },
-  {
-   "id": "bbc-nyoni-teenage-midfielder-who-saved-liverpool-for",
-   "slug": "nyoni-the-teenage-midfielder-who-saved-liverpool-a-fortune-l-for",
-   "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-   "dek": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-   "description": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-18T17:19:03.000Z",
-   "fetched_at": "2026-12-19T12:58:32.465Z",
-   "body": [
-    "Our briefing: Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-    "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
    ]
   }
  ]
