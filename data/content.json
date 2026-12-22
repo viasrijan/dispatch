@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T08:43:21.401Z",
- "updated_utc": "2026-12-22T08:43Z",
- "cycle": 29965483,
+ "generated_at": "2026-12-22T16:30:26.418Z",
+ "updated_utc": "2026-12-22T16:30Z",
+ "cycle": 29965950,
  "sources_used": [
   {
    "id": "bbc",
@@ -14,13 +14,9 @@
   {
    "id": "independent",
    "name": "The Independent"
-  },
-  {
-   "id": "espn",
-   "name": "ESPN FC"
   }
  ],
- "hero_id": "bbc-neymar-extends-contract-santos",
+ "hero_id": "bbc-first-look-fairy-tale-comedy-about-troll-ghost-w",
  "articles": [
   {
    "id": "bbc-first-look-fairy-tale-comedy-about-troll-ghost-w",
@@ -43,6 +39,618 @@
    "imageCredit": "John Shorten — CC BY 4.0"
   },
   {
+   "id": "bbc-six-members-maradona-s-medical-team-guilty-contr",
+   "slug": "six-members-of-maradona-s-medical-team-guilty-of-contributin-contr",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "dek": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+   "description": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T16:22:21.000Z",
+   "fetched_at": "2026-12-22T16:30:20.461Z",
+   "body": [
+    "Our briefing: The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+    "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "John Shorten — CC BY 4.0"
+  },
+  {
+   "id": "guardian-six-members-diego-maradona-s-medical-team-convic",
+   "slug": "six-members-of-diego-maradona-s-medical-team-convicted-over--onvic",
+   "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+   "dek": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego…",
+   "description": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that the judges concluded had led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission – including the lead neurosurgeon overseeing the former footballer’s treatment at the time – and three of negligent homicide for failing to act to prevent his death. Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-22T15:57:53.000Z",
+   "fetched_at": "2026-12-22T16:30:20.560Z",
+   "body": [
+    "Our briefing: Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego…",
+    "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that the judges concluded had led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission – including the lead neurosurgeon overseeing the former footballer’s treatment at the time – and three of negligent homicide for failing to act to prevent his death. Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+  },
+  {
+   "id": "guardian-jude-bellingham-humbled-receive-freedom-dudley-e",
+   "slug": "jude-bellingham-humbled-to-receive-freedom-of-dudley-at-emot-ley-e",
+   "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+   "dek": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled”…",
+   "description": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday. Bellingham, whose home town of Stourbridge is part of the West Midlands borough, attended the ceremony at the Black Country Living Museum with his parents, Mark and Denise. The 23-year-old also took his grandmother on a tour of the open-air museum in a vintage car. Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-22T15:49:52.000Z",
+   "fetched_at": "2026-12-22T16:30:20.560Z",
+   "body": [
+    "Our briefing: Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled”…",
+    "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday. Bellingham, whose home town of Stourbridge is part of the West Midlands borough, attended the ceremony at the Black Country Living Museum with his parents, Mark and Denise. The 23-year-old also took his grandmother on a tour of the open-air museum in a vintage car.",
+    "Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "guardian-luis-rubiales-loses-appeal-against-sexual-assaul",
+   "slug": "luis-rubiales-loses-appeal-against-sexual-assault-conviction-ssaul",
+   "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+   "dek": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for…",
+   "description": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the Court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the Supreme Court on Tuesday. Continue reading...",
+   "category": "Tactics & Analysis",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-22T15:47:35.000Z",
+   "fetched_at": "2026-12-22T16:30:20.560Z",
+   "body": [
+    "Our briefing: Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for…",
+    "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the Court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the Supreme Court on Tuesday.",
+    "Continue reading...",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "bbc-rangers-hit-ticket-sanctions-over-fans-pyro-use",
+   "slug": "rangers-hit-with-ticket-sanctions-over-fans-pyro-use-o-use",
+   "title": "Rangers hit with ticket sanctions over fans' pyro use",
+   "dek": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
+   "description": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T15:42:35.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
+    "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ibrox_Stadium%2C_Rangers_FC.jpg/960px-Ibrox_Stadium%2C_Rangers_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Lesterhobbes764 — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-bellingham-takes-nan-he-honoured-hometown",
+   "slug": "bellingham-takes-nan-as-he-is-honoured-by-hometown-etown",
+   "title": "Bellingham takes nan as he is honoured by hometown",
+   "dek": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+   "description": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T15:38:48.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: The England star receives the freedom of Dudley at the Black Country Living Museum.",
+    "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-it-s-four-years-since-winter-world-cup-qatar-wha",
+   "slug": "it-s-four-years-since-a-winter-world-cup-in-qatar-what-will--r-wha",
+   "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+   "dek": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+   "description": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+   "category": "News",
+   "league": "Serie A",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T15:33:06.000Z",
+   "fetched_at": "2026-12-22T16:30:20.461Z",
+   "body": [
+    "Our briefing: The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+    "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stadio_Giuseppe_Meazza_inter_vs_ac_milan_tifo.jpg/960px-Stadio_Giuseppe_Meazza_inter_vs_ac_milan_tifo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Vincenzo.togni — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-spain-s-supreme-court-upholds-sexual-assault-con",
+   "slug": "spain-s-supreme-court-upholds-sexual-assault-conviction-of-d-t-con",
+   "title": "Spain’s Supreme Court upholds sexual assault conviction of disgraced football chief Luis Rubiales",
+   "dek": "Rubiales was fined more than €10,000 for kissing player Jenni Hermoso without her consent in 2023",
+   "description": "Rubiales was fined more than €10,000 for kissing player Jenni Hermoso without her consent in 2023",
+   "category": "News",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T15:15:31.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: Rubiales was fined more than €10,000 for kissing player Jenni Hermoso without her consent in 2023",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "guardian-southampton-fined-80-000-over-provocative-spygat",
+   "slug": "southampton-fined-80-000-over-provocative-spygate-celebratio-pygat",
+   "title": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
+   "dek": "Middlesbrough fined £5,000 after mass confrontation Goal celebration risked ‘provoking crowd violence’ Southampton have been hit with an £80,000 fine by the Football…",
+   "description": "Middlesbrough fined £5,000 after mass confrontation Goal celebration risked ‘provoking crowd violence’ Southampton have been hit with an £80,000 fine by the Football Association after Finn Azaz’s provocative celebration in front of Middlesbrough’s fans sparked an on-field brawl. Boro have been fined £5,000 for their role in a mass confrontation that occurred after the Republic of Ireland international scored in the 79th minute to wrap up last month’s 2-0 Championship win against his former club. Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-22T15:14:24.000Z",
+   "fetched_at": "2026-12-22T16:30:20.560Z",
+   "body": [
+    "Our briefing: Middlesbrough fined £5,000 after mass confrontation Goal celebration risked ‘provoking crowd violence’ Southampton have been hit with an £80,000 fine by the Football…",
+    "Middlesbrough fined £5,000 after mass confrontation Goal celebration risked ‘provoking crowd violence’ Southampton have been hit with an £80,000 fine by the Football Association after Finn Azaz’s provocative celebration in front of Middlesbrough’s fans sparked an on-field brawl. Boro have been fined £5,000 for their role in a mass confrontation that occurred after the Republic of Ireland international scored in the 79th minute to wrap up last month’s 2-0 Championship win against his former club. Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Southampton_%2C_Bushes_and_Stadium_-_geograph.org.uk_-_1737889.jpg/960px-Southampton_%2C_Bushes_and_Stadium_-_geograph.org.uk_-_1737889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Lewis Clarke — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-blackburn-post-loss-15-8m-despite-player-sales",
+   "slug": "blackburn-post-loss-of-15-8m-despite-player-sales-sales",
+   "title": "Blackburn post loss of £15.8m despite player sales",
+   "dek": "Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales.",
+   "description": "Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T15:06:09.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales.",
+    "Blackburn Rovers post a loss of £15. 8m for the financial year ending March 31 despite a £9. 1m profit on player sales.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-scotland-forward-davidson-join-tottenham",
+   "slug": "scotland-forward-davidson-to-join-tottenham-enham",
+   "title": "Scotland forward Davidson to join Tottenham",
+   "dek": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+   "description": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T14:43:21.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+    "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Club_store_at_Tottenham_Hotspur_Experience.jpg/960px-Club_store_at_Tottenham_Hotspur_Experience.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Hzh — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-southampton-fined-after-taunting-middlesbrough-o",
+   "slug": "southampton-fined-after-taunting-middlesbrough-over-spygate-ugh-o",
+   "title": "Southampton fined after taunting Middlesbrough over Spygate",
+   "dek": "Southampton’s Finn Azaz made a ‘crying gesture’ towards the Middlesbrough fans and the club were found to have ‘heightened tensions’ with their ‘Spygate’ rivals",
+   "description": "Southampton’s Finn Azaz made a ‘crying gesture’ towards the Middlesbrough fans and the club were found to have ‘heightened tensions’ with their ‘Spygate’ rivals",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T14:22:29.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: Southampton’s Finn Azaz made a ‘crying gesture’ towards the Middlesbrough fans and the club were found to have ‘heightened tensions’ with their ‘Spygate’ rivals",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Southampton_F._C._-_St_Mary%27s_Stadium_-_geograph.org.uk_-_6950611.jpg/960px-Southampton_F._C._-_St_Mary%27s_Stadium_-_geograph.org.uk_-_6950611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Robin Webster — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-meet-league-two-defender-who-turned-dostoevsky-d",
+   "slug": "meet-the-league-two-defender-who-turned-to-dostoevsky-and-du-sky-d",
+   "title": "Meet the League Two defender who turned to Dostoevsky and Duolingo when a freak injury struck",
+   "dek": "Interview : Jesse Debrah was thriving for Bromley when an Achilles injury stalled his career. The 25-year-old turned to books, Spanish lessons and faith on the road back…",
+   "description": "Interview : Jesse Debrah was thriving for Bromley when an Achilles injury stalled his career. The 25-year-old turned to books, Spanish lessons and faith on the road back to full strength",
+   "category": "Injuries",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T14:18:38.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: Interview : Jesse Debrah was thriving for Bromley when an Achilles injury stalled his career. The 25-year-old turned to books, Spanish lessons and faith on the road back…",
+    "Interview : Jesse Debrah was thriving for Bromley when an Achilles injury stalled his career.",
+    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "guardian-what-happens-club-s-academy-after-unexpected-pro",
+   "slug": "what-happens-to-a-club-s-academy-after-an-unexpected-promoti-d-pro",
+   "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+   "dek": "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through By Playing in the Shadows Ipswich knew what to…",
+   "description": "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through By Playing in the Shadows Ipswich knew what to expect when they were promoted to the Premier League this season, but it was a shock when they reached the top flight two years ago. The club jumped up two divisions, from League One to the Premier League, in just 362 days. “From when I first started in League One to finding ourselves in the Premier League was obviously hugely exciting, but it was also unknown,” says Elliot Tyler, the club’s head of education and player support. “Obviously the financial aspect is hugely beneficial, but you put your budget in before promotion, so we were budgeting to be in the Championship. The club are very supportive of player care and education, so we were able to recruit some extra staff. We can now be more flexible and work around the boys’ schedules.” Continue reading...",
+   "category": "News",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-22T14:00:04.000Z",
+   "fetched_at": "2026-12-22T16:30:20.561Z",
+   "body": [
+    "Our briefing: The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through By Playing in the Shadows Ipswich knew what to…",
+    "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through By Playing in the Shadows Ipswich knew what to expect when they were promoted to the Premier League this season, but it was a shock when they reached the top flight two years ago. The club jumped up two divisions, from League One to the Premier League, in just 362 days. “From when I first started in League One to finding ourselves in the Premier League was obviously hugely exciting, but it was also unknown,” says Elliot Tyler, the club’s head of education and player support.",
+    "“Obviously the financial aspect is hugely beneficial, but you put your budget in before promotion, so we were budgeting to be in the Championship. The club are very supportive of player care and education, so we were able to recruit some extra staff. We can now be more flexible and work around the boys’ schedules.",
+    "” Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "bbc-richarlison-agrees-join-trabzonspor-tottenham",
+   "slug": "richarlison-agrees-to-join-trabzonspor-from-tottenham-enham",
+   "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+   "dek": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+   "description": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T13:27:14.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+    "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Tottenham_Hotspur_FC_Women_v_Liverpool_FC_Women%2C_15_September_2019_%2801%29.jpg/960px-Tottenham_Hotspur_FC_Women_v_Liverpool_FC_Women%2C_15_September_2019_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Katie Chan — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-legia-warsaw-fans-sentenced-over-villa-clashes",
+   "slug": "legia-warsaw-fans-sentenced-over-villa-clashes-ashes",
+   "title": "Legia Warsaw fans sentenced over Villa clashes",
+   "dek": "The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
+   "description": "The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T12:59:55.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
+    "The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506919%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "guardian-moving-goalposts-ten-years-season-our-mission-co",
+   "slug": "moving-the-goalposts-ten-years-of-season-our-mission-is-to-c-on-co",
+   "title": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern…",
+   "dek": "Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion “I ran my idea by a few people and they were like:…",
+   "description": "Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion “I ran my idea by a few people and they were like: ‘Fashion and football!?’ But, it just made so much sense to me,” says the founder and editor-in-chief of Season zine, Felicia Pennant. Conceived a decade ago by diehard Chelsea fan Pennant – a creatively unfulfilled fashion industry intern at the time – this year saw the high-end, experimental and boundary-pushing zine reach its 10th anniversary. In that time 11 carefully crafted issues of the publication, which is a cross between a football fanzine and fashion magazine, have been painstakingly and lovingly produced. Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-22T12:25:34.000Z",
+   "fetched_at": "2026-12-22T16:30:20.561Z",
+   "body": [
+    "Our briefing: Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion “I ran my idea by a few people and they were like:…",
+    "Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion “I ran my idea by a few people and they were like: ‘Fashion and football!? ’ But, it just made so much sense to me,” says the founder and editor-in-chief of Season zine, Felicia Pennant. Conceived a decade ago by diehard Chelsea fan Pennant – a creatively unfulfilled fashion industry intern at the time – this year saw the high-end, experimental and boundary-pushing zine reach its 10th anniversary.",
+    "In that time 11 carefully crafted issues of the publication, which is a cross between a football fanzine and fashion magazine, have been painstakingly and lovingly produced. Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Soccer_fans_in_2021.jpg/960px-Soccer_fans_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Miguel Discart & Kiri Karma — CC BY-SA 4.0"
+  },
+  {
+   "id": "guardian-david-squires-santa-haaland-bringing-joy-footbal",
+   "slug": "david-squires-on-santa-haaland-bringing-joy-to-the-football--otbal",
+   "title": "David Squires on … Santa Haaland bringing joy to the football world",
+   "dek": "Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto Buy a copy of this cartoon in our Print Shop David’s book, Chaos…",
+   "description": "Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto Buy a copy of this cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-22T11:38:31.000Z",
+   "fetched_at": "2026-12-22T16:30:20.561Z",
+   "body": [
+    "Our briefing: Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto Buy a copy of this cartoon in our Print Shop David’s book, Chaos…",
+    "Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto Buy a copy of this cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg/960px-Soccer_fans_put_town_in_siege_%28FL62506945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "IPPA photographer — CC BY 4.0"
+  },
+  {
+   "id": "independent-wayne-rooney-says-he-doesn-t-like-losing-ahead-f",
+   "slug": "wayne-rooney-says-he-doesn-t-like-losing-ahead-of-fronting-n-ead-f",
+   "title": "Wayne Rooney says he ‘doesn’t like losing’ ahead of fronting new football quiz show",
+   "dek": "The BBC’s new football quiz series, Can You Beat Wayne Rooney? will pit the former England star against celebrity challengers from sport and entertainment",
+   "description": "The BBC’s new football quiz series, Can You Beat Wayne Rooney? will pit the former England star against celebrity challengers from sport and entertainment",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T11:27:35.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: The BBC’s new football quiz series, Can You Beat Wayne Rooney? will pit the former England star against celebrity challengers from sport and entertainment",
+    "The BBC’s new football quiz series, Can You Beat Wayne Rooney?",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Independent."
+   ]
+  },
+  {
+   "id": "independent-ollie-watkins-responds-man-united-transfer-links",
+   "slug": "ollie-watkins-responds-to-man-united-transfer-links-i-have-n-links",
+   "title": "Ollie Watkins responds to Man United transfer links: ‘I have no interest’",
+   "dek": "Watkins left Aston Villa for Saudi side Al-Hilal in the summer but has been linked with a Premier League return this January to the likes of Man United or Tottenham",
+   "description": "Watkins left Aston Villa for Saudi side Al-Hilal in the summer but has been linked with a Premier League return this January to the likes of Man United or Tottenham",
+   "category": "Transfers & Rumours",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T11:27:29.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: Watkins left Aston Villa for Saudi side Al-Hilal in the summer but has been linked with a Premier League return this January to the likes of Man United or Tottenham",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by The Independent."
+   ]
+  },
+  {
+   "id": "bbc-imps-lost-1-9m-league-one-title-winning-season",
+   "slug": "imps-lost-1-9m-in-league-one-title-winning-season-eason",
+   "title": "Imps lost £1.9m in League One title-winning season",
+   "dek": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
+   "description": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T11:21:29.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
+    "Lincoln report that they made an operating loss of £1. 9m in the season that they won the League One title.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "bbc-man-city-appeal-hearing-concludes-this-what-happ",
+   "slug": "man-city-appeal-hearing-concludes-this-is-what-happens-now--happ",
+   "title": "Man City appeal hearing concludes - this is what happens now",
+   "dek": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+   "description": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T10:39:11.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+    "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Manchester_City_dressing_room_2022.jpg/960px-Manchester_City_dressing_room_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Christian David — CC BY-SA 4.0"
+  },
+  {
+   "id": "independent-xabi-alonso-responds-gary-neville-s-immature-che",
+   "slug": "xabi-alonso-responds-to-gary-neville-s-immature-chelsea-crit-e-che",
+   "title": "Xabi Alonso responds to Gary Neville’s ‘immature’ Chelsea criticism",
+   "dek": "Chelsea were beaten 2-0 by Aston Villa after a poor first-half display from Alonso’s team at Stamford Bridge",
+   "description": "Chelsea were beaten 2-0 by Aston Villa after a poor first-half display from Alonso’s team at Stamford Bridge",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T10:28:01.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: Chelsea were beaten 2-0 by Aston Villa after a poor first-half display from Alonso’s team at Stamford Bridge",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Stadium_Street%2C_Chelsea_-_geograph.org.uk_-_4585241.jpg/960px-Stadium_Street%2C_Chelsea_-_geograph.org.uk_-_4585241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Chris Whippet — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-man-utd-target-watkins-has-no-interest-premier-l",
+   "slug": "man-utd-target-watkins-has-no-interest-in-premier-league-ret-ier-l",
+   "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+   "dek": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+   "description": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T10:12:36.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+    "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Manchester_United_Football_Ground_railway_station%2C_Greater_Manchester_-_geograph.org.uk_-_5426319.jpg/960px-Manchester_United_Football_Ground_railway_station%2C_Greater_Manchester_-_geograph.org.uk_-_5426319.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Nigel Thompson — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-which-premier-league-players-are-close-yellow-ca",
+   "slug": "which-premier-league-players-are-close-to-yellow-card-suspen-ow-ca",
+   "title": "Which Premier League players are close to yellow-card suspensions?",
+   "dek": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
+   "description": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T09:54:29.000Z",
+   "fetched_at": "2026-12-22T16:30:20.463Z",
+   "body": [
+    "Our briefing: A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
+    "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "bbc-arsenal-youngster-stepping-out-his-comfort-zone-",
+   "slug": "the-arsenal-youngster-stepping-out-of-his-comfort-zone-to-ma-zone-",
+   "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+   "dek": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+   "description": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T09:37:14.000Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
+   "body": [
+    "Our briefing: BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+    "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "independent-first-new-2034-world-cup-stadium-unveiled-pictur",
+   "slug": "first-new-2034-world-cup-stadium-unveiled-as-pictures-releas-ictur",
+   "title": "First new 2034 World Cup stadium unveiled as pictures released",
+   "dek": "The Aramco Stadium will seat 47,000 spectators when it is formally opened in January",
+   "description": "The Aramco Stadium will seat 47,000 spectators when it is formally opened in January",
+   "category": "News",
+   "league": "International",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T09:36:15.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: The Aramco Stadium will seat 47,000 spectators when it is formally opened in January",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ]
+  },
+  {
+   "id": "bbc-what-s-scottish-premiership-managers-christmas-l",
+   "slug": "what-s-on-scottish-premiership-managers-christmas-lists-mas-l",
+   "title": "What's on Scottish Premiership managers' Christmas lists?",
+   "dek": "Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what’s on their Christmas lists?",
+   "description": "Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what’s on their Christmas lists?",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-22T09:15:18.000Z",
+   "fetched_at": "2026-12-22T16:30:20.463Z",
+   "body": [
+    "Our briefing: Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what’s on their Christmas lists?",
+    "Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what’s on their Christmas lists?",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "independent-most-alarming-part-chelsea-s-disastrous-first-ha",
+   "slug": "the-most-alarming-part-of-chelsea-s-disastrous-first-half-co-st-ha",
+   "title": "The most alarming part of Chelsea’s disastrous first-half collapse against Aston Villa",
+   "dek": "Chelsea knew exactly what was coming from Aston Villa but walked straight into the trap, leaving Alonso with serious questions about a defence that has conceded 29…",
+   "description": "Chelsea knew exactly what was coming from Aston Villa but walked straight into the trap, leaving Alonso with serious questions about a defence that has conceded 29 Premier League goals",
+   "category": "News",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T09:14:14.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: Chelsea knew exactly what was coming from Aston Villa but walked straight into the trap, leaving Alonso with serious questions about a defence that has conceded 29…",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Independent."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg/960px-Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Richard Humphrey — CC BY-SA 2.0"
+  },
+  {
+   "id": "independent-burnley-placed-under-transfer-embargo-over-late-",
+   "slug": "burnley-placed-under-transfer-embargo-over-late-filing-of-ac-late-",
+   "title": "Burnley placed under transfer embargo over late filing of accounts",
+   "dek": "The transfer window reopens in 10 days time",
+   "description": "The transfer window reopens in 10 days time",
+   "category": "Transfers & Rumours",
+   "league": "Premier League",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-22T08:44:59.000Z",
+   "fetched_at": "2026-12-22T16:30:20.692Z",
+   "body": [
+    "Our briefing: The transfer window reopens in 10 days time",
+    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
+    "This summary was compiled from reporting published by The Independent."
+   ]
+  },
+  {
    "id": "bbc-neymar-extends-contract-santos",
    "slug": "neymar-extends-contract-with-santos-antos",
    "title": "Neymar extends contract with Santos",
@@ -53,7 +661,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-22T08:34:53.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
    "body": [
     "Our briefing: Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
     "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
@@ -72,15 +680,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-22T08:33:12.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
+   "fetched_at": "2026-12-22T16:30:20.462Z",
    "body": [
     "Our briefing: Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?",
     "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "John Shorten — CC BY 4.0"
+   ]
   },
   {
    "id": "espn-chelsea-desperately-need-help-winter-transfer-wi",
@@ -224,606 +830,6 @@
    ],
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "espn-transfer-rumors-news-arsenal-prepared-sign-anton",
-   "slug": "rumors-news-arsenal-prepared-to-sign-antonio-nusa-in-club-re-anton",
-   "title": "rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
-   "dek": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
-   "description": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
-   "category": "Transfers & Rumours",
-   "league": "Premier League",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T08:11:45.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
-    "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Arsenal_Football_Club_%2C_Emirates_stadium_13.jpg/960px-Arsenal_Football_Club_%2C_Emirates_stadium_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-how-roberto-martinez-will-be-different-mauricio-",
-   "slug": "how-roberto-martinez-will-be-different-to-mauricio-pochettin-icio-",
-   "title": "How Roberto Martinez will be different to Mauricio Pochettino for the USMNT",
-   "dek": "Hiring Martinez is mainly about reaching World Cup quarterfinals. Can he improve on Poch's foundations?",
-   "description": "Hiring Martinez is mainly about reaching World Cup quarterfinals. Can he improve on Poch's foundations?",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T08:10:49.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Hiring Martinez is mainly about reaching World Cup quarterfinals. Can he improve on Poch's foundations?",
-    "Hiring Martinez is mainly about reaching World Cup quarterfinals. Can he improve on Poch's foundations?",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/FirstEnergy_Stadium_panoramic_USMNT_vs._Belgium.jpg/960px-FirstEnergy_Stadium_panoramic_USMNT_vs._Belgium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Erik Drost — CC BY 2.0"
-  },
-  {
-   "id": "espn-ratcliffe-s-man-united-dream-has-become-nightmar",
-   "slug": "ratcliffe-s-man-united-dream-has-become-a-nightmare-and-it-c-htmar",
-   "title": "Ratcliffe's Man United dream has become a nightmare, and it could get worse",
-   "dek": "Sir Jim Ratcliffe only has three years of decline, misery and acrimony to show for his time at Old Trafford.",
-   "description": "Sir Jim Ratcliffe only has three years of decline, misery and acrimony to show for his time at Old Trafford.",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T08:10:31.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Sir Jim Ratcliffe only has three years of decline, misery and acrimony to show for his time at Old Trafford.",
-    "Sir Jim Ratcliffe only has three years of decline, misery and acrimony to show for his time at Old Trafford.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ]
-  },
-  {
-   "id": "bbc-rangers-rule-out-raskin-sale-january-gossip",
-   "slug": "rangers-rule-out-raskin-sale-in-january-gossip-ossip",
-   "title": "Rangers rule out Raskin sale in January - gossip",
-   "dek": "Rangers to keep star who was close to summer exit as former Aberdeen boss prepares to return to management...",
-   "description": "Rangers to keep star who was close to summer exit as former Aberdeen boss prepares to return to management...",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-22T08:04:15.000Z",
-   "fetched_at": "2026-12-22T08:43:13.341Z",
-   "body": [
-    "Our briefing: Rangers to keep star who was close to summer exit as former Aberdeen boss prepares to return to management...",
-    "Rangers to keep star who was close to summer exit as former Aberdeen boss prepares to return to management...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ibrox_Stadium%2C_Rangers_FC.jpg/960px-Ibrox_Stadium%2C_Rangers_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Lesterhobbes764 — CC BY-SA 4.0"
-  },
-  {
-   "id": "bbc-rooney-star-new-bbc-football-quiz-show",
-   "slug": "rooney-to-star-in-new-bbc-football-quiz-show--show",
-   "title": "Rooney to star in new BBC football quiz show",
-   "dek": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
-   "description": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
-   "category": "Match Reports",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-22T08:00:07.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
-    "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "guardian-100-best-male-footballers-world-2026-nos-100-41",
-   "slug": "the-100-best-male-footballers-in-the-world-2026-nos-100-41-00-41",
-   "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
-   "dek": "Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year 2025 edition | 2024 | 2023 |…",
-   "description": "Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-   "category": "Match Reports",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-22T08:00:06.000Z",
-   "fetched_at": "2026-12-22T08:43:13.401Z",
-   "body": [
-    "Our briefing: Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year 2025 edition | 2024 | 2023 |…",
-    "Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "guardian-intense-fa-camps-turning-young-hobby-referees-in",
-   "slug": "the-intense-fa-camps-turning-young-hobby-referees-into-futur-es-in",
-   "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-   "dek": "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run…",
-   "description": "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted. The fitness test at the Football Association’s national performance centre (NPC) camp is over and 34 of the country’s elite young talents have pushed their physical limits with a sprint appetiser followed by a delicious high-intensity, Fifa-standard, single-double-single interval running test. However, this cohort is not made up of players, but referees aged 19-28. Continue reading...",
-   "category": "Injuries",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-22T08:00:02.000Z",
-   "fetched_at": "2026-12-22T08:43:13.401Z",
-   "body": [
-    "Our briefing: As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run…",
-    "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted. The fitness test at the Football Association’s national performance centre (NPC) camp is over and 34 of the country’s elite young talents have pushed their physical limits with a sprint appetiser followed by a delicious high-intensity, Fifa-standard, single-double-single interval running test.",
-    "However, this cohort is not made up of players, but referees aged 19-28. Continue reading...",
-    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "bbc-podcast-unsung-heroes-superstars-2026-awards",
-   "slug": "podcast-unsung-heroes-to-superstars-the-2026-awards-wards",
-   "title": "Podcast: Unsung Heroes to Superstars - the 2026 awards",
-   "dek": "Who deserves an award? Celebrating the best of Scotland's lower league legends in 2026.",
-   "description": "Who deserves an award? Celebrating the best of Scotland's lower league legends in 2026.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-22T08:00:00.000Z",
-   "fetched_at": "2026-12-22T08:43:13.341Z",
-   "body": [
-    "Our briefing: Who deserves an award? Celebrating the best of Scotland's lower league legends in 2026.",
-    "Who deserves an award? Celebrating the best of Scotland's lower league legends in 2026.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-teenager-capped-three-countries-tipped-replace-k",
-   "slug": "the-teenager-capped-by-three-countries-and-tipped-to-replace-ace-k",
-   "title": "The teenager capped by three countries and tipped to replace Kane",
-   "dek": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented…",
-   "description": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-22T07:31:03.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented…",
-    "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "bbc-who-am-i-plus-today-s-other-quizzes",
-   "slug": "who-am-i-plus-today-s-other-quizzes-izzes",
-   "title": "Who am I? Plus today's other quizzes",
-   "dek": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-22T07:18:25.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "Test your ball knowledge against today's Who Am I? , Five in Five and Brainteaser.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
-  },
-  {
-   "id": "independent-unai-emery-s-rampant-aston-villa-show-meek-chels",
-   "slug": "unai-emery-s-rampant-aston-villa-show-meek-chelsea-what-a-re-chels",
-   "title": "Unai Emery’s rampant Aston Villa show meek Chelsea what a real team looks like",
-   "dek": "Chelsea 0-2 Aston Villa: Alysson scored twice as Unai Emery’s rampant side extended their unbeaten run to 12 games, exposing Chelsea’s defensive frailties and turning up…",
-   "description": "Chelsea 0-2 Aston Villa: Alysson scored twice as Unai Emery’s rampant side extended their unbeaten run to 12 games, exposing Chelsea’s defensive frailties and turning up the pressure on Xabi Alonso",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-22T07:10:54.000Z",
-   "fetched_at": "2026-12-22T08:43:13.524Z",
-   "body": [
-    "Our briefing: Chelsea 0-2 Aston Villa: Alysson scored twice as Unai Emery’s rampant side extended their unbeaten run to 12 games, exposing Chelsea’s defensive frailties and turning up…",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_24.jpg/960px-Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "independent-aston-villa-survive-red-card-drama-pile-misery-e",
-   "slug": "aston-villa-survive-red-card-drama-to-pile-misery-on-erratic-ery-e",
-   "title": "Aston Villa survive red card drama to pile misery on ‘erratic’ Chelsea in Premier League - reaction",
-   "dek": "Chelsea 0-2 Aston Villa: Unai Emery’s side could have been reduced to nine men but Alysson’s red card was overturned",
-   "description": "Chelsea 0-2 Aston Villa: Unai Emery’s side could have been reduced to nine men but Alysson’s red card was overturned",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-22T07:07:54.000Z",
-   "fetched_at": "2026-12-22T08:43:13.525Z",
-   "body": [
-    "Our briefing: Chelsea 0-2 Aston Villa: Unai Emery’s side could have been reduced to nine men but Alysson’s red card was overturned",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_25.jpg/960px-Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-neymar-stays-home-signs-contract-extension-santo",
-   "slug": "neymar-stays-home-signs-contract-extension-with-santos-throu-santo",
-   "title": "Neymar 'stays home', signs contract extension with Santos through 2027",
-   "dek": "Neymar has extended his contract with Santos through 2027, keeping the 34-year-old star at his boyhood club.",
-   "description": "Neymar has extended his contract with Santos through 2027, keeping the 34-year-old star at his boyhood club.",
-   "category": "Transfers & Rumours",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T04:49:16.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Neymar has extended his contract with Santos through 2027, keeping the 34-year-old star at his boyhood club.",
-    "Neymar has extended his contract with Santos through 2027, keeping the 34-year-old star at his boyhood club.",
-    "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ]
-  },
-  {
-   "id": "espn-perfect-fit-roberto-mart-nez-named-usmnt-coach-a",
-   "slug": "a-perfect-fit-roberto-mart-nez-named-usmnt-coach-after-poche-ach-a",
-   "title": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
-   "dek": "Former Belgium and Portugal manager Roberto Martínez was appointed USMNT head coach on Monday for the 2030 World Cup cycle.",
-   "description": "Former Belgium and Portugal manager Roberto Martínez was appointed USMNT head coach on Monday for the 2030 World Cup cycle.",
-   "category": "News",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T04:49:16.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Former Belgium and Portugal manager Roberto Martínez was appointed USMNT head coach on Monday for the 2030 World Cup cycle.",
-    "Former Belgium and Portugal manager Roberto Martínez was appointed USMNT head coach on Monday for the 2030 World Cup cycle.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tql-stadium_world-cup-qualifier_usmnt-v-mexico_11-12-2021_1903.jpg/960px-Tql-stadium_world-cup-qualifier_usmnt-v-mexico_11-12-2021_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
-  },
-  {
-   "id": "espn-emery-christmas-unai-villa-boss-says-win-chelsea",
-   "slug": "emery-christmas-for-unai-villa-boss-says-win-at-chelsea-is-h-elsea",
-   "title": "Emery Christmas for Unai: Villa boss says win at Chelsea is his 'present'",
-   "dek": "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
-   "description": "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
-   "category": "Previews",
-   "league": "Premier League",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T04:49:16.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
-    "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
-    "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_34.jpg/960px-Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-inter-miami-face-cartagin-s-concacaf-champions-c",
-   "slug": "inter-miami-to-face-cartagin-s-in-concacaf-champions-cup-wit-ons-c",
-   "title": "Inter Miami to face Cartaginés in Concacaf Champions Cup, with Cruz Azul awaiting",
-   "dek": "Inter Miami will debut against Costa Rican side CS Cartaginés in the 2027 Concacaf Champions Cup, with a potential Round of 16 meeting against Liga MX champion Cruz Azul.",
-   "description": "Inter Miami will debut against Costa Rican side CS Cartaginés in the 2027 Concacaf Champions Cup, with a potential Round of 16 meeting against Liga MX champion Cruz Azul.",
-   "category": "News",
-   "league": "Serie A",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T04:49:16.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Inter Miami will debut against Costa Rican side CS Cartaginés in the 2027 Concacaf Champions Cup, with a potential Round of 16 meeting against Liga MX champion Cruz Azul.",
-    "Inter Miami will debut against Costa Rican side CS Cartaginés in the 2027 Concacaf Champions Cup, with a potential Round of 16 meeting against Liga MX champion Cruz Azul.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stadio_Giuseppe_Meazza_inter_vs_ac_milan_tifo.jpg/960px-Stadio_Giuseppe_Meazza_inter_vs_ac_milan_tifo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Vincenzo.togni — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-sources-chelsea-target-january-return-sam-kerr-g",
-   "slug": "sources-chelsea-target-january-return-for-sam-kerr-from-goth-err-g",
-   "title": "Sources: Chelsea target January return for Sam Kerr from Gotham FC",
-   "dek": "Chelsea are in talks with Gotham FC over a potential January return for forward Sam Kerr, just six months after she signed with the NWSL club, sources told ESPN.",
-   "description": "Chelsea are in talks with Gotham FC over a potential January return for forward Sam Kerr, just six months after she signed with the NWSL club, sources told ESPN.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T04:49:16.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Chelsea are in talks with Gotham FC over a potential January return for forward Sam Kerr, just six months after she signed with the NWSL club, sources told ESPN.",
-    "Chelsea are in talks with Gotham FC over a potential January return for forward Sam Kerr, just six months after she signed with the NWSL club, sources told ESPN.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_27.jpg/960px-Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
-  },
-  {
-   "id": "espn-barcelona-temporarily-move-out-camp-nou-again-20",
-   "slug": "barcelona-to-temporarily-move-out-of-camp-nou-again-in-2027-in-20",
-   "title": "Barcelona to temporarily move out of Camp Nou again in 2027",
-   "dek": "Barcelona plan to resume work on the Spotify Camp Nou at the end of this season and will play at the Estadi Olímpic with its home ground expected to be ready in early…",
-   "description": "Barcelona plan to resume work on the Spotify Camp Nou at the end of this season and will play at the Estadi Olímpic with its home ground expected to be ready in early 2028.",
-   "category": "News",
-   "league": "La Liga",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T04:49:16.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: Barcelona plan to resume work on the Spotify Camp Nou at the end of this season and will play at the Estadi Olímpic with its home ground expected to be ready in early…",
-    "Barcelona plan to resume work on the Spotify Camp Nou at the end of this season and will play at the Estadi Olímpic with its home ground expected to be ready in early 2028.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/SoundersFC_vs_FC_Barcelona_friendly_%28August_2009%29_-_teams_lineup.jpg/960px-SoundersFC_vs_FC_Barcelona_friendly_%28August_2009%29_-_teams_lineup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Skotywa at en.wikipedia — CC BY-SA 3.0"
-  },
-  {
-   "id": "espn-50-best-women-s-soccer-players-world-2026-ranked",
-   "slug": "the-50-best-women-s-soccer-players-in-the-world-for-2026-ran-anked",
-   "title": "📈The 50 best women's soccer players in the world for 2026, ranked!",
-   "dek": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and…",
-   "description": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-   "category": "News",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-22T04:49:16.000Z",
-   "fetched_at": "2026-12-22T08:43:13.568Z",
-   "body": [
-    "Our briefing: With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and…",
-    "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ]
-  },
-  {
-   "id": "bbc-alysson-outshines-estevao-villa-s-10m-brazilian-",
-   "slug": "alysson-outshines-estevao-as-villa-s-10m-brazilian-find-impr-lian-",
-   "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-   "dek": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford…",
-   "description": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-22T00:07:19.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford…",
-    "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-one-rushed-one-overturned-aston-villa-s-red-card",
-   "slug": "one-rushed-and-one-overturned-aston-villa-s-red-card-chaos--card",
-   "title": "One rushed and one overturned - Aston Villa's red-card chaos",
-   "dek": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-   "description": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-22T00:06:14.000Z",
-   "fetched_at": "2026-12-22T08:43:13.339Z",
-   "body": [
-    "Our briefing: They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-    "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Group_photo_of_Aston_Villa_F.C.%2C_1895%E2%80%9396_Football_League_champions.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": null
-  },
-  {
-   "id": "bbc-who-has-made-troy-s-premier-league-team-week",
-   "slug": "who-has-made-troy-s-premier-league-team-of-the-week--week",
-   "title": "Who has made Troy's Premier League team of the week?",
-   "dek": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-21T23:59:48.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-    "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-resilient-cool-emery-praises-villa-spirit-after-",
-   "slug": "resilient-and-cool-emery-praises-villa-spirit-after-chelsea--fter-",
-   "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
-   "dek": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
-   "description": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-21T23:30:04.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-we-could-have-done-better-alonso-chelsea-defeat-",
-   "slug": "we-could-have-done-better-alonso-on-chelsea-defeat-to-villa-feat-",
-   "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
-   "dek": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were…",
-   "description": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team.",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-21T23:11:28.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were…",
-    "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team.",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-alysson-double-helps-10-man-villa-beat-chelsea-e",
-   "slug": "alysson-double-helps-10-man-villa-beat-chelsea-to-extend-unb-sea-e",
-   "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-   "dek": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-   "description": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-21T22:52:40.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-    "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "guardian-manchester-city-s-appeal-hearing-all-finished-ve",
-   "slug": "manchester-city-s-appeal-hearing-all-finished-with-verdict-e-ed-ve",
-   "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-   "dek": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty…",
-   "description": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty of serious financial misconduct has ended, according to the Times, with a verdict expected in January. City’s lawyer David Pannick told the newspaper that the hearing was “all finished” as he left the International Dispute Resolution Centre in London on Monday evening. Manchester City have been contacted for comment. Continue reading...",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-21T22:40:58.000Z",
-   "fetched_at": "2026-12-22T08:43:13.401Z",
-   "body": [
-    "Our briefing: Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty…",
-    "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty of serious financial misconduct has ended, according to the Times, with a verdict expected in January. City’s lawyer David Pannick told the newspaper that the hearing was “all finished” as he left the International Dispute Resolution Centre in London on Monday evening. Manchester City have been contacted for comment.",
-    "Continue reading...",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "independent-manchester-city-s-appeal-hearing-concludes-here-",
-   "slug": "manchester-city-s-appeal-hearing-concludes-here-s-when-a-ver-here-",
-   "title": "Manchester City’s appeal hearing concludes – here’s when a verdict is expected",
-   "dek": "Premier League rules state that the three-person appeal board must publish its decision within 30 days of the hearing concluding",
-   "description": "Premier League rules state that the three-person appeal board must publish its decision within 30 days of the hearing concluding",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-21T22:38:09.000Z",
-   "fetched_at": "2026-12-22T08:43:13.525Z",
-   "body": [
-    "Our briefing: Premier League rules state that the three-person appeal board must publish its decision within 30 days of the hearing concluding",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "guardian-alysson-s-double-punishes-chelsea-before-red-car",
-   "slug": "alysson-s-double-punishes-chelsea-before-red-card-chaos-engu-d-car",
-   "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-   "dek": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the…",
-   "description": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red card early in the second half. It was hard to argue with them claiming a fourth win from their last five league visits to Stamford Bridge after Chelsea dug their own grave with more shoddy defending. Josh Acheampong and Estêvão Willian were the callow duo at fault for both goals, although it is worth spending more time on the verve of Villa’s youthful attack. Johan Manzambi sparkled on the left and claimed two assists, Nicolas Jackson held the ball up well against his former teammates and the night belonged to Alysson. The Brazilian could have been sent off for a rash foul on Pep Chavarría, at which point Villa would have been down to nine men, but the decision was rightly overturned which meant Alysson could celebrate exposing Chelsea’s deficiencies with a ruthless first-half double. Continue reading...",
-   "category": "News",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-21T22:00:56.000Z",
-   "fetched_at": "2026-12-22T08:43:13.401Z",
-   "body": [
-    "Our briefing: Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the…",
-    "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red card early in the second half. It was hard to argue with them claiming a fourth win from their last five league visits to Stamford Bridge after Chelsea dug their own grave with more shoddy defending.",
-    "Josh Acheampong and Estêvão Willian were the callow duo at fault for both goals, although it is worth spending more time on the verve of Villa’s youthful attack. Johan Manzambi sparkled on the left and claimed two assists, Nicolas Jackson held the ball up well against his former teammates and the night belonged to Alysson. The Brazilian could have been sent off for a rash foul on Pep Chavarría, at which point Villa would have been down to nine men, but the decision was rightly overturned which meant Alysson could celebrate exposing Chelsea’s deficiencies with a ruthless first-half double.",
-    "Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "bbc-football-daily",
-   "slug": "daily-daily",
-   "title": "Daily",
-   "dek": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
-   "description": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-21T21:12:00.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
-    "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-man-city-appeal-hearing-concludes-outcome-expect",
-   "slug": "man-city-appeal-hearing-concludes-with-outcome-expected-in-j-xpect",
-   "title": "Man City appeal hearing concludes with outcome expected in January",
-   "dek": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the…",
-   "description": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-21T21:09:37.000Z",
-   "fetched_at": "2026-12-22T08:43:13.340Z",
-   "body": [
-    "Our briefing: Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the…",
-    "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/960px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ank kumar — CC BY-SA 4.0"
   }
  ]
 }
