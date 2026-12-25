@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T01:34:13.674Z",
- "updated_utc": "2026-12-25T01:34Z",
- "cycle": 29969374,
+ "generated_at": "2026-12-25T08:40:13.266Z",
+ "updated_utc": "2026-12-25T08:40Z",
+ "cycle": 29969800,
  "sources_used": [
   {
    "id": "bbc",
@@ -16,7 +16,7 @@
    "name": "The Independent"
   }
  ],
- "hero_id": "guardian-manchester-united-can-look-rivals-forest-sane-re",
+ "hero_id": "bbc-arsenal-back-vinicius-jr-friday-s-gossip",
  "articles": [
   {
    "id": "bbc-first-look-fairy-tale-comedy-about-troll-ghost-w",
@@ -39,6 +39,28 @@
    "imageCredit": "John Shorten — CC BY 4.0"
   },
   {
+   "id": "guardian-that-s-why-we-re-everyone-s-second-team-premier-",
+   "slug": "that-s-why-we-re-everyone-s-second-team-premier-league-fans--mier-",
+   "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+   "dek": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a…",
+   "description": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are costing us. David Raya, Gabriel Magalhães, Declan Rice and Martin Ødegaard have shone as usual, but when even they are making occasional glaring errors you can’t help wonder whether fatigue or complacency is beginning to take a toll. Bernard Azulay onlinegooner.com ; @GoonerN5 Continue reading...",
+   "category": "Match Reports",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-25T08:00:48.000Z",
+   "fetched_at": "2026-12-25T08:40:09.460Z",
+   "body": [
+    "Our briefing: The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a…",
+    "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are costing us.",
+    "David Raya, Gabriel Magalhães, Declan Rice and Martin Ødegaard have shone as usual, but when even they are making occasional glaring errors you can’t help wonder whether fatigue or complacency is beginning to take a toll. Bernard Azulay onlinegooner. com ; @GoonerN5 Continue reading...",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Duke_goalkeeper_v_maryland_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": null
+  },
+  {
    "id": "bbc-who-will-be-football-s-winners-losers-2027-bbc-s",
    "slug": "who-will-be-football-s-winners-and-losers-in-2027-bbc-sport--bbc-s",
    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
@@ -49,13 +71,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T23:02:45.000Z",
-   "fetched_at": "2026-12-25T01:34:07.237Z",
+   "fetched_at": "2026-12-25T08:40:09.378Z",
    "body": [
     "Our briefing: BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
     "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duke_soccer_match_1963.jpg/960px-Duke_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
   },
   {
    "id": "guardian-premier-league-10-things-look-out-this-weekend",
@@ -68,7 +92,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T20:00:32.000Z",
-   "fetched_at": "2026-12-25T01:34:07.282Z",
+   "fetched_at": "2026-12-25T08:40:09.460Z",
    "body": [
     "Our briefing: History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions…",
     "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is also a meeting of first and fourth in the form table, with Leeds leading that pack. Dominic Calvert-Lewin, who scored twice against Fulham , is in the best form of his career.",
@@ -77,9 +101,7 @@
     "30pm (all times GMT) Everton v Sunderland, Saturday 3pm Continue reading...",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Badalik_Szabolcs_Hungarian_beach_soccer_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": "Pacsottiti — CC BY 4.0"
+   ]
   },
   {
    "id": "bbc-arsenal-back-vinicius-jr-friday-s-gossip",
@@ -92,15 +114,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T18:59:18.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis…",
     "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Arsenal_Soccer_-_20240407.jpg/960px-Arsenal_Soccer_-_20240407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   ]
   },
   {
    "id": "guardian-manchester-united-can-look-rivals-forest-sane-re",
@@ -113,14 +133,16 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T18:00:30.000Z",
-   "fetched_at": "2026-12-25T01:34:07.282Z",
+   "fetched_at": "2026-12-25T08:40:09.461Z",
    "body": [
     "Our briefing: Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was…",
     "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson’s potential, and within two years he was playing for England in a World Cup semi-final before being sold to Manchester City for a £100m profit . Learning from past mistakes, Forest understood that a defined strategy was important when it came to building a team, a transformation their opponents on Sunday, Manchester United, are yet to go through.",
     "They also know that searching far and wide to find the right candidates to fill roles in the team is imperative, especially when it comes to finding value. Continue reading...",
     "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
     "This summary was compiled from reporting published by The Guardian."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Manchester_United_Football_Ground_railway_station%2C_Greater_Manchester_-_geograph.org.uk_-_5426319.jpg/960px-Manchester_United_Football_Ground_railway_station%2C_Greater_Manchester_-_geograph.org.uk_-_5426319.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Nigel Thompson — CC BY-SA 2.0"
   },
   {
    "id": "bbc-it-s-all-emotions-hampden-upset-clouds-edinburgh",
@@ -133,7 +155,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T16:49:14.000Z",
-   "fetched_at": "2026-12-25T01:34:07.239Z",
+   "fetched_at": "2026-12-25T08:40:09.381Z",
    "body": [
     "Our briefing: Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
     "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
@@ -152,7 +174,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T16:25:39.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
     "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
@@ -171,7 +193,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T15:38:55.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
     "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
@@ -190,14 +212,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-24T14:05:21.000Z",
-   "fetched_at": "2026-12-25T01:34:07.452Z",
+   "fetched_at": "2026-12-25T08:40:09.627Z",
    "body": [
     "Our briefing: The Brazilian asked to leave Spurs four months ago, with the £10m deal bringing an end to a protracted transfer saga",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_South_Stand_of_Tottenham_Hotspur%27s_football_stadium_-_geograph.org.uk_-_2167351.jpg/960px-The_South_Stand_of_Tottenham_Hotspur%27s_football_stadium_-_geograph.org.uk_-_2167351.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Bill Boaden — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Percy_House%2C_Tottenham_Hotspur.jpg/960px-Percy_House%2C_Tottenham_Hotspur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Hzh — CC BY-SA 4.0"
   },
   {
    "id": "bbc-sutton-s-predictions-v-everything-everything-dru",
@@ -210,7 +232,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T13:56:24.000Z",
-   "fetched_at": "2026-12-25T01:34:07.237Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's…",
     "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
@@ -229,15 +251,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T13:49:45.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.380Z",
    "body": [
     "Our briefing: Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
     "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Southampton_%2C_Bushes_and_Stadium_-_geograph.org.uk_-_1737889.jpg/960px-Southampton_%2C_Bushes_and_Stadium_-_geograph.org.uk_-_1737889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Lewis Clarke — CC BY-SA 2.0"
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Labeled_group_photo_of_Southampton_F.C._in_1902.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": null
   },
   {
    "id": "independent-jon-dahl-tomasson-named-interim-norwich-boss-dur",
@@ -250,7 +272,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-24T13:44:11.000Z",
-   "fetched_at": "2026-12-25T01:34:07.452Z",
+   "fetched_at": "2026-12-25T08:40:09.627Z",
    "body": [
     "Our briefing: Tomasson, who has previously managed the likes of Sweden and Blackburn, will become interim head coach until the end of the season",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
@@ -268,7 +290,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-24T13:29:25.000Z",
-   "fetched_at": "2026-12-25T01:34:07.452Z",
+   "fetched_at": "2026-12-25T08:40:09.627Z",
    "body": [
     "Our briefing: Talks between Barry and the club have come to an end",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
@@ -307,7 +329,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T12:59:24.000Z",
-   "fetched_at": "2026-12-25T01:34:07.237Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
     "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
@@ -326,7 +348,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T12:17:26.000Z",
-   "fetched_at": "2026-12-25T01:34:07.282Z",
+   "fetched_at": "2026-12-25T08:40:09.461Z",
    "body": [
     "Our briefing: Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows…",
     "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home, the Goldstone Ground, in 1997 with the site having been sold to developers. It was 14 years before the club moved into the Amex, a stadium they could truly call home, after two years sharing Gillingham’s Priestfield Stadium in Kent and way too long at the ramshackle Withdean Stadium back in Brighton.",
@@ -348,7 +370,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T12:12:02.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Can you guess our EFL Festive Footballer XI?",
     "Can you guess our EFL Festive Footballer XI?",
@@ -367,7 +389,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-24T12:11:25.000Z",
-   "fetched_at": "2026-12-25T01:34:07.452Z",
+   "fetched_at": "2026-12-25T08:40:09.627Z",
    "body": [
     "Our briefing: City are unbeaten in six games but have only won two of their last nine as they trail league leaders Arsenal",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
@@ -385,15 +407,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T12:01:03.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
     "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
+   ]
   },
   {
    "id": "bbc-norwich-appoint-tomasson-head-coach-clement-s-ab",
@@ -406,7 +426,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T12:00:35.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
     "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
@@ -425,7 +445,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T12:00:26.000Z",
-   "fetched_at": "2026-12-25T01:34:07.282Z",
+   "fetched_at": "2026-12-25T08:40:09.461Z",
    "body": [
     "Our briefing: Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that…",
     "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan.",
@@ -447,16 +467,14 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T11:51:43.000Z",
-   "fetched_at": "2026-12-25T01:34:07.282Z",
+   "fetched_at": "2026-12-25T08:40:09.461Z",
    "body": [
     "Our briefing: Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is…",
     "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, who was sacked on Sunday after a 4-0 defeat at Brighton . However the club have decided to pursue other options after becoming uncertain that Barry wanted to move to Portman Road.",
     "Continue reading...",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif/lossy-page1-960px-Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Jukka Kuusisto — CC BY 4.0"
+   ]
   },
   {
    "id": "independent-david-moyes-backs-thierno-barry-after-angry-exch",
@@ -469,7 +487,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-24T11:39:20.000Z",
-   "fetched_at": "2026-12-25T01:34:07.452Z",
+   "fetched_at": "2026-12-25T08:40:09.627Z",
    "body": [
     "Our briefing: Moyes was critical of the Frenchman after Everton’s defeat to Nottingham Forest",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
@@ -487,14 +505,12 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-24T11:15:00.000Z",
-   "fetched_at": "2026-12-25T01:34:07.452Z",
+   "fetched_at": "2026-12-25T08:40:09.627Z",
    "body": [
     "Our briefing: Sporting director Julian Ward intends to work alongside a technical director",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/960px-Liverpool_anfield_road_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
+   ]
   },
   {
    "id": "bbc-right-place-me-winger-gassama-extends-rangers-st",
@@ -507,15 +523,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T10:04:16.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
     "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Queen%27s_Park_Rangers_F.C._Team_coach_in_Trinity_Square_-_geograph.org.uk_-_2406457.jpg/960px-Queen%27s_Park_Rangers_F.C._Team_coach_in_Trinity_Square_-_geograph.org.uk_-_2406457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Oxyman — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ibrox_Stadium%2C_Rangers_FC.jpg/960px-Ibrox_Stadium%2C_Rangers_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Lesterhobbes764 — CC BY-SA 4.0"
   },
   {
    "id": "guardian-errant-shooting-most-fouls-supersubs-alternative",
@@ -528,7 +544,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T10:00:07.000Z",
-   "fetched_at": "2026-12-25T01:34:07.282Z",
+   "fetched_at": "2026-12-25T08:40:09.461Z",
    "body": [
     "Our briefing: Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual…",
     "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them are positive.",
@@ -548,7 +564,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T10:00:03.000Z",
-   "fetched_at": "2026-12-25T01:34:07.282Z",
+   "fetched_at": "2026-12-25T08:40:09.461Z",
    "body": [
     "Our briefing: The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth…",
     "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there.",
@@ -556,9 +572,7 @@
     "His Arsenal team are setting the standard and it’s difficult to imagine any other league rival getting close to them in the near future. Not since the Invincibles season more than two decades ago have the Gunners been in such a position. Continue reading...",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Arsenal_Soccer_School_-_Ciutat_de_Torrent.jpg/960px-Arsenal_Soccer_School_-_Ciutat_de_Torrent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Jo sóc de torrent — CC BY-SA 2.0"
+   ]
   },
   {
    "id": "independent-west-brom-s-great-escape-goalkeeper-russell-houl",
@@ -571,7 +585,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-24T09:55:43.000Z",
-   "fetched_at": "2026-12-25T01:34:07.452Z",
+   "fetched_at": "2026-12-25T08:40:09.627Z",
    "body": [
     "Our briefing: Hoult began his career at Leicester before joining Derby in 1995",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
@@ -595,8 +609,7 @@
     "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rocky_Mountain_Arsenal_National_Wildlife_Refuge%E2%80%99s_Amphitheater_%287495500124%29.jpg/960px-Rocky_Mountain_Arsenal_National_Wildlife_Refuge%E2%80%99s_Amphitheater_%287495500124%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rocky_Mountain_Arsenal_National_Wildlife_Refuge%E2%80%99s_Amphitheater_%287495500124%29.jpg/960px-Rocky_Mountain_Arsenal_National_Wildlife_Refuge%E2%80%99s_Amphitheater_%287495500124%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
    "id": "guardian-100-best-male-footballers-2026-what-we-learned-d",
@@ -630,7 +643,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T08:00:07.000Z",
-   "fetched_at": "2026-12-25T01:34:07.282Z",
+   "fetched_at": "2026-12-25T08:40:09.460Z",
    "body": [
     "Our briefing: Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019…",
     "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
@@ -649,7 +662,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T08:00:00.000Z",
-   "fetched_at": "2026-12-25T01:34:07.239Z",
+   "fetched_at": "2026-12-25T08:40:09.381Z",
    "body": [
     "Our briefing: Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure.",
     "Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure.",
@@ -668,7 +681,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T07:57:18.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
     "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
@@ -687,7 +700,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T07:40:37.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.380Z",
    "body": [
     "Our briefing: BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
     "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
@@ -706,7 +719,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T06:22:07.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.380Z",
    "body": [
     "Our briefing: Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
     "Test your ball knowledge against today's Who Am I? , Five in Five and Brainteaser.",
@@ -725,7 +738,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T06:20:16.000Z",
-   "fetched_at": "2026-12-25T01:34:07.238Z",
+   "fetched_at": "2026-12-25T08:40:09.379Z",
    "body": [
     "Our briefing: Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
     "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
@@ -794,25 +807,6 @@
    ],
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2019-05-18_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_1192_LR10_by_Stepro%28Cropped%29.jpg/960px-2019-05-18_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_1192_LR10_by_Stepro%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
-  },
-  {
-   "id": "guardian-ange-postecoglou-wins-trophy-first-season-al-nas",
-   "slug": "ange-postecoglou-wins-trophy-in-first-season-with-al-nassr-a-l-nas",
-   "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
-   "dek": "Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously…",
-   "description": "Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously that he always wins a trophy in his second season at any football club, has surpassed himself by earning his first piece of Saudi Arabian silverware in less than six months. The Australian manager saw his Al-Nassr side lift the Saudi Super Cup title in Kuwait on Thursday (AEDT) in his first campaign at the helm of the Riyadh powerhouse, and the serial trophy winner did so with a little help from his superstar friend Cristiano Ronaldo. Continue reading...",
-   "category": "Match Reports",
-   "league": "Football",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-24T01:41:10.000Z",
-   "fetched_at": "2026-12-24T08:23:44.705Z",
-   "body": [
-    "Our briefing: Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously…",
-    "Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously that he always wins a trophy in his second season at any football club, has surpassed himself by earning his first piece of Saudi Arabian silverware in less than six months. The Australian manager saw his Al-Nassr side lift the Saudi Super Cup title in Kuwait on Thursday (AEDT) in his first campaign at the helm of the Riyadh powerhouse, and the serial trophy winner did so with a little help from his superstar friend Cristiano Ronaldo. Continue reading...",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
   }
  ]
 }
