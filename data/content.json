@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T01:31:48.268Z",
- "updated_utc": "2026-12-26T01:31Z",
- "cycle": 29970811,
+ "generated_at": "2026-12-26T08:15:27.992Z",
+ "updated_utc": "2026-12-26T08:15Z",
+ "cycle": 29971215,
  "sources_used": [
   {
    "id": "bbc",
@@ -12,8 +12,71 @@
    "name": "The Guardian"
   }
  ],
- "hero_id": "guardian-manchester-united-are-tough-spot-battle-against-",
+ "hero_id": "guardian-de-zerbi-says-tottenham-must-spend-january-keep-",
  "articles": [
+  {
+   "id": "bbc-who-am-i-plus-today-s-other-quizzes",
+   "slug": "who-am-i-plus-today-s-other-quizzes-izzes",
+   "title": "Who am I? Plus today's other quizzes",
+   "dek": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-26T06:27:25.000Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
+   "body": [
+    "Our briefing: Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "Test your ball knowledge against today's Who Am I? , Five in Five and Brainteaser.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "John Shorten — CC BY 4.0"
+  },
+  {
+   "id": "bbc-reasons-behind-liverpool-s-curious-running-stats",
+   "slug": "the-reasons-behind-liverpool-s-curious-running-stats-stats",
+   "title": "The reasons behind Liverpool's curious running stats",
+   "dek": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+   "description": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-26T06:25:23.000Z",
+   "fetched_at": "2026-12-26T08:15:22.334Z",
+   "body": [
+    "Our briefing: Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+    "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2224_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
+  },
+  {
+   "id": "bbc-unlicensed-betting-sponsors-be-banned-premier-le",
+   "slug": "unlicensed-betting-sponsors-to-be-banned-from-premier-league-er-le",
+   "title": "Unlicensed betting sponsors to be banned from Premier League",
+   "dek": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+   "description": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-26T06:07:10.000Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
+   "body": [
+    "Our briefing: Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+  },
   {
    "id": "guardian-de-zerbi-says-tottenham-must-spend-january-keep-",
    "slug": "de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-wit-keep-",
@@ -25,7 +88,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-25T22:30:05.000Z",
-   "fetched_at": "2026-12-26T01:31:43.117Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: ‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer…",
     "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and he is keen to maintain the momentum. Spurs have lined up Piero Ausilio to become their new sporting director although the 54-year-old Italian, who held the same position at Inter from 2010 until his departure in September, will not join until after the mid-season window.",
@@ -33,8 +96,8 @@
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Guardian."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Percy_House%2C_Tottenham_Hotspur.jpg/960px-Percy_House%2C_Tottenham_Hotspur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Hzh — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_South_Stand_of_Tottenham_Hotspur%27s_football_stadium_-_geograph.org.uk_-_2167351.jpg/960px-The_South_Stand_of_Tottenham_Hotspur%27s_football_stadium_-_geograph.org.uk_-_2167351.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Bill Boaden — CC BY-SA 2.0"
   },
   {
    "id": "guardian-manchester-united-are-tough-spot-battle-against-",
@@ -90,7 +153,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-25T08:00:48.000Z",
-   "fetched_at": "2026-12-26T01:31:43.117Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a…",
     "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are costing us.",
@@ -98,8 +161,8 @@
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by The Guardian."
    ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Duke_goalkeeper_v_maryland_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Kiran891 — CC BY-SA 4.0"
   },
   {
    "id": "bbc-who-will-be-football-s-winners-losers-2027-bbc-s",
@@ -112,15 +175,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T23:02:45.000Z",
-   "fetched_at": "2026-12-26T01:31:42.953Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
    "body": [
     "Our briefing: BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
     "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Duke_soccer_match_1963.jpg/960px-Duke_soccer_match_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
    "id": "guardian-premier-league-10-things-look-out-this-weekend",
@@ -133,7 +196,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T20:00:32.000Z",
-   "fetched_at": "2026-12-26T01:31:43.117Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions…",
     "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is also a meeting of first and fourth in the form table, with Leeds leading that pack. Dominic Calvert-Lewin, who scored twice against Fulham , is in the best form of his career.",
@@ -143,8 +206,8 @@
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Guardian."
    ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Badalik_Szabolcs_Hungarian_beach_soccer_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": "Pacsottiti — CC BY 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
   },
   {
    "id": "bbc-arsenal-back-vinicius-jr-friday-s-gossip",
@@ -157,7 +220,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T18:59:18.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
+   "fetched_at": "2026-12-26T08:15:22.336Z",
    "body": [
     "Our briefing: Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis…",
     "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
@@ -200,15 +263,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T16:49:14.000Z",
-   "fetched_at": "2026-12-26T01:31:42.956Z",
+   "fetched_at": "2026-12-26T08:15:22.337Z",
    "body": [
     "Our briefing: Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
     "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
    "id": "bbc-four-years-highs-lows-richarlison-leaves-spurs-1",
@@ -221,15 +284,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T16:25:39.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
    "body": [
     "Our briefing: Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
     "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
    "id": "bbc-buoyant-boro-moylan-morrison-excel-parkin-s-half",
@@ -242,15 +305,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T15:38:55.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
+   "fetched_at": "2026-12-26T08:15:22.336Z",
    "body": [
     "Our briefing: Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
     "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg/960px-Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
+   "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/CPSL_2005_semifinals_-_Esther_Shiner_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageCredit": "Robin Glover — CC BY 4.0"
   },
   {
    "id": "independent-richarlison-finally-set-tottenham-exit-transfer-",
@@ -283,15 +346,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T13:56:24.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
    "body": [
     "Our briefing: BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's…",
     "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg/960px-Ensley_Athletic_Center_%26_Soccer_Stadium%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Kiran891 — CC BY-SA 4.0"
   },
   {
    "id": "bbc-southampton-have-done-enough-talking-scienza",
@@ -304,15 +367,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T13:49:45.000Z",
-   "fetched_at": "2026-12-26T01:31:42.955Z",
+   "fetched_at": "2026-12-26T08:15:22.336Z",
    "body": [
     "Our briefing: Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
     "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Labeled_group_photo_of_Southampton_F.C._in_1902.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Southampton_%2C_Bushes_and_Stadium_-_geograph.org.uk_-_1737889.jpg/960px-Southampton_%2C_Bushes_and_Stadium_-_geograph.org.uk_-_1737889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Lewis Clarke — CC BY-SA 2.0"
   },
   {
    "id": "independent-jon-dahl-tomasson-named-interim-norwich-boss-dur",
@@ -386,13 +449,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T12:59:24.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
    "body": [
     "Our briefing: Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
     "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
   },
   {
    "id": "guardian-moving-goalposts-brighton-plot-landmark-women-s-",
@@ -405,7 +470,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T12:17:26.000Z",
-   "fetched_at": "2026-12-26T01:31:43.117Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows…",
     "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home, the Goldstone Ground, in 1997 with the site having been sold to developers. It was 14 years before the club moved into the Amex, a stadium they could truly call home, after two years sharing Gillingham’s Priestfield Stadium in Kent and way too long at the ramshackle Withdean Stadium back in Brighton.",
@@ -413,8 +478,8 @@
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Guardian."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Jorja_Fox_Brighton_%26_Hove_Albion_Women_v_Manchester_United_Women_01_04_2023-353_%2852787574500%29.jpg/960px-Jorja_Fox_Brighton_%26_Hove_Albion_Women_v_Manchester_United_Women_01_04_2023-353_%2852787574500%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "James Boyes from UK — CC BY 2.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kashima_Soccer_Stadium_6.jpg/960px-Kashima_Soccer_Stadium_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
   },
   {
    "id": "bbc-quiz-can-you-guess-our-efl-festive-footballers-x",
@@ -427,13 +492,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T12:12:02.000Z",
-   "fetched_at": "2026-12-26T01:31:42.955Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
    "body": [
     "Our briefing: Can you guess our EFL Festive Footballer XI?",
     "Can you guess our EFL Festive Footballer XI?",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kashima_Soccer_Stadium_5.jpg/960px-Kashima_Soccer_Stadium_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "TAKA@P.P.R.S — CC BY-SA 2.0"
   },
   {
    "id": "independent-enzo-maresca-issues-warning-manchester-city-figh",
@@ -464,15 +531,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T12:01:03.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
+   "fetched_at": "2026-12-26T08:15:22.336Z",
    "body": [
     "Our briefing: Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
     "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif/lossy-page1-960px-Soccer_player_Arto_Tolsa_in_1979_%28JOKAJUK3B_H-1%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Jukka Kuusisto — CC BY 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Magistrates%27_Court%2C_Dale_Street%2C_Liverpool_2018.jpg/960px-Magistrates%27_Court%2C_Dale_Street%2C_Liverpool_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Rodhullandemu — CC BY-SA 4.0"
   },
   {
    "id": "bbc-norwich-appoint-tomasson-head-coach-clement-s-ab",
@@ -485,7 +552,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T12:00:35.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
    "body": [
     "Our briefing: Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
     "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
@@ -504,7 +571,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T12:00:26.000Z",
-   "fetched_at": "2026-12-26T01:31:43.117Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that…",
     "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan.",
@@ -526,16 +593,14 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T11:51:43.000Z",
-   "fetched_at": "2026-12-26T01:31:43.117Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is…",
     "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, who was sacked on Sunday after a 4-0 defeat at Brighton . However the club have decided to pursue other options after becoming uncertain that Barry wanted to move to Portman Road.",
     "Continue reading...",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2019-05-18_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_1192_LR10_by_Stepro%28Cropped%29.jpg/960px-2019-05-18_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_1192_LR10_by_Stepro%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Steffen Prößdorf — CC BY-SA 4.0"
+   ]
   },
   {
    "id": "independent-david-moyes-backs-thierno-barry-after-angry-exch",
@@ -586,15 +651,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T10:04:16.000Z",
-   "fetched_at": "2026-12-26T01:31:42.955Z",
+   "fetched_at": "2026-12-26T08:15:22.336Z",
    "body": [
     "Our briefing: Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
     "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Queen%27s_Park_Rangers_F.C._Team_coach_in_Trinity_Square_-_geograph.org.uk_-_2406457.jpg/960px-Queen%27s_Park_Rangers_F.C._Team_coach_in_Trinity_Square_-_geograph.org.uk_-_2406457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Oxyman — CC BY-SA 2.0"
+   ]
   },
   {
    "id": "guardian-errant-shooting-most-fouls-supersubs-alternative",
@@ -607,7 +670,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T10:00:07.000Z",
-   "fetched_at": "2026-12-26T01:31:43.118Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual…",
     "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them are positive.",
@@ -627,7 +690,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T10:00:03.000Z",
-   "fetched_at": "2026-12-26T01:31:43.118Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth…",
     "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there.",
@@ -708,7 +771,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-24T08:00:07.000Z",
-   "fetched_at": "2026-12-26T01:31:43.117Z",
+   "fetched_at": "2026-12-26T08:15:22.391Z",
    "body": [
     "Our briefing: Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019…",
     "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
@@ -727,15 +790,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T08:00:00.000Z",
-   "fetched_at": "2026-12-26T01:31:42.956Z",
+   "fetched_at": "2026-12-26T08:15:22.337Z",
    "body": [
     "Our briefing: Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure.",
     "Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure.",
     "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/20180602_FIFA_Friendly_Match_Austria_vs._Germany_Team_Germany_850_0740.jpg/960px-20180602_FIFA_Friendly_Match_Austria_vs._Germany_Team_Germany_850_0740.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Granada — CC BY-SA 4.0"
+   ]
   },
   {
    "id": "bbc-chasing-messi-solving-no-9-issue-inside-raphinha",
@@ -748,7 +809,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T07:57:18.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
+   "fetched_at": "2026-12-26T08:15:22.335Z",
    "body": [
     "Our briefing: Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
     "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
@@ -767,72 +828,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-24T07:40:37.000Z",
-   "fetched_at": "2026-12-26T01:31:42.955Z",
+   "fetched_at": "2026-12-26T08:15:22.336Z",
    "body": [
     "Our briefing: BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
     "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ]
-  },
-  {
-   "id": "bbc-who-am-i-plus-today-s-other-quizzes",
-   "slug": "who-am-i-plus-today-s-other-quizzes-izzes",
-   "title": "Who am I? Plus today's other quizzes",
-   "dek": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-24T06:22:07.000Z",
-   "fetched_at": "2026-12-26T01:31:42.955Z",
-   "body": [
-    "Our briefing: Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "Test your ball knowledge against today's Who Am I? , Five in Five and Brainteaser.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-yeboah-asprilla-wanchope-who-your-club-s-cult-he",
-   "slug": "yeboah-asprilla-wanchope-who-is-your-club-s-cult-hero-lt-he",
-   "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-   "dek": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-   "description": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-24T06:20:16.000Z",
-   "fetched_at": "2026-12-26T01:31:42.954Z",
-   "body": [
-    "Our briefing: Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-    "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-premier-league-cult-heroes-tell-us-your-stories",
-   "slug": "premier-league-cult-heroes-tell-us-your-stories-ories",
-   "title": "Premier League cult heroes - tell us your stories",
-   "dek": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-   "description": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-   "category": "News",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-24T06:20:16.000Z",
-   "fetched_at": "2026-12-24T08:23:44.476Z",
-   "body": [
-    "Our briefing: Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-    "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Soccer_fans_in_2021.jpg/960px-Soccer_fans_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Miguel Discart & Kiri Karma — CC BY-SA 4.0"
   }
  ]
 }
