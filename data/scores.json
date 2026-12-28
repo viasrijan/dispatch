@@ -1,58 +1,6 @@
 {
- "generated_at": "2026-12-27T21:16:07.482Z",
+ "generated_at": "2026-12-28T01:29:16.583Z",
  "matches": [
-  {
-   "league": "La Liga",
-   "home": "Rayo Vallecano",
-   "away": "Atlético Madrid",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
-   "clock": "",
-   "time": "Sat, January 2nd at 8:00 AM EST",
-   "date": "2027-01-02T13:00Z"
-  },
-  {
-   "league": "La Liga",
-   "home": "Levante",
-   "away": "Valencia",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
-   "clock": "",
-   "time": "Sat, January 2nd at 10:15 AM EST",
-   "date": "2027-01-02T15:15Z"
-  },
-  {
-   "league": "La Liga",
-   "home": "Real Sociedad",
-   "away": "Osasuna",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
-   "clock": "",
-   "time": "Sat, January 2nd at 12:30 PM EST",
-   "date": "2027-01-02T17:30Z"
-  },
-  {
-   "league": "La Liga",
-   "home": "Espanyol",
-   "away": "Barcelona",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-   "homeScore": 0,
-   "awayScore": 0,
-   "status": "pre",
-   "clock": "",
-   "time": "Sat, January 2nd at 3:00 PM EST",
-   "date": "2027-01-02T20:00Z"
-  },
   {
    "league": "Serie A",
    "home": "Cagliari",
@@ -119,6 +67,45 @@
    "date": "2027-01-02T19:45Z"
   },
   {
+   "league": "Bundesliga",
+   "home": "SC Freiburg",
+   "away": "VfB Stuttgart",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+   "homeScore": 2,
+   "awayScore": 1,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-20T14:30Z"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "1. FC Union Berlin",
+   "away": "TSG Hoffenheim",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+   "homeScore": 1,
+   "awayScore": 5,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-20T16:30Z"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Schalke 04",
+   "away": "Borussia Mönchengladbach",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+   "homeScore": 2,
+   "awayScore": 1,
+   "status": "final",
+   "clock": "",
+   "time": "FT",
+   "date": "2026-12-20T18:30Z"
+  },
+  {
    "league": "Premier League",
    "home": "Coventry City",
    "away": "Chelsea",
@@ -156,6 +143,58 @@
    "clock": "",
    "time": "FT",
    "date": "2026-12-27T19:00Z"
+  },
+  {
+   "league": "La Liga",
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Sat, January 2nd at 8:00 AM EST",
+   "date": "2027-01-02T13:00Z"
+  },
+  {
+   "league": "La Liga",
+   "home": "Levante",
+   "away": "Valencia",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Sat, January 2nd at 10:15 AM EST",
+   "date": "2027-01-02T15:15Z"
+  },
+  {
+   "league": "La Liga",
+   "home": "Real Sociedad",
+   "away": "Osasuna",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Sat, January 2nd at 12:30 PM EST",
+   "date": "2027-01-02T17:30Z"
+  },
+  {
+   "league": "La Liga",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+   "homeScore": 0,
+   "awayScore": 0,
+   "status": "pre",
+   "clock": "",
+   "time": "Sat, January 2nd at 3:00 PM EST",
+   "date": "2027-01-02T20:00Z"
   },
   {
    "league": "Ligue 1",
@@ -221,45 +260,6 @@
    "clock": "",
    "time": "Sat, January 2nd at 3:00 PM EST",
    "date": "2027-01-02T20:00Z"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "SC Freiburg",
-   "away": "VfB Stuttgart",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-   "homeScore": 2,
-   "awayScore": 1,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-20T14:30Z"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "1. FC Union Berlin",
-   "away": "TSG Hoffenheim",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-   "homeScore": 1,
-   "awayScore": 5,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-20T16:30Z"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Schalke 04",
-   "away": "Borussia Mönchengladbach",
-   "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-   "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-   "homeScore": 2,
-   "awayScore": 1,
-   "status": "final",
-   "clock": "",
-   "time": "FT",
-   "date": "2026-12-20T18:30Z"
   }
  ]
 }
