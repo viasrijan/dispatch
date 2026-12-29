@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T19:49:54.604Z",
- "updated_utc": "2026-12-28T19:49Z",
- "cycle": 29974789,
+ "generated_at": "2026-12-29T02:48:05.672Z",
+ "updated_utc": "2026-12-29T02:48Z",
+ "cycle": 29975208,
  "sources_used": [
   {
    "id": "bbc",
@@ -14,14 +14,69 @@
   {
    "id": "independent",
    "name": "The Independent"
-  },
-  {
-   "id": "espn",
-   "name": "ESPN FC"
   }
  ],
- "hero_id": "bbc-everton-owners-heart-crisis-but-moyes-must-also-",
+ "hero_id": "guardian-fulham-eye-v-tor-pereira-replacement-under-fire-",
  "articles": [
+  {
+   "id": "guardian-fulham-eye-v-tor-pereira-replacement-under-fire-",
+   "slug": "fulham-eye-v-tor-pereira-as-replacement-for-under-fire-arbel-fire-",
+   "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+   "dek": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for…",
+   "description": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league games without a win and, although the ­Spaniard is expected to take charge of ­tomorrow’s home game against ­Arsenal, a change of manager is being considered by Fulham’s board. Pereira, who kept Nottingham ­Forest and Wolves in the Premier League in his previous two jobs, is a leading candidate to take over. Continue reading...",
+   "category": "News",
+   "league": "Premier League",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-28T23:18:38.000Z",
+   "fetched_at": "2026-12-29T02:48:01.020Z",
+   "body": [
+    "Our briefing: Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for…",
+    "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league games without a win and, although the ­Spaniard is expected to take charge of ­tomorrow’s home game against ­Arsenal, a change of manager is being considered by Fulham’s board. Pereira, who kept Nottingham ­Forest and Wolves in the Premier League in his previous two jobs, is a leading candidate to take over.",
+    "Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ]
+  },
+  {
+   "id": "bbc-football-daily",
+   "slug": "daily-daily",
+   "title": "Daily",
+   "dek": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+   "description": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-28T21:55:00.000Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
+   "body": [
+    "Our briefing: David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+    "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "guardian-spain-s-luis-de-la-fuente-i-don-t-believe-luck-t",
+   "slug": "spain-s-luis-de-la-fuente-i-don-t-believe-in-luck-that-s-a-w-uck-t",
+   "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+   "dek": "In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup On a cold, bright morning at the end of the best…",
+   "description": "In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup On a cold, bright morning at the end of the best year of their lives, Luis de la Fuente strolls across the grass, past the six kilos of gold brought back from America and towards the offices where he has worked since a chance encounter over breakfast more than a decade ago. In the doorway an old friend appears, there when it all began and back to visit. Spain’s coach, champion of the world , sees him, sings his name and, arms wide as his smile, sinks Santi Denia into a big embrace. Through and right, into a reception room, there are hugs for everyone, a joke about something or other and a laugh about everything and nothing. Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-28T21:00:29.000Z",
+   "fetched_at": "2026-12-29T02:48:01.021Z",
+   "body": [
+    "Our briefing: In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup On a cold, bright morning at the end of the best…",
+    "In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World Cup On a cold, bright morning at the end of the best year of their lives, Luis de la Fuente strolls across the grass, past the six kilos of gold brought back from America and towards the offices where he has worked since a chance encounter over breakfast more than a decade ago. In the doorway an old friend appears, there when it all began and back to visit. Spain’s coach, champion of the world , sees him, sings his name and, arms wide as his smile, sinks Santi Denia into a big embrace.",
+    "Through and right, into a reception room, there are hugs for everyone, a joke about something or other and a laugh about everything and nothing. Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ]
+  },
   {
    "id": "bbc-monday-night-club",
    "slug": "monday-night-club--club",
@@ -44,6 +99,25 @@
    "imageCredit": "John Shorten — CC BY 4.0"
   },
   {
+   "id": "bbc-liverpool-chelsea-eye-carreras-tuesday-s-gossip",
+   "slug": "liverpool-chelsea-eye-carreras-tuesday-s-gossip-ossip",
+   "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+   "dek": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus…",
+   "description": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+   "category": "News",
+   "league": "Premier League",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-28T20:08:37.000Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
+   "body": [
+    "Our briefing: Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus…",
+    "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
    "id": "bbc-everton-owners-heart-crisis-but-moyes-must-also-",
    "slug": "everton-owners-at-heart-of-crisis-but-moyes-must-also-take-b-also-",
    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
@@ -54,35 +128,32 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T19:25:37.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
+   "fetched_at": "2026-12-29T02:48:00.868Z",
    "body": [
     "Our briefing: Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
     "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Victoria_Tower_and_construction_of_the_new_Everton_Stadium_%28geograph_7449307%29.jpg/960px-Victoria_Tower_and_construction_of_the_new_Everton_Stadium_%28geograph_7449307%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "James T M Towill — CC BY-SA 2.0"
+   ]
   },
   {
    "id": "bbc-efl-preview-goodbye-or-good-riddance-2026",
    "slug": "efl-preview-goodbye-or-good-riddance-to-2026--2026",
    "title": "EFL preview: Goodbye or good riddance to 2026?",
-   "dek": "BBC Sport highlights five things to look for in the final EFL action of 2026",
-   "description": "BBC Sport highlights five things to look for in the final EFL action of 2026",
-   "category": "Previews",
+   "dek": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
+   "description": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
+   "category": "Injuries",
    "league": "Football",
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T19:25:13.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
    "body": [
-    "Our briefing: BBC Sport highlights five things to look for in the final EFL action of 2026",
-    "Team news can change right up to kick-off. Bookmark this story for the final line-ups and confirmed sides.",
+    "Our briefing: BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
+    "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
+    "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Kiran891 — CC BY-SA 4.0"
+   ]
   },
   {
    "id": "guardian-us-2026-world-cup-already-feels-like-little-more",
@@ -95,16 +166,14 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-28T18:00:26.000Z",
-   "fetched_at": "2026-12-28T19:49:48.405Z",
+   "fetched_at": "2026-12-29T02:48:01.021Z",
    "body": [
     "Our briefing: I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is…",
     "I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yet I know, logically, that the 2026 World Cup happened. Memories remain – of watching England v Mexico in a crowded bar in a raucous Pioneer Square, Seattle; of Country Roads; of writing and podcasting and all the uncomfortable and stressful places I did so; of excitedly fielding questions about soccer from friends who had never been interested in it before. I have a large and outstanding time debt to my family that I’m still in the process of paying off.",
     "There are tangible markers, too – gigabytes of pictures and video, my credential, a Trionda mini-ball I got for my two-year-old. I have tiny clumps of grass from the fields at Seattle Stadium, BC Place and New York/New Jersey Stadium, all gathered after the last game in each venue, all sitting in tiny Ziploc bags on my dresser, labeled accordingly, long past turning brown. Continue reading...",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+   ]
   },
   {
    "id": "guardian-ipswich-advanced-talks-carlos-corber-n-over-beco",
@@ -117,15 +186,13 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-28T17:54:04.000Z",
-   "fetched_at": "2026-12-28T19:49:48.406Z",
+   "fetched_at": "2026-12-29T02:48:01.021Z",
    "body": [
     "Our briefing: Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they…",
     "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replace Gary O’Neil, who was fired on 20 December, after negotiations with Anthony Barry collapsed before last Saturday’s home game against Brentford. Continue reading...",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
+   ]
   },
   {
    "id": "espn-ronaldo-scoring-1-000-goals-will-be-bigger-than-",
@@ -208,8 +275,7 @@
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by ESPN FC."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kashima_Soccer_Stadium_Interior_View.jpg/960px-Kashima_Soccer_Stadium_Interior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
    "id": "espn-de-zerbi-marmoush-back-tottenham-squad-against-b",
@@ -325,7 +391,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T17:40:29.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
    "body": [
     "Our briefing: Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
     "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
@@ -344,13 +410,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T17:25:57.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
    "body": [
     "Our briefing: Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
     "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/960px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
   },
   {
    "id": "espn-which-summer-free-agents-should-top-clubs-look-s",
@@ -441,7 +509,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T16:21:26.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
    "body": [
     "Our briefing: BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
     "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
@@ -460,7 +528,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T16:11:30.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
    "body": [
     "Our briefing: Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
     "Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
@@ -479,7 +547,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-28T16:10:08.000Z",
-   "fetched_at": "2026-12-28T19:49:48.493Z",
+   "fetched_at": "2026-12-29T02:48:01.324Z",
    "body": [
     "Our briefing: Roberto De Zerbi will welcome the Egyptian attacker back into the fold after criticism, while he also sent a warning about James Maddison",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
@@ -518,7 +586,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-28T15:41:55.000Z",
-   "fetched_at": "2026-12-28T19:49:48.493Z",
+   "fetched_at": "2026-12-29T02:48:01.324Z",
    "body": [
     "Our briefing: Known as the ‘Little General’, his finest moment came when he led the then Second Division side to victory over Leeds at Wembley",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
@@ -536,7 +604,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T15:41:22.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
    "body": [
     "Our briefing: Former Sunderland captain Bobby Kerr dies at the age of 79.",
     "Former Sunderland captain Bobby Kerr dies at the age of 79.",
@@ -555,7 +623,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-28T15:39:16.000Z",
-   "fetched_at": "2026-12-28T19:49:48.494Z",
+   "fetched_at": "2026-12-29T02:48:01.324Z",
    "body": [
     "Our briefing: Croatia manager Slaven Bilic said the 32-year-old would leave when his contract expires",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
@@ -573,7 +641,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-28T15:32:15.000Z",
-   "fetched_at": "2026-12-28T19:49:48.405Z",
+   "fetched_at": "2026-12-29T02:48:01.021Z",
    "body": [
     "Our briefing: Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case Sign up for our free newsletter here For years,…",
     "Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case Sign up for our free newsletter here For years, the regret of nostalgists has been that the Premier League is not as balanced as it used to be. Why couldn’t we have, as we used to, a league in which anybody could beat anybody? The last month has shown what that looks like and, frankly, to minds conditioned to great gulfs in quality between the top and bottom of the table, it all feels a bit of a mess.",
@@ -595,7 +663,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T15:30:19.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
+   "fetched_at": "2026-12-29T02:48:00.869Z",
    "body": [
     "Our briefing: Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their…",
     "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
@@ -614,7 +682,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-28T15:30:19.000Z",
-   "fetched_at": "2026-12-28T19:49:48.374Z",
+   "fetched_at": "2026-12-29T02:48:00.871Z",
    "body": [
     "Our briefing: Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their…",
     "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
@@ -633,12 +701,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-28T15:02:20.000Z",
-   "fetched_at": "2026-12-28T19:49:48.494Z",
+   "fetched_at": "2026-12-29T02:48:01.324Z",
    "body": [
     "Our briefing: United last visited South Africa in 2012, their third visit in six years",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Manchester_United_Old_Trafford_%28cropped%29.jpg/960px-Manchester_United_Old_Trafford_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
   },
   {
    "id": "guardian-gianni-infantino-pledges-detail-costs-scrapped-f",
@@ -651,7 +721,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-28T15:00:22.000Z",
-   "fetched_at": "2026-12-28T19:49:48.405Z",
+   "fetched_at": "2026-12-29T02:48:01.021Z",
    "body": [
     "Our briefing: Fifa president says he will reveal expenses in March Infantino also plans to detail costs of related court cases Gianni Infantino has pledged to provide a detailed…",
     "Fifa president says he will reveal expenses in March Infantino also plans to detail costs of related court cases Gianni Infantino has pledged to provide a detailed rundown of the costs incurred by his Fifa Forward Enterprise plans and the legal expenses of related court cases in the US at the next Fifa council meeting. Infantino was criticised by European council members at its meeting in Doha a fortnight ago over the money Fifa has spent on advisers and legal fees in relation to the scrapped FFE project, and the president committed to share the costs at a virtual summit planned for February. Continue reading...",
@@ -670,7 +740,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-28T14:00:24.000Z",
-   "fetched_at": "2026-12-28T19:49:48.406Z",
+   "fetched_at": "2026-12-29T02:48:01.021Z",
    "body": [
     "Our briefing: Barry Smith captained Dundee with distinction for over a decade and channelled those skills into management at the club. This is his guide to leadership By Nutmeg…",
     "Barry Smith captained Dundee with distinction for over a decade and channelled those skills into management at the club. This is his guide to leadership By Nutmeg magazine Barry Smith (c). Those brackets appeared beside Smith’s name on every Dundee FC team sheet for a decade.",
@@ -683,17 +753,17 @@
    "id": "guardian-socceroos-lose-their-man-timing-tony-popovic-s-e",
    "slug": "socceroos-lose-their-man-as-timing-of-tony-popovic-s-exit-he-c-s-e",
    "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
-   "dek": "The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a home-grown replacement Throughout his coaching career, Tony Popovic has…",
-   "description": "The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a home-grown replacement Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So when the Socceroos dispersed following the November international window, there was genuine mystery as to his future as national team boss. With the Asian Cup postponed until December 2027, it was no secret he was off contract; on the eve of the World Cup his deal was extended to lead Australia’s men into that tournament, but that agreement always ended in March, rather than after the continental showpiece. Yet he offered scant indication of what might come next, with his answers at what was to be his final press conference suggesting both a return and a departure. Continue reading...",
+   "dek": "The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a homegrown replacement Throughout his coaching career, Tony Popovic has…",
+   "description": "The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a homegrown replacement Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So when the Socceroos dispersed following the November international window, there was genuine mystery as to his future as national team boss. With the Asian Cup postponed until December 2027, it was no secret he was off contract; on the eve of the World Cup his deal was extended to lead Australia’s men into that tournament, but that agreement always ended in March, rather than after the continental showpiece. Yet he offered scant indication of what might come next, with his answers at what was to be his final press conference suggesting both a return and a departure. Continue reading...",
    "category": "Transfers & Rumours",
    "league": "Football",
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-28T14:00:21.000Z",
-   "fetched_at": "2026-12-28T19:49:48.406Z",
+   "fetched_at": "2026-12-29T02:48:01.021Z",
    "body": [
-    "Our briefing: The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a home-grown replacement Throughout his coaching career, Tony Popovic has…",
-    "The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a home-grown replacement Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So when the Socceroos dispersed following the November international window, there was genuine mystery as to his future as national team boss.",
+    "Our briefing: The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a homegrown replacement Throughout his coaching career, Tony Popovic has…",
+    "The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a homegrown replacement Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So when the Socceroos dispersed following the November international window, there was genuine mystery as to his future as national team boss.",
     "With the Asian Cup postponed until December 2027, it was no secret he was off contract; on the eve of the World Cup his deal was extended to lead Australia’s men into that tournament, but that agreement always ended in March, rather than after the continental showpiece. Yet he offered scant indication of what might come next, with his answers at what was to be his final press conference suggesting both a return and a departure. Continue reading...",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Guardian."
@@ -710,7 +780,7 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-28T13:27:38.000Z",
-   "fetched_at": "2026-12-28T19:49:48.494Z",
+   "fetched_at": "2026-12-29T02:48:01.324Z",
    "body": [
     "Our briefing: Two years separated his most recent two goals for the side but the early signs are Rashford could be United’s best option to lead the line and help his boyhood club stave…",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
@@ -728,89 +798,12 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-28T13:25:00.000Z",
-   "fetched_at": "2026-12-28T19:49:48.406Z",
+   "fetched_at": "2026-12-29T02:48:01.021Z",
    "body": [
     "Our briefing: Max Rushden is joined by Barney Ronay , Jacob Steinberg , and Lars Sivertsen for a Premier League roundup Continue reading...",
     "Max Rushden is joined by Barney Ronay , Jacob Steinberg , and Lars Sivertsen for a Premier League roundup Continue reading...",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "bbc-bristol-city-given-permission-hold-talks-ramsey",
-   "slug": "bristol-city-given-permission-to-hold-talks-with-ramsey-amsey",
-   "title": "Bristol City given permission to hold talks with Ramsey",
-   "dek": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-   "description": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-28T13:18:45.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
-   "body": [
-    "Our briefing: Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-    "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "espn-relegation-fears-remain-but-man-united-s-big-win",
-   "slug": "relegation-fears-remain-but-man-united-s-big-win-bodes-well--g-win",
-   "title": "Relegation fears remain, but Man United's big win bodes well for survival",
-   "dek": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still…",
-   "description": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "espn",
-   "sourceName": "ESPN FC",
-   "published": "2026-12-28T13:04:39.000Z",
-   "fetched_at": "2026-12-28T19:49:48.515Z",
-   "body": [
-    "Our briefing: Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still…",
-    "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by ESPN FC."
-   ]
-  },
-  {
-   "id": "guardian-david-raya-feels-premier-league-harder-after-lat",
-   "slug": "david-raya-feels-premier-league-is-harder-after-latest-hit-t-r-lat",
-   "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-   "dek": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last…",
-   "description": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more ­difficult competition. The goalkeeper was fuming to concede an 80th-minute equaliser at Crystal Palace on Sunday as Arsenal drew for the fifth time in seven league matches, putting their lead at the top over ­Manchester City at four points. Palace had kicked off bottom but the hard-earned result lifted them to 19th. Arsenal played the last-placed team in their previous game and were made to fight all the way by ­Manchester United en route to a 3-2 win . Their next two fixtures are Fulham away on Wednesday and Ipswich at home on Saturday – those teams sit 18th and 20th respectively. Continue reading...",
-   "category": "News",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-28T13:00:20.000Z",
-   "fetched_at": "2026-12-28T19:49:48.406Z",
-   "body": [
-    "Our briefing: ‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last…",
-    "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more ­difficult competition. The goalkeeper was fuming to concede an 80th-minute equaliser at Crystal Palace on Sunday as Arsenal drew for the fifth time in seven league matches, putting their lead at the top over ­Manchester City at four points. Palace had kicked off bottom but the hard-earned result lifted them to 19th.",
-    "Arsenal played the last-placed team in their previous game and were made to fight all the way by ­Manchester United en route to a 3-2 win . Their next two fixtures are Fulham away on Wednesday and Ipswich at home on Saturday – those teams sit 18th and 20th respectively. Continue reading...",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Guardian."
-   ]
-  },
-  {
-   "id": "bbc-mcnulty-s-premier-league-half-term-report-how-ha",
-   "slug": "mcnulty-s-premier-league-half-term-report-how-have-teams-far-ow-ha",
-   "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-   "dek": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-   "description": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-   "category": "Tactics & Analysis",
-   "league": "Premier League",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-28T12:02:20.000Z",
-   "fetched_at": "2026-12-28T19:49:48.372Z",
-   "body": [
-    "Our briefing: BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-    "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
    ]
   }
  ]
