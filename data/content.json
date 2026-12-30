@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T00:10:29.613Z",
- "updated_utc": "2026-12-30T00:10Z",
- "cycle": 29976490,
+ "generated_at": "2026-12-30T06:59:33.719Z",
+ "updated_utc": "2026-12-30T06:59Z",
+ "cycle": 29976899,
  "sources_used": [
   {
    "id": "bbc",
@@ -14,14 +14,71 @@
   {
    "id": "independent",
    "name": "The Independent"
-  },
-  {
-   "id": "espn",
-   "name": "ESPN FC"
   }
  ],
- "hero_id": "espn-manchester-city-need-january-fix-but-who-would-j",
+ "hero_id": "bbc-be-careful-what-you-wish-moyes-warns-fans",
  "articles": [
+  {
+   "id": "independent-government-forced-defend-subsidising-cost-george",
+   "slug": "government-forced-to-defend-subsidising-cost-of-george-best--eorge",
+   "title": "Government forced to defend subsidising cost of George Best’s funeral, newly-released files show",
+   "dek": "Then secretary of state Peter Hain and Northern Ireland Office (NIO) ministers said £120,000 of central government funds had gone towards the funeral in 2005",
+   "description": "Then secretary of state Peter Hain and Northern Ireland Office (NIO) ministers said £120,000 of central government funds had gone towards the funeral in 2005",
+   "category": "Tactics & Analysis",
+   "league": "Football",
+   "source": "independent",
+   "sourceName": "The Independent",
+   "published": "2026-12-30T06:53:08.000Z",
+   "fetched_at": "2026-12-30T06:59:30.011Z",
+   "body": [
+    "Our briefing: Then secretary of state Peter Hain and Northern Ireland Office (NIO) ministers said £120,000 of central government funds had gone towards the funeral in 2005",
+    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
+    "This summary was compiled from reporting published by The Independent."
+   ]
+  },
+  {
+   "id": "bbc-who-am-i-plus-today-s-other-quizzes",
+   "slug": "who-am-i-plus-today-s-other-quizzes-izzes",
+   "title": "Who am I? Plus today's other quizzes",
+   "dek": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-30T06:15:54.000Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
+   "body": [
+    "Our briefing: Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "Test your ball knowledge against today's Who Am I? , Five in Five and Brainteaser.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png/960px-Swangard_Stadium_for_Vancouver_Rise_FC_soccer_game.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "John Shorten — CC BY 4.0"
+  },
+  {
+   "id": "guardian-alternative-2026-sports-awards-quotes-gaffes-ani",
+   "slug": "the-alternative-2026-sports-awards-quotes-gaffes-and-animal--s-ani",
+   "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+   "dek": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There…",
+   "description": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – Fifa peace prize winner , Easter Sunday . Continue reading...",
+   "category": "News",
+   "league": "Football",
+   "source": "guardian",
+   "sourceName": "The Guardian",
+   "published": "2026-12-30T06:00:14.000Z",
+   "fetched_at": "2026-12-30T06:59:29.898Z",
+   "body": [
+    "Our briefing: The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There…",
+    "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – Fifa peace prize winner , Easter Sunday .",
+    "Continue reading...",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Gates of Ale — CC BY-SA 3.0"
+  },
   {
    "id": "independent-government-forced-defend-subsidising-cost-george",
    "slug": "government-forced-to-defend-subsidising-cost-of-george-best--eorge",
@@ -38,7 +95,9 @@
     "Our briefing: Then secretary of state Peter Hain and Northern Ireland Office (NIO) ministers said £120,000 of central government funds had gone towards the funeral",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543696161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
    "id": "independent-fifa-told-nationalist-footballers-get-british-pa",
@@ -51,12 +110,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-29T23:59:34.000Z",
-   "fetched_at": "2026-12-30T00:10:22.328Z",
+   "fetched_at": "2026-12-30T06:59:30.011Z",
    "body": [
     "Our briefing: The comments, made in 2006, alarmed officials because the Good Friday Agreement allows people from Northern Ireland the right to hold Irish or British passports, or both",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2846820059464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
    "id": "bbc-be-careful-what-you-wish-moyes-warns-fans",
@@ -69,13 +130,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T23:54:57.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
     "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847490942382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
    "id": "guardian-championship-roundup-10-man-burnley-end-437-day-",
@@ -88,7 +151,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-29T23:53:50.000Z",
-   "fetched_at": "2026-12-30T00:10:22.267Z",
+   "fetched_at": "2026-12-30T06:59:29.898Z",
    "body": [
     "Our briefing: Clarets win at home in 2026 at final time of asking Preston still bottom despite thrashing West Brom 6-0 Max Alleyne ended Burnley ’s 437-day wait for a home league…",
     "Clarets win at home in 2026 at final time of asking Preston still bottom despite thrashing West Brom 6-0 Max Alleyne ended Burnley ’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat Lincoln 1-0. The on-loan Manchester City defender, 21, scored his first career league goal in the 66th minute, driving in from the edge of the penalty area after Adam Reach had failed to clear Oliver Sonne’s left-wing cross with any conviction. Continue reading...",
@@ -136,7 +199,9 @@
     "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Everton.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by ESPN FC."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Final_Manchester_City_Match_at_Maine_Road_-_geograph.org.uk_-_3820257.jpg/960px-Final_Manchester_City_Match_at_Maine_Road_-_geograph.org.uk_-_3820257.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Richard Cooke — CC BY-SA 2.0"
   },
   {
    "id": "espn-pochettino-hints-balogun-ban-u-turn-wasn-t-due-t",
@@ -155,7 +220,9 @@
     "Former USMNT coach Mauricio Pochettino suggested FIFA's decision to overturn Folarin Balogun's suspension during the World Cup was not caused by an intervention from President Donald Trump.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by ESPN FC."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg/960px-Bank_of_America_Stadium%2C_Charlotte%2C_North_Carolina_%2847543695591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0"
   },
   {
    "id": "espn-seattle-signs-uswnt-s-cooper-record-transfer-bet",
@@ -292,8 +359,7 @@
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by ESPN FC."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/WLA_moma_Umberto_Boccioni_Dynamism_of_a_Soccer_Player_1913.jpg/960px-WLA_moma_Umberto_Boccioni_Dynamism_of_a_Soccer_Player_1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/WLA_moma_Umberto_Boccioni_Dynamism_of_a_Soccer_Player_1913.jpg/960px-WLA_moma_Umberto_Boccioni_Dynamism_of_a_Soccer_Player_1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
    "id": "bbc-spurs-up-but-de-zerbi-must-fix-obvious-striker-f",
@@ -306,7 +372,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T23:23:18.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
     "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
@@ -325,12 +391,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-29T23:14:37.000Z",
-   "fetched_at": "2026-12-30T00:10:22.328Z",
+   "fetched_at": "2026-12-30T06:59:30.011Z",
    "body": [
     "Our briefing: Everton 0-0 Manchester City: Vastly improved from recent showings, the hosts were perhaps unfortunate not to take all three points",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by The Independent."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/960px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ank kumar — CC BY-SA 4.0"
   },
   {
    "id": "bbc-passports-out-farke-why-leeds-fans-are-dreaming-",
@@ -343,15 +411,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T23:12:26.000Z",
-   "fetched_at": "2026-12-30T00:10:22.233Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
     "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
     "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Health_Report-_Soccer_Concussions.webm/500px-Health_Report-_Soccer_Concussions.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/South_Leeds_Stadium_-_geograph.org.uk_-_3918187.jpg/960px-South_Leeds_Stadium_-_geograph.org.uk_-_3918187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Bill Henderson — CC BY-SA 2.0"
   },
   {
    "id": "bbc-donnarumma-dropped-leeds-move-into-top-four",
@@ -364,13 +432,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T23:03:00.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.807Z",
    "body": [
     "Our briefing: Donnarumma dropped as City drop points, & Leeds smash Hull 5-0 to move into the Top 4!",
     "Donnarumma dropped as City drop points, & Leeds smash Hull 5-0 to move into the Top 4!",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Leeds_Stadium%2C_John_Charles_Centre_for_Sport%2C_Leeds_-_geograph.org.uk_-_7074792.jpg/960px-South_Leeds_Stadium%2C_John_Charles_Centre_for_Sport%2C_Leeds_-_geograph.org.uk_-_7074792.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "habiloid — CC BY-SA 2.0"
   },
   {
    "id": "bbc-everton-left-rue-missed-chances-goalless-draw-ag",
@@ -383,13 +453,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T22:58:30.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League…",
     "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Manchester_United_v_Manchester_City%2C_6_November_2021_%2815%29.jpg/960px-Manchester_United_v_Manchester_City%2C_6_November_2021_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Ardfern — CC BY-SA 4.0"
   },
   {
    "id": "guardian-premier-league-news-arteta-hints-playing-dowman-",
@@ -402,7 +474,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-29T22:44:54.000Z",
-   "fetched_at": "2026-12-30T00:10:22.267Z",
+   "fetched_at": "2026-12-30T06:59:29.898Z",
    "body": [
     "Our briefing: Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
     "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
@@ -421,11 +493,30 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T22:32:54.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
     "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
+   ]
+  },
+  {
+   "id": "bbc-wrexham-didn-t-need-lose-our-cool-parkinson-blac",
+   "slug": "wrexham-didn-t-need-to-lose-our-cool-parkinson-on-blackburn---blac",
+   "title": "Wrexham didn't need to lose our cool - Parkinson on Blackburn defeat",
+   "dek": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+   "description": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+   "category": "Match Reports",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-29T22:32:16.000Z",
+   "fetched_at": "2026-12-30T06:59:29.807Z",
+   "body": [
+    "Our briefing: Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+    "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
    ]
   },
@@ -440,7 +531,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T22:31:51.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
     "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
@@ -451,7 +542,7 @@
   {
    "id": "bbc-five-star-leeds-thrash-hull-move-into-top-four",
    "slug": "five-star-leeds-thrash-hull-to-move-into-top-four--four",
-   "title": "Five star Leeds thrash Hull to move into top four",
+   "title": "Five-star Leeds thrash Hull to move into top four",
    "dek": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
    "description": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
    "category": "Match Reports",
@@ -459,13 +550,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T22:29:08.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
     "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/South_Leeds_Stadium%2C_John_Charles_Centre_for_Sport%2C_Leeds_-_geograph.org.uk_-_7074795.jpg/960px-South_Leeds_Stadium%2C_John_Charles_Centre_for_Sport%2C_Leeds_-_geograph.org.uk_-_7074795.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "habiloid — CC BY-SA 2.0"
   },
   {
    "id": "bbc-marmoush-scores-but-tottenham-held-home-brighton",
@@ -478,15 +571,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T22:29:05.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1…",
     "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by BBC Sport."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Percy_House%2C_Tottenham_Hotspur.jpg/960px-Percy_House%2C_Tottenham_Hotspur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Hzh — CC BY-SA 4.0"
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Arne Müseler — CC BY-SA 3.0 de"
   },
   {
    "id": "bbc-class-act-garner-cherki-struggles-player-ratings",
@@ -499,13 +592,15 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T22:12:39.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.807Z",
    "body": [
     "Our briefing: How Everton and Man City players rated in their Premier League match.",
     "How Everton and Man City players rated in their Premier League match.",
     "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
     "This summary was compiled from reporting published by BBC Sport."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Waiting_for_Manchester_City_football_club_open-top_bus%2C_Oxford_Road%2C_Manchester_02.jpg/960px-Waiting_for_Manchester_City_football_club_open-top_bus%2C_Oxford_Road%2C_Manchester_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": null
   },
   {
    "id": "bbc-o-neill-losing-his-magic-touch-scottish-premiers",
@@ -518,15 +613,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T22:01:57.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.807Z",
    "body": [
     "Our briefing: What should we look out for in Wednesday's six Scottish Premiership fixtures?",
     "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
     "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Field_hockey_and_soccer_for_women_%28IA_fieldhockeysocce00fros%29.pdf/page1-960px-Field_hockey_and_soccer_for_women_%28IA_fieldhockeysocce00fros%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   ]
   },
   {
    "id": "bbc-key-questions-wednesday-s-scottish-premiership",
@@ -539,15 +632,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T22:01:57.000Z",
-   "fetched_at": "2026-12-30T00:10:22.235Z",
+   "fetched_at": "2026-12-30T06:59:29.808Z",
    "body": [
     "Our briefing: What should we look out for in Wednesday's six Scottish Premiership fixtures?",
     "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
     "Recovery timelines in football are rarely fixed. We'll monitor the situation and update this story as club statements arrive.",
     "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jumal_wamwenga_soccer_player_Jumal_wamwenga_has_confirmed_joining.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "imageCredit": null
+   ]
   },
   {
    "id": "espn-man-united-relegation-tracker-updating-their-cha",
@@ -598,14 +689,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-29T21:50:58.000Z",
-   "fetched_at": "2026-12-30T00:10:22.328Z",
+   "fetched_at": "2026-12-30T06:59:30.011Z",
    "body": [
     "Our briefing: Tottenham Hotspur 1-1 Brighton: The Manchester City loanee was on the scoresheet after being restored to the starting line-up",
     "Details and medical terms are still subject to confirmation. We'll keep tracking this story and bring you developments as they land.",
     "This summary was compiled from reporting published by The Independent."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tottenham_Hotspurs_tegen_Atletico_Madrid_5-1_Nr_14_en_15_Elftal_Tottenham_Hots%2C_Bestanddeelnr_915-1586.jpg/960px-Tottenham_Hotspurs_tegen_Atletico_Madrid_5-1_Nr_14_en_15_Elftal_Tottenham_Hots%2C_Bestanddeelnr_915-1586.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": null
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_South_Stand_of_Tottenham_Hotspur%27s_football_stadium_-_geograph.org.uk_-_2167351.jpg/960px-The_South_Stand_of_Tottenham_Hotspur%27s_football_stadium_-_geograph.org.uk_-_2167351.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "Bill Boaden — CC BY-SA 2.0"
   },
   {
    "id": "guardian-kostoulas-earns-point-brighton-tottenham-after-m",
@@ -618,7 +709,7 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-29T21:42:01.000Z",
-   "fetched_at": "2026-12-30T00:10:22.267Z",
+   "fetched_at": "2026-12-30T06:59:29.898Z",
    "body": [
     "Our briefing: For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his…",
     "For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking distance of the top six. Yet after taking an early lead against his old employers thanks to Omar Marmoush’s redemptive strike, they were pegged back by a 10th goal of the season in all competitions from Brighton’s exciting teenager Charalampos Kostoulas and then failed to take a number of chances to seal victory in the second half.",
@@ -626,7 +717,7 @@
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by The Guardian."
    ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/The_Tottenham_Experience_-_February_2019.jpg/960px-The_Tottenham_Experience_-_February_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience%2C_February_2019.jpg/960px-Tottenham_Hotspur_Stadium_with_The_Tottenham_Experience%2C_February_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageCredit": "Hzh — CC BY-SA 4.0"
   },
   {
@@ -640,12 +731,14 @@
    "source": "independent",
    "sourceName": "The Independent",
    "published": "2026-12-29T21:38:12.000Z",
-   "fetched_at": "2026-12-30T00:10:22.328Z",
+   "fetched_at": "2026-12-30T06:59:30.011Z",
    "body": [
     "Our briefing: Hull City 0-5 Leeds United: Anton Stach scored twice as Daniel Farke’s side thrashed their hosts in a dominant Yorkshire Derby display",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by The Independent."
-   ]
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/South_Leeds_Stadium%2C_John_Charles_Centre_for_Sport%2C_Leeds_-_geograph.org.uk_-_7074796.jpg/960px-South_Leeds_Stadium%2C_John_Charles_Centre_for_Sport%2C_Leeds_-_geograph.org.uk_-_7074796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "habiloid — CC BY-SA 2.0"
   },
   {
    "id": "guardian-leeds-march-up-fourth-crushing-win-end-hull-s-un",
@@ -658,13 +751,34 @@
    "source": "guardian",
    "sourceName": "The Guardian",
    "published": "2026-12-29T21:37:02.000Z",
-   "fetched_at": "2026-12-30T00:10:22.267Z",
+   "fetched_at": "2026-12-30T06:59:29.898Z",
    "body": [
     "Our briefing: Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It…",
     "Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style. Leeds are sitting in the Champions League places and are coping with that pressure.",
     "James Justin and Nico Elvedi added goals before the break, before Anton Stach’s late double took the tally to five, on a night where the visitors did not need to break into a sweat against a Hull side missing key players from back to front. Daniel Farke’s team are well-drilled and seized the opportunity to bounce back from their deserved defeat at Aston Villa on Saturday, with the head coach describing the victory as “the perfect ending to 2026”. Continue reading...",
     "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
     "This summary was compiled from reporting published by The Guardian."
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/South_Leeds_Stadium%2C_John_Charles_Centre_for_Sport%2C_Leeds_-_geograph.org.uk_-_7074789.jpg/960px-South_Leeds_Stadium%2C_John_Charles_Centre_for_Sport%2C_Leeds_-_geograph.org.uk_-_7074789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageCredit": "habiloid — CC BY-SA 2.0"
+  },
+  {
+   "id": "bbc-phenomenal-career-republic-ireland-stalwart-mccl",
+   "slug": "a-phenomenal-career-republic-of-ireland-stalwart-mcclean-ret--mccl",
+   "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
+   "dek": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+   "description": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+   "category": "News",
+   "league": "Football",
+   "source": "bbc",
+   "sourceName": "BBC Sport",
+   "published": "2026-12-29T20:36:54.000Z",
+   "fetched_at": "2026-12-30T06:59:29.807Z",
+   "body": [
+    "Our briefing: McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+    "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
+    "This summary was compiled from reporting published by BBC Sport."
    ]
   },
   {
@@ -678,7 +792,7 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T20:00:14.000Z",
-   "fetched_at": "2026-12-30T00:10:22.233Z",
+   "fetched_at": "2026-12-30T06:59:29.806Z",
    "body": [
     "Our briefing: Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at…",
     "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
@@ -697,112 +811,13 @@
    "source": "bbc",
    "sourceName": "BBC Sport",
    "published": "2026-12-29T19:18:47.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
+   "fetched_at": "2026-12-30T06:59:29.807Z",
    "body": [
     "Our briefing: Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
     "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
     "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
     "This summary was compiled from reporting published by BBC Sport."
    ]
-  },
-  {
-   "id": "independent-man-city-drop-gianluigi-donnarumma-everton-clash",
-   "slug": "man-city-drop-gianluigi-donnarumma-for-everton-clash-clash",
-   "title": "Man City drop Gianluigi Donnarumma for Everton clash",
-   "dek": "The Italian goalkeeper has paid the price for a series of recent errors",
-   "description": "The Italian goalkeeper has paid the price for a series of recent errors",
-   "category": "News",
-   "league": "Premier League",
-   "source": "independent",
-   "sourceName": "The Independent",
-   "published": "2026-12-29T19:14:04.000Z",
-   "fetched_at": "2026-12-30T00:10:22.328Z",
-   "body": [
-    "Our briefing: The Italian goalkeeper has paid the price for a series of recent errors",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by The Independent."
-   ]
-  },
-  {
-   "id": "guardian-tottenham-v-brighton-hull-v-leeds-championship-m",
-   "slug": "tottenham-v-brighton-hull-v-leeds-championship-and-more-cloc-hip-m",
-   "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
-   "dek": "⚽️ Updates on Tuesday’s Premier League and EFL games ⚽️ Goals of the year | Table | Top scorers | Email Niall Rotherham were in the Championship as recently as 2023-24…",
-   "description": "⚽️ Updates on Tuesday’s Premier League and EFL games ⚽️ Goals of the year | Table | Top scorers | Email Niall Rotherham were in the Championship as recently as 2023-24 but now sit rock-bottom of the Football League; the Millers go to Accrington in dire need of a result. Above them, Colchester host Crawley in a six-pointer, while Bristol Rovers visit playoff-chasing Port Vale . Leaders Barnet face a tricky trip to Gillingham , with chasers Salford making a short journey to Rochdale and Walsall hosting Chesterfield in a top-five tussle. Fourth-placed Tranmere visit Crewe , while York v Fleetwood is a battle of playoff contenders, too. Continue reading...",
-   "category": "Match Reports",
-   "league": "Premier League",
-   "source": "guardian",
-   "sourceName": "The Guardian",
-   "published": "2026-12-29T18:13:41.000Z",
-   "fetched_at": "2026-12-29T18:33:38.340Z",
-   "body": [
-    "Our briefing: ⚽️ Updates on Tuesday’s Premier League and EFL games ⚽️ Goals of the year | Table | Top scorers | Email Niall Rotherham were in the Championship as recently as 2023-24…",
-    "⚽️ Updates on Tuesday’s Premier League and EFL games ⚽️ Goals of the year | Table | Top scorers | Email Niall Rotherham were in the Championship as recently as 2023-24 but now sit rock-bottom of the Football League; the Millers go to Accrington in dire need of a result. Above them, Colchester host Crawley in a six-pointer, while Bristol Rovers visit playoff-chasing Port Vale . Leaders Barnet face a tricky trip to Gillingham , with chasers Salford making a short journey to Rochdale and Walsall hosting Chesterfield in a top-five tussle.",
-    "Fourth-placed Tranmere visit Crewe , while York v Fleetwood is a battle of playoff contenders, too. Continue reading...",
-    "The result continues to shape the season picture — we'll have more reaction, statistics and analysis in the coming hours.",
-    "This summary was compiled from reporting published by The Guardian."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tottenham_v_Vitesse_Europa_Conference_League_at_Tottenham_Hotspur_Stadium.jpg/960px-Tottenham_v_Vitesse_Europa_Conference_League_at_Tottenham_Hotspur_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "Daniel (photos · photo sets) — CC BY 2.0"
-  },
-  {
-   "id": "bbc-why-did-clubs-fail-vote-through-youth-football-c",
-   "slug": "why-did-clubs-fail-to-vote-through-youth-football-changes-in-all-c",
-   "title": "Why did clubs fail to vote through youth football changes in 2026?",
-   "dek": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
-   "description": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
-   "category": "Tactics & Analysis",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-29T17:30:56.000Z",
-   "fetched_at": "2026-12-30T00:10:22.235Z",
-   "body": [
-    "Our briefing: Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
-    "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
-    "The broader tactical picture will sharpen as more data comes in — this story will be updated with fresh numbers and context.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-aluko-likely-lead-ipswich-next-two-games",
-   "slug": "aluko-likely-to-lead-ipswich-in-next-two-games-games",
-   "title": "Aluko likely to lead Ipswich in next two games",
-   "dek": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-   "description": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-29T17:20:53.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
-   "body": [
-    "Our briefing: Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-    "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ]
-  },
-  {
-   "id": "bbc-celtic-not-bad-shape-title-run-forrest",
-   "slug": "celtic-not-in-bad-shape-for-title-run-in-forrest-rrest",
-   "title": "Celtic not in 'bad shape' for title run-in - Forrest",
-   "dek": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further…",
-   "description": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
-   "category": "News",
-   "league": "Football",
-   "source": "bbc",
-   "sourceName": "BBC Sport",
-   "published": "2026-12-29T16:47:20.000Z",
-   "fetched_at": "2026-12-30T00:10:22.234Z",
-   "body": [
-    "Our briefing: Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further…",
-    "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
-    "Developments in this story are expected over the coming hours — check back for our next edition, which auto-publishes within 30 minutes.",
-    "This summary was compiled from reporting published by BBC Sport."
-   ],
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Celtic_FC_trophy_case.JPG/960px-Celtic_FC_trophy_case.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageCredit": "NYC2TLV — CC BY 2.5"
   }
  ]
 }
